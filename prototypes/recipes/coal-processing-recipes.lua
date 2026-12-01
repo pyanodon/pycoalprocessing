@@ -735,7 +735,7 @@ RECIPE {
 }:add_unlock("niobium")
 
 if mods.pyrawores then
-    RECIPE("niobium-plate"):replace_ingredient_unsafe("coal", "salt").category = "electrolyzer"
+    RECIPE("niobium-plate"):replace_ingredient_unsafe("coal", "salt").categories = {"electrolyzer"}
 end
 
 RECIPE {

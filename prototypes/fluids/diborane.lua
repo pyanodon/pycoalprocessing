@@ -14,7 +14,7 @@ RECIPE {
 }:add_unlock("energy-1")
 
 if mods.pyrawores then
-    RECIPE("diborane"):replace_ingredient_unsafe("water", {type = "fluid", name = "hydrogen", amount = 250}).category = "electrolyzer"
+    RECIPE("diborane"):replace_ingredient_unsafe("water", {type = "fluid", name = "hydrogen", amount = 250}).categories = {"electrolyzer"}
 end
 
 FLUID {

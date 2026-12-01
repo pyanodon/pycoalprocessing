@@ -16,7 +16,7 @@ RECIPE {
 }
 
 if mods.pyrawores then
-    RECIPE("acetylene").category = "gasifier"
+    RECIPE("acetylene"):replace_category("chemistry", "gasifier")
 end
 
 FLUID {

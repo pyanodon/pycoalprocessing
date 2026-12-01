@@ -14,7 +14,7 @@ RECIPE {
 }:add_unlock("lab-instrument")
 
 if mods.pyrawores then
-    RECIPE("boric-acid").category = "electrolyzer"
+    RECIPE("boric-acid").categories = {"electrolyzer"}
 end
 
 FLUID {

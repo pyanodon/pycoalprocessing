@@ -512,7 +512,7 @@ RECIPE {
 }:add_unlock("kevlar")
 
 if mods.pyrawores then
-    RECIPE("ppd"):replace_ingredient_unsafe("water", {type = "fluid", name = "hydrogen", amount = 500}):add_ingredient_unsafe {type = "fluid", name = "chlorine", amount = 400}.category = "electrolyzer"
+    RECIPE("ppd"):replace_ingredient_unsafe("water", {type = "fluid", name = "hydrogen", amount = 500}):add_ingredient_unsafe {type = "fluid", name = "chlorine", amount = 400}.categories = {"electrolyzer"}
 end
 
 if mods.pyhightech then
@@ -573,7 +573,7 @@ RECIPE {
 }:add_unlock("niobium")
 
 if mods.pyrawores then
-    RECIPE("nbfe-alloy").category = "py-rawores-smelter"
+    RECIPE("nbfe-alloy"):replace_category("hpf", "py-rawores-smelter")
 end
 
 RECIPE {
@@ -630,7 +630,7 @@ RECIPE {
 }:add_unlock("fine-electronics")
 
 if mods.pyrawores then
-    RECIPE("copper-coating").category = "electrolyzer"
+    RECIPE("copper-coating").categories = {"electrolyzer"}
     RECIPE("copper-coating"):replace_ingredient_unsafe("organic-solvent", {type = "fluid", name = "water-saline", amount = 100})
 end
 
