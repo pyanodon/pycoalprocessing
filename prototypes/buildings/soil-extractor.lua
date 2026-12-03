@@ -90,7 +90,8 @@ for i = 1, 4 do
                                 frame_count = 30,
                                 line_length = 6,
                                 animation_speed = 0.8,
-                                shift = {0.16, -0.609}
+                                shift = {0.16, -0.609},
+                                allow_reducing_frames = true
                             },
                             {
                                 filename = "__pycoalprocessinggraphics__/graphics/entity/soil-extractor/soil-extractor-mask.png",
@@ -100,6 +101,7 @@ for i = 1, 4 do
                                 line_length = 6,
                                 animation_speed = 0.8,
                                 shift = {0.16, -0.609},
+                                allow_reducing_frames = true,
                                 tint = py.tints[i],
                             }
                         }

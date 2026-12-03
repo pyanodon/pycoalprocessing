@@ -77,7 +77,8 @@ for i = 1, 4 do
                         line_length = 10,
                         width = 224,
                         height = 320,
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
+                        allow_reducing_frames = true
                     }
                 },
                 {
@@ -94,6 +95,7 @@ for i = 1, 4 do
                         width = 224,
                         height = 320,
                         animation_speed = 0.5,
+                        allow_reducing_frames = true,
                         draw_as_glow = true,
                     }
                 },

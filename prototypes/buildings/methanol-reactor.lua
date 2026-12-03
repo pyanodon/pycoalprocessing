@@ -82,7 +82,8 @@ for i = 1, 4 do
                         width = 202,
                         height = 247,
                         animation_speed = 0.4,
-                        shift = {0.15, -0.79}
+                        shift = {0.15, -0.79},
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/methanol-reactor/methanol-anim-mask.png",
@@ -93,6 +94,7 @@ for i = 1, 4 do
                         animation_speed = 0.4,
                         tint = py.tints[i],
                         shift = {0.15, -0.79},
+                        allow_reducing_frames = true,
                         draw_as_glow = true
                     }
                 }
