@@ -155,7 +155,8 @@ for i = 1, 4 do
                         line_length = 8,
                         animation_speed = 0.5,
                         run_mode = "forward-then-backward",
-                        shift = {0.0, -0.163}
+                        shift = {0.0, -0.163},
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/ralesia-plantation/ralesia-plantation-mask.png",
@@ -166,6 +167,7 @@ for i = 1, 4 do
                         animation_speed = 0.5,
                         run_mode = "forward-then-backward",
                         shift = {0.0, -0.163},
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     },
                 }
