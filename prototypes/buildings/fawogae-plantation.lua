@@ -117,7 +117,8 @@ for i = 1, 4 do
                         frame_count = 100,
                         line_length = 10,
                         animation_speed = 0.4,
-                        shift = {0.13, -0.03}
+                        shift = {0.13, -0.03},
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/fawogae-plantation/fawogae-mask.png",
@@ -127,6 +128,7 @@ for i = 1, 4 do
                         line_length = 10,
                         animation_speed = 0.4,
                         shift = {0.13, -0.03},
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     },
                 }

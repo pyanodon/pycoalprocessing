@@ -28,6 +28,7 @@ local graphics_set = {
                 line_length = 10,
                 animation_speed = 0.25,
                 shift = util.by_pixel(-0, -32),
+                allow_reducing_frames = true
             }
         },
         {
@@ -40,6 +41,7 @@ local graphics_set = {
                 line_length = 10,
                 animation_speed = 0.25,
                 shift = util.by_pixel(-0, -32),
+                allow_reducing_frames = true
             }
         },
         {
@@ -52,7 +54,8 @@ local graphics_set = {
                 line_length = 10,
                 animation_speed = 0.25,
                 draw_as_glow = true,
-                shift = util.by_pixel(-0, -32)
+                shift = util.by_pixel(-0, -32),
+                allow_reducing_frames = true
             },
             apply_tint = true
         },
@@ -66,6 +69,7 @@ local graphics_set = {
                 line_length = 10,
                 animation_speed = 0.25,
                 shift = util.by_pixel(-0, -224),
+                allow_reducing_frames = true
             }
         },
         {
@@ -78,6 +82,7 @@ local graphics_set = {
                 line_length = 10,
                 animation_speed = 0.25,
                 shift = util.by_pixel(-0, -224),
+                allow_reducing_frames = true
             }
         },
         {
@@ -90,7 +95,8 @@ local graphics_set = {
                 line_length = 10,
                 draw_as_glow = true,
                 animation_speed = 0.25,
-                shift = util.by_pixel(-0, -224)
+                shift = util.by_pixel(-0, -224),
+                allow_reducing_frames = true
             },
             apply_tint = true
         },
@@ -104,6 +110,7 @@ local graphics_set = {
                 line_length = 10,
                 animation_speed = 0.25,
                 shift = util.by_pixel(48, -32),
+                allow_reducing_frames = true,
                 draw_as_shadow = true
             }
         },

@@ -78,6 +78,7 @@ for i = 1, 4 do
                                 width = 256,
                                 height = 139,
                                 animation_speed = 0.4,
+                                allow_reducing_frames = true
                             },
                             {
                                 filename = "__pycoalprocessinggraphics__/graphics/entity/olefin-plant/anim-mask.png",
@@ -86,6 +87,7 @@ for i = 1, 4 do
                                 width = 256,
                                 height = 139,
                                 animation_speed = 0.4,
+                                allow_reducing_frames = true,
                                 tint = py.tints[i],
                             }
                         }

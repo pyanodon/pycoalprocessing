@@ -97,7 +97,8 @@ for i = 1, 4 do
                                 width = 168,
                                 height = 177,
                                 animation_speed = 0.25,
-                                shift = {0, -0.3}
+                                shift = {0, -0.3},
+                                allow_reducing_frames = true
                             },
                             {
                                 filename = "__pycoalprocessinggraphics__/graphics/entity/evaporator/evaporator-anim-mask.png",
@@ -107,7 +108,8 @@ for i = 1, 4 do
                                 height = 177,
                                 animation_speed = 0.25,
                                 tint = py.tints[i],
-                                shift = {0, -0.3}
+                                shift = {0, -0.3},
+                                allow_reducing_frames = true
                             },
                             {
                                 filename = "__pycoalprocessinggraphics__/graphics/entity/evaporator/evaporator-anim-glow.png",
@@ -117,7 +119,8 @@ for i = 1, 4 do
                                 height = 177,
                                 animation_speed = 0.25,
                                 draw_as_glow = true,
-                                shift = {0, -0.3}
+                                shift = {0, -0.3},
+                                allow_reducing_frames = true
                             },
                         }
                     }

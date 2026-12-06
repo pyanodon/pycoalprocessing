@@ -37,7 +37,8 @@ local dry_graphics = {
             line_length = 8,
             frame_count = 136,
             animation_speed = 0.2,
-            shift = {-0.07, 1.765}
+            shift = {-0.07, 1.765},
+            allow_reducing_frames = true
         },
         {
             filename = "__pycoalprocessinggraphics__/graphics/entity/niobium-mine/niobium-top.png",
@@ -46,7 +47,8 @@ local dry_graphics = {
             line_length = 8,
             frame_count = 136,
             animation_speed = 0.2,
-            shift = {-0.07, -1.765}
+            shift = {-0.07, -1.765},
+            allow_reducing_frames = true
         }
     }
 }
