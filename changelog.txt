@@ -1,9 +1,13 @@
 ---------------------------------------------------------------------------------------------------
 Version: 3.1.10
-Date: 2026-11-26
+Date: ???
   Changes:
-    - Add new sprite layers to show AM, FM channels on diet beacon.
-    - Change diet beacon icons to include AM, FM labels to distinguish in electricity gui.
+    - Added allow_reducing_frames to applicable machine animations (thanks, Dice-Sensei!)
+    - Updated French locale (thanks, kardagan!)
+    - Updated programmable inserters to be more resistant to invalid data
+    - Updated win screen text
+    - Add new sprite layers to show AM and FM channels on diet beacon.
+    - Change diet beacon icons to include AM and FM labels to distinguish in electricity gui.
 ---------------------------------------------------------------------------------------------------
 Version: 3.1.9
 Date: 2026-11-16

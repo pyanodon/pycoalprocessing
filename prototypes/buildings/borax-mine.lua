@@ -32,7 +32,8 @@ for i = 1, 4 do
                 line_length = 7,
                 frame_count = 90,
                 animation_speed = 0.1,
-                shift = {0.0, 2.25}
+                shift = {0.0, 2.25},
+                allow_reducing_frames = true
             },
             {
                 filename = "__pycoalprocessinggraphics__/graphics/entity/borax-mine/top-borax-mk0" .. i .. ".png",
@@ -41,7 +42,8 @@ for i = 1, 4 do
                 line_length = 7,
                 frame_count = 90,
                 animation_speed = 0.1,
-                shift = {0.0, -2.25}
+                shift = {0.0, -2.25},
+                allow_reducing_frames = true
             }
         }
     }

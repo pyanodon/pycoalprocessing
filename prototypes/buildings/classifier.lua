@@ -71,7 +71,8 @@ for i = 1, 4 do
                         frame_count = 34,
                         line_length = 8,
                         animation_speed = 0.6,
-                        shift = {0.495, -0.48}
+                        shift = {0.495, -0.48},
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/classifier/classifier-mask.png",
@@ -81,6 +82,7 @@ for i = 1, 4 do
                         line_length = 8,
                         animation_speed = 0.6,
                         shift = {0.495, -0.48},
+                        allow_reducing_frames = true,
                         tint = py.tints[i],
                     },
                 }

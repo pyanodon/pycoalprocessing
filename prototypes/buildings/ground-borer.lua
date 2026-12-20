@@ -71,7 +71,8 @@ for i = 1, 4 do
                         line_length = 6,
                         frame_count = 30,
                         animation_speed = 0.8,
-                        shift = {0.2, -0.03}
+                        shift = {0.2, -0.03},
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/ground-borer/ground-borer-mask.png",
@@ -81,6 +82,7 @@ for i = 1, 4 do
                         frame_count = 30,
                         animation_speed = 0.8,
                         shift = {0.2, -0.03},
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     },
                 },
