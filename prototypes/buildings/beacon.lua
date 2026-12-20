@@ -148,8 +148,11 @@ for i, setting in pairs(beacon_settings) do
     beacon.next_upgrade = nil
     beacon.fast_replaceable_group = "beacon-amfm"
     beacon.additional_pastable_entities = beacon_names
-    beacon.icon = "__pycoalprocessinggraphics__/graphics/icons/beacon.png"
-    beacon.icon_size = 64
+    beacon.icons = {
+        {icon = "__pycoalprocessinggraphics__/graphics/icons/beacon.png"},
+        {icon = "__pypostprocessing__/graphics/icons/" .. am .. ".png", scale = 0.25, shift = {-12, -9}, floating = true},
+        {icon = "__pypostprocessing__/graphics/icons/" .. fm .. ".png", scale = 0.25, shift = {0, -9}, floating = true}
+    }
     data:extend {beacon}
 end
 
