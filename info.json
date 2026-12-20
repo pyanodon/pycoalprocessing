@@ -10,8 +10,8 @@
     "dependencies": [
         "base >= 2.1.22",
         "(?) space-age",
-        "~ pypostprocessing >= 3.1.6",
-        "~ pycoalprocessinggraphics >= 3.1.1",
+        "~ pypostprocessing >= 3.1.8",
+        "~ pycoalprocessinggraphics >= 3.1.2",
         "(?) DiscoScience",
         "(?) better-victory-screen",
         "(?) elevated-rails",
