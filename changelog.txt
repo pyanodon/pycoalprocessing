@@ -6,8 +6,8 @@ Date: ???
     - Updated French locale (thanks, kardagan!)
     - Updated programmable inserters to be more resistant to invalid data
     - Updated win screen text
-    - Add new sprite layers to show AM and FM channels on diet beacon.
-    - Change diet beacon icons to include AM and FM labels to distinguish in electricity gui.
+    - Add new sprite layers to show AM and FM channels on diet beacon (thanks, jackandape!)
+    - Change beacon icons to include AM and FM labels to distinguish in electricity gui (thanks, jackandape!)
 ---------------------------------------------------------------------------------------------------
 Version: 3.1.9
 Date: 2026-11-16
