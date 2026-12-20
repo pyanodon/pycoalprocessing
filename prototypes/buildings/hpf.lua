@@ -77,7 +77,8 @@ for i = 1, 4 do
                         line_length = 10,
                         width = 224,
                         height = 320,
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
+                        allow_reducing_frames = true
                     }
                 },
                 {
@@ -94,6 +95,7 @@ for i = 1, 4 do
                         width = 224,
                         height = 320,
                         animation_speed = 0.5,
+                        allow_reducing_frames = true,
                         draw_as_glow = true,
                     }
                 },
@@ -162,6 +164,8 @@ for i = 1, 4 do
             sound = {filename = "__pycoalprocessinggraphics__/sounds/hpf.ogg"},
             idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/hpf.ogg", volume = 0.3},
         },
+    circuit_connector = circuit_connector_definitions["hpf"],
+    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 end
 

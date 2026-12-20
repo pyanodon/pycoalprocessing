@@ -78,6 +78,7 @@ for i = 1, 4 do
                                 width = 256,
                                 height = 139,
                                 animation_speed = 0.4,
+                                allow_reducing_frames = true
                             },
                             {
                                 filename = "__pycoalprocessinggraphics__/graphics/entity/olefin-plant/anim-mask.png",
@@ -86,6 +87,7 @@ for i = 1, 4 do
                                 width = 256,
                                 height = 139,
                                 animation_speed = 0.4,
+                                allow_reducing_frames = true,
                                 tint = py.tints[i],
                             }
                         }
@@ -152,6 +154,8 @@ for i = 1, 4 do
             sound = {filename = "__pycoalprocessinggraphics__/sounds/olefin-plant.ogg"},
             idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/olefin-plant.ogg", volume = 0.3},
         },
+    circuit_connector = circuit_connector_definitions["olefin-plant"],
+    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 end
 

@@ -155,7 +155,8 @@ for i = 1, 4 do
                         line_length = 8,
                         animation_speed = 0.5,
                         run_mode = "forward-then-backward",
-                        shift = {0.0, -0.163}
+                        shift = {0.0, -0.163},
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/ralesia-plantation/ralesia-plantation-mask.png",
@@ -166,6 +167,7 @@ for i = 1, 4 do
                         animation_speed = 0.5,
                         run_mode = "forward-then-backward",
                         shift = {0.0, -0.163},
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     },
                 }
@@ -177,7 +179,9 @@ for i = 1, 4 do
         working_sound = {
             sound = {filename = "__pycoalprocessinggraphics__/sounds/ralesia-plantation.ogg", volume = 1.2},
             idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/ralesia-plantation.ogg", volume = 0.3},
-        }
+        },
+    circuit_connector = circuit_connector_definitions["ralesia-plantation"],
+    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 end
 

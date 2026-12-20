@@ -1,3 +1,10 @@
+---@namespace PyCoalProcessing
+---@type PyCoalProcessingStorage
+storage = storage --[[@as PyCoalProcessingStorage]]
+
+---@class (partial) PyCoalProcessingStorage
+---@field finished boolean
+
 require "__pypostprocessing__.lib"
 
 require "scripts.wiki.wiki"
@@ -29,6 +36,20 @@ py.on_event(py.events.on_init(), function()
         debris_items["copper-plate"] = 50
         remote.call("freeplay", "set_debris_items", debris_items)
     end
+
+    game.set_win_ending_info({
+      image_path = "__base__/script/freeplay/victory.png",
+      title = {"gui-game-finished.victory"},
+      message = {"py-victory-message"},
+      bullet_points =
+      {
+        {"py-victory-bullet-point-1"},
+        {"py-victory-bullet-point-2"},
+        {"py-victory-bullet-point-3"},
+        {"py-victory-bullet-point-4"}
+      },
+      final_message = {"py-victory-final-message"},
+    })
 end)
 
 py.on_event(defines.events.on_research_finished, function(event)
@@ -58,6 +79,7 @@ py.on_event(defines.events.on_pre_build, function(event)
     Beacons.events.on_pre_build(event)
 end)
 
+---@param event EventData.on_built_entity|EventData.on_robot_built_entity|EventData.on_space_platform_built_entity|EventData.script_raised_built|EventData.script_raised_revive
 py.on_event(py.events.on_built(), function(event)
     Beacons.events.on_built(event)
     Pond.events.on_built(event)
@@ -85,12 +107,13 @@ end)
 py.on_event(defines.events.on_player_created, function(event)
     Wiki.events.on_player_created(event)
 
-    local player = game.get_player(event.player_index)
+    local player = game.get_player(event.player_index)--[[@as LuaPlayer]]
     if not player.valid then return end
     local nauvis = game.surfaces["nauvis"]
     if not nauvis then return end
 
     local autoplace = nauvis.map_gen_settings.autoplace_controls
+    ---@cast autoplace -?
 
     if not script.active_mods["PyBlock"] and autoplace.stone and autoplace.stone.richness <= 1 then
         player.print {"messages.warning-no-preset", {"map-gen-preset-name.py-recommended"}}
@@ -135,6 +158,7 @@ end
 
 py.on_event(defines.events.on_tick, function(event)
     local func_list = remote.call("on_nth_tick", "query", "pycp", event.tick)
+    --[[@cast func_list string[] ]]
     for _, func in pairs(func_list) do
         py.mod_nth_tick_funcs[func]()
     end

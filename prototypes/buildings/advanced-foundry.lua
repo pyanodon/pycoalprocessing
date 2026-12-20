@@ -69,7 +69,8 @@ for i = 1, 4 do
                         line_length = 9,
                         frame_count = 76,
                         shift = {0.3, -0.5},
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/advanced-foundry/advanced-foundry-base-mask.png",
@@ -79,6 +80,7 @@ for i = 1, 4 do
                         frame_count = 76,
                         shift = {0.3, -0.5},
                         animation_speed = 0.5,
+                        allow_reducing_frames = true,
                         tint = py.tints[i],
                     },
                     {
@@ -88,7 +90,8 @@ for i = 1, 4 do
                         line_length = 9,
                         frame_count = 76,
                         shift = {0.3, -4.63},
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
+                        allow_reducing_frames = true
                     }
                 }
             },
@@ -135,7 +138,9 @@ for i = 1, 4 do
         impact_category = "metal",
         working_sound = {
             sound = {filename = "__pycoalprocessinggraphics__/sounds/advanced-foundry.ogg", volume = 0.45},
-        }
+        },
+    circuit_connector = circuit_connector_definitions["adv-foundry"],
+    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 end
 

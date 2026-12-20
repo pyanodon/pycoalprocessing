@@ -97,7 +97,8 @@ for i = 1, 4 do
                                 width = 168,
                                 height = 177,
                                 animation_speed = 0.25,
-                                shift = {0, -0.3}
+                                shift = {0, -0.3},
+                                allow_reducing_frames = true
                             },
                             {
                                 filename = "__pycoalprocessinggraphics__/graphics/entity/evaporator/evaporator-anim-mask.png",
@@ -107,7 +108,8 @@ for i = 1, 4 do
                                 height = 177,
                                 animation_speed = 0.25,
                                 tint = py.tints[i],
-                                shift = {0, -0.3}
+                                shift = {0, -0.3},
+                                allow_reducing_frames = true
                             },
                             {
                                 filename = "__pycoalprocessinggraphics__/graphics/entity/evaporator/evaporator-anim-glow.png",
@@ -117,7 +119,8 @@ for i = 1, 4 do
                                 height = 177,
                                 animation_speed = 0.25,
                                 draw_as_glow = true,
-                                shift = {0, -0.3}
+                                shift = {0, -0.3},
+                                allow_reducing_frames = true
                             },
                         }
                     }
@@ -187,6 +190,8 @@ for i = 1, 4 do
             sound = {filename = "__pycoalprocessinggraphics__/sounds/evaporator.ogg"},
             idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/evaporator.ogg", volume = 0.3},
         },
+    circuit_connector = circuit_connector_definitions["evaporator"],
+    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 
     -- https://github.com/pyanodon/pybugreports/issues/556

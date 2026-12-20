@@ -71,7 +71,8 @@ for i = 1, 4 do
                         line_length = 6,
                         frame_count = 30,
                         animation_speed = 0.8,
-                        shift = {0.2, -0.03}
+                        shift = {0.2, -0.03},
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/ground-borer/ground-borer-mask.png",
@@ -81,6 +82,7 @@ for i = 1, 4 do
                         frame_count = 30,
                         animation_speed = 0.8,
                         shift = {0.2, -0.03},
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     },
                 },
@@ -109,6 +111,8 @@ for i = 1, 4 do
             sound = {filename = "__pycoalprocessinggraphics__/sounds/ground-borer.ogg"},
             idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/ground-borer.ogg", volume = 0.3},
         },
+    circuit_connector = circuit_connector_definitions["ground-borer"],
+    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 
     -- https://github.com/pyanodon/pycoalprocessing/commit/cf03a35fa5dec4c74a464d847b4e266394317726

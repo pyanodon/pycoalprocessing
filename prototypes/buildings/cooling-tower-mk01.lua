@@ -55,7 +55,8 @@ ENTITY {
             frame_count = 30,
             line_length = 10,
             animation_speed = 2,
-            shift = {0.20, -0.4}
+            shift = {0.20, -0.4},
+            allow_reducing_frames = true
         },
     },
     fluid_boxes = {
@@ -78,5 +79,7 @@ ENTITY {
     working_sound = {
         sound = {filename = "__pycoalprocessinggraphics__/sounds/cooling-tower-mk01.ogg"},
         idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/cooling-tower-mk01.ogg", volume = 0.3},
-    }
+    },
+    circuit_connector = circuit_connector_definitions["cooling-tower-mk1"],
+    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
 }

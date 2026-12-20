@@ -87,6 +87,7 @@ for i = 1, 4 do
                         line_length = 8,
                         animation_speed = 0.7,
                         shift = {0.08, -0.5},
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/quenching-tower/quenching-tower-anim-mask.png",
@@ -96,6 +97,7 @@ for i = 1, 4 do
                         line_length = 8,
                         animation_speed = 0.7,
                         shift = {0.08, -0.5},
+                        allow_reducing_frames = true,
                         tint = py.tints[i],
                     }
                 }
@@ -151,6 +153,8 @@ for i = 1, 4 do
             fade_in_ticks = 15,
             fade_out_ticks = 4,
         },
+    circuit_connector = circuit_connector_definitions["quenching-tower"],
+    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 end
 

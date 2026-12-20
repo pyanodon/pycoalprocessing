@@ -112,7 +112,7 @@ for i = 1, 4 do
         }
     }
 
-    table.insert(graphics_set.working_visualisations, 1, {
+    table.insert(graphics_set.working_visualisations--[[@cast -?]], 1, {
         fadeout = true,
         animation = {
             filename = "__pycoalprocessinggraphics__/graphics/entity/glassworks/a1.png",
@@ -230,7 +230,9 @@ for i = 1, 4 do
         working_sound = {
             sound = {filename = "__pycoalprocessinggraphics__/sounds/glassworks.ogg", volume = 0.7},
             idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/glassworks.ogg", volume = 0.3},
-        }
+        },
+    circuit_connector = circuit_connector_definitions["glassworks"],
+    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 end
 

@@ -71,7 +71,8 @@ for i = 1, 4 do
                         frame_count = 34,
                         line_length = 8,
                         animation_speed = 0.6,
-                        shift = {0.495, -0.48}
+                        shift = {0.495, -0.48},
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/classifier/classifier-mask.png",
@@ -81,6 +82,7 @@ for i = 1, 4 do
                         line_length = 8,
                         animation_speed = 0.6,
                         shift = {0.495, -0.48},
+                        allow_reducing_frames = true,
                         tint = py.tints[i],
                     },
                 }
@@ -91,6 +93,8 @@ for i = 1, 4 do
             sound = {filename = "__pycoalprocessinggraphics__/sounds/classifier.ogg"},
             idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/classifier.ogg", volume = 0.3},
         },
+        circuit_connector = circuit_connector_definitions["classifier"],
+        circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 
     -- https://github.com/pyanodon/pycoalprocessing/commit/cf03a35fa5dec4c74a464d847b4e266394317726

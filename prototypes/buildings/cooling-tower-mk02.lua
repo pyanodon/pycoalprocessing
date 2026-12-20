@@ -71,7 +71,8 @@ ENTITY {
                     line_length = 12,
                     width = 160,
                     height = 160,
-                    animation_speed = 0.2
+                    animation_speed = 0.2,
+                    allow_reducing_frames = true
                 }
             }
         },
@@ -104,5 +105,7 @@ ENTITY {
     working_sound = {
         sound = {filename = "__pycoalprocessinggraphics__/sounds/cooling-tower-mk01.ogg"},
         idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/cooling-tower-mk01.ogg", volume = 0.3},
-    }
+    },
+    circuit_connector = circuit_connector_definitions["cooling-tower-mk2"],
+    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
 }

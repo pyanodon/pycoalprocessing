@@ -65,7 +65,8 @@ ENTITY {
                     line_length = 26,
                     width = 76,
                     height = 138,
-                    animation_speed = 0.5
+                    animation_speed = 0.5,
+                    allow_reducing_frames = true
                 }
             },
             {
@@ -80,7 +81,8 @@ ENTITY {
                     line_length = 14,
                     width = 142,
                     height = 128,
-                    animation_speed = 0.5
+                    animation_speed = 0.5,
+                    allow_reducing_frames = true
                 }
             },
             {
@@ -95,7 +97,8 @@ ENTITY {
                     line_length = 20,
                     width = 100,
                     height = 47,
-                    animation_speed = 0.5
+                    animation_speed = 0.5,
+                    allow_reducing_frames = true
                 }
             }
         },
@@ -125,5 +128,7 @@ ENTITY {
     working_sound = {
         sound = {filename = "__pycoalprocessinggraphics__/sounds/mukmoux-pasture.ogg", volume = 0.9},
         idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/mukmoux-pasture.ogg", volume = 0.3},
-    }
+    },
+    circuit_connector = circuit_connector_definitions["mukmoux-pasture"],
+    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
 }

@@ -69,7 +69,8 @@ for i = 1, 4 do
                         frame_count = 80,
                         line_length = 8,
                         animation_speed = 0.8,
-                        shift = {0.318, -0.12}
+                        shift = {0.318, -0.12},
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/ball-mill/ball-mill-mask.png",
@@ -79,6 +80,7 @@ for i = 1, 4 do
                         line_length = 8,
                         animation_speed = 0.8,
                         shift = {0.318, -0.12},
+                        allow_reducing_frames = true,
                         tint = py.tints[i],
                     },
                 }
@@ -88,7 +90,9 @@ for i = 1, 4 do
         working_sound = {
             sound = {filename = "__pycoalprocessinggraphics__/sounds/niobium-mine.ogg"},
             idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/niobium-mine.ogg", volume = 0.3},
-        }
+        },
+        circuit_connector = circuit_connector_definitions["ball-mill"],
+        circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 end
 

@@ -124,7 +124,8 @@ for i = 1, 4 do
                         frame_count = 30,
                         line_length = 6,
                         animation_speed = 0.7,
-                        shift = {0.156, -0.165}
+                        shift = {0.156, -0.165},
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/power-house/powerhouse-anim-mask.png",
@@ -134,6 +135,7 @@ for i = 1, 4 do
                         line_length = 6,
                         animation_speed = 0.7,
                         shift = {0.156, -0.165},
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     },
                 }
@@ -182,6 +184,8 @@ for i = 1, 4 do
             sound = {filename = "__pycoalprocessinggraphics__/sounds/power-house.ogg"},
             idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/power-house.ogg", volume = 0.3},
         },
+    circuit_connector = circuit_connector_definitions["power-house"],
+    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 end
 

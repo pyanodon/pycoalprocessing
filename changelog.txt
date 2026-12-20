@@ -1,9 +1,39 @@
 ---------------------------------------------------------------------------------------------------
+Version: 3.1.10
+Date: ???
+  Changes:
+    - Added allow_reducing_frames to applicable machine animations (thanks, Dice-Sensei!)
+    - Updated French locale (thanks, kardagan!)
+    - Updated programmable inserters to be more resistant to invalid data
+    - Updated win screen text
+    - Add new sprite layers to show AM and FM channels on diet beacon (thanks, jackandape!)
+    - Change beacon icons to include AM and FM labels to distinguish in electricity gui (thanks, jackandape!)
+---------------------------------------------------------------------------------------------------
+Version: 3.1.9
+Date: 2026-11-16
+  Changes:
+    - Marked Destructive Distillation Columns to be hidden when visibility of tall entities is toggled
+    - Fixed inconsistent application of programmable inserter targets when built from a ghost. Resolves https://github.com/pyanodon/pybugreports/issues/1619
+    - Updated RU locale (thanks, Astorin!)
+---------------------------------------------------------------------------------------------------
+Version: 3.1.8
+Date: 2026-10-16
+  Changes:
+    - Fixed loading on Factorio 2.1.22
+---------------------------------------------------------------------------------------------------
+Version: 3.1.7
+Date: 2026-10-06
+  Changes:
+    - Fixed error on migrating older saves
+---------------------------------------------------------------------------------------------------
 Version: 3.1.6
-Date: ????
+Date: 2026-10-06
   Changes:
     - Unconflicted big bags. Resolves https://github.com/pyanodon/pybugreports/issues/1570
     - Updated German locale (thanks, Spunk42!)
+    - Updated science pack tech icons to match in game items
+    - Fixed spilling tailings ponds potentially crashing the game if left unattended for dozens of hours. Resolves https://github.com/pyanodon/pybugreports/issues/1450
+    - Updated circuit connector definitions for relevant buildings (thanks, Spunk42!)
 ---------------------------------------------------------------------------------------------------
 Version: 3.1.5
 Date: 2026-09-22

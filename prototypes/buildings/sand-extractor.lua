@@ -71,7 +71,8 @@ for i = 1, 4 do
                         frame_count = 90,
                         line_length = 10,
                         animation_speed = 0.35,
-                        shift = {0.0, -0.312}
+                        shift = {0.0, -0.312},
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/sand-extractor/sand-extractor-mask.png",
@@ -81,6 +82,7 @@ for i = 1, 4 do
                         line_length = 10,
                         animation_speed = 0.35,
                         shift = {0.0, -0.312},
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     }
                 }
@@ -91,6 +93,8 @@ for i = 1, 4 do
             sound = {filename = "__pycoalprocessinggraphics__/sounds/sand-extractor.ogg", volume = 0.9},
             idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/sand-extractor.ogg", volume = 0.3},
         },
+    circuit_connector = circuit_connector_definitions["sand-extractor"],
+    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 
     -- https://github.com/pyanodon/pycoalprocessing/commit/cf03a35fa5dec4c74a464d847b4e266394317726
