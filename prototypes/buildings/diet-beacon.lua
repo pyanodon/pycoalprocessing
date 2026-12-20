@@ -191,8 +191,8 @@ for am = 5, 1, -1 do
         beacon.minable = {mining_time = 0.2, result = "beacon-mk01"}
         beacon.icons = {
             {icon = "__pycoalprocessinggraphics__/graphics/icons/beacon-01.png"},
-            {icon = "__pyalienlifegraphics__/graphics/icons/" .. am .. ".png", scale = 0.25, shift = {-12, -3}, floating = true},
-            {icon = "__pyalienlifegraphics__/graphics/icons/" .. fm .. ".png", scale = 0.25, shift = {0, -3}, floating = true}
+            {icon = "__pypostprocessing__/graphics/icons/" .. am .. ".png", scale = 0.25, shift = {-12, -3}, floating = true},
+            {icon = "__pypostprocessing__/graphics/icons/" .. fm .. ".png", scale = 0.25, shift = {0, -3}, floating = true}
         }
         beacon.icon_size = 64
         beacon.icons_positioning = {{
