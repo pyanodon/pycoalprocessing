@@ -5,6 +5,7 @@ Date: ???
     - Added allow_reducing_frames to applicable machine animations (thanks, Dice-Sensei!)
     - Updated French locale (thanks, kardagan!)
     - Updated programmable inserters to be more resistant to invalid data
+    - Updated win screen text
 ---------------------------------------------------------------------------------------------------
 Version: 3.1.9
 Date: 2026-11-16
