@@ -71,7 +71,8 @@ ENTITY {
                     line_length = 12,
                     width = 160,
                     height = 160,
-                    animation_speed = 0.2
+                    animation_speed = 0.2,
+                    allow_reducing_frames = true
                 }
             }
         },

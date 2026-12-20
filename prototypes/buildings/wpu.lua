@@ -71,7 +71,8 @@ for i = 1, 4 do
                         line_length = 21,
                         frame_count = 130,
                         shift = {-1.5, -1.328},
-                        animation_speed = 0.42
+                        animation_speed = 0.42,
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/wpu/right.png",
@@ -80,7 +81,8 @@ for i = 1, 4 do
                         line_length = 21,
                         frame_count = 130,
                         shift = {1.5, -1.328},
-                        animation_speed = 0.42
+                        animation_speed = 0.42,
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/wpu/left-mask.png",
@@ -90,6 +92,7 @@ for i = 1, 4 do
                         frame_count = 130,
                         shift = {-1.5, -1.328},
                         animation_speed = 0.42,
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     },
                     {
@@ -100,6 +103,7 @@ for i = 1, 4 do
                         frame_count = 130,
                         shift = {1.5, -1.328},
                         animation_speed = 0.42,
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     },
                 }

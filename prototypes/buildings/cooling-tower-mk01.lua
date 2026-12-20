@@ -55,7 +55,8 @@ ENTITY {
             frame_count = 30,
             line_length = 10,
             animation_speed = 2,
-            shift = {0.20, -0.4}
+            shift = {0.20, -0.4},
+            allow_reducing_frames = true
         },
     },
     fluid_boxes = {

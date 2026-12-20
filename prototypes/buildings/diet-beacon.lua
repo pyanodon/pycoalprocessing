@@ -75,6 +75,7 @@ local graphics_set = {
                 line_length = 10,
                 animation_speed = 0.25,
                 shift = util.by_pixel(-0, -96),
+                allow_reducing_frames = true
             }
         },
         {
@@ -87,6 +88,7 @@ local graphics_set = {
                 line_length = 10,
                 animation_speed = 0.25,
                 shift = util.by_pixel(-0, -96),
+                allow_reducing_frames = true
             }
         },
         {
@@ -99,7 +101,8 @@ local graphics_set = {
                 line_length = 10,
                 animation_speed = 0.25,
                 draw_as_glow = true,
-                shift = util.by_pixel(-0, -112)
+                shift = util.by_pixel(-0, -112),
+                allow_reducing_frames = true
             },
             apply_tint = true
         },
@@ -114,6 +117,7 @@ local graphics_set = {
                 line_length = 10,
                 animation_speed = 0.25,
                 shift = util.by_pixel(48, 0),
+                allow_reducing_frames = true
             }
         },
     }

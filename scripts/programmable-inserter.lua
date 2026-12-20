@@ -3,7 +3,14 @@
 storage = storage --[[@as PyCoalProcessingStorage]]
 
 ---@class (partial) PyCoalProcessingStorage
----@field programmable_inserters table
+---@field programmable_inserters table<uint,ProgrammableInserterData?>
+
+---@class ProgrammableInserterData
+---@field inserter LuaEntity
+---@field pickup_target LuaEntity?
+---@field pickup_target_inventory defines.inventory?
+---@field drop_target LuaEntity?
+---@field drop_target_inventory defines.inventory?
 
 -- save a list of all valid targets, valid inventories for that target, and associated locale key for that inventory
 local proxy_targets = {
@@ -90,8 +97,12 @@ local function valid(metadata_index)
   -- if not valid, then remove entities (will most always be inserters being invalid)
   if not metadata then return true end
   if not metadata.inserter.valid or (metadata.pickup_target and not metadata.pickup_target.valid) or (metadata.drop_target and not metadata.drop_target.valid) then
-    game.print("Invalid programmable inserter data found. BEFORE SAVING, consider submitting a copy of your current save to the tracking issue: https://github.com/pyanodon/pybugreports/issues/1562")
-    log(string.format("Found invalid inserter metadata at index %i! dump:\n%s", metadata_index, serpent.block(storage.programmable_inserters[metadata_index])))
+    py.log.warning(string.format("Found invalid inserter metadata at index %i. dump:\n%s", metadata_index, serpent.block(storage.programmable_inserters[metadata_index])), "pYcoalprocessing programmable inserters")
+    if metadata.drop_target or metadata.pickup_target then
+      game.print("Invalid programmable inserter data found. BEFORE SAVING, consider submitting a copy of your current save to the tracking issue: https://github.com/pyanodon/pybugreports/issues/1562")
+    else
+      py.log.warning("Since only the inserter was noted as invalid, the user has not been informed.", "pYcoalprocessing programmable inserters")
+    end
     if metadata.pickup_target and metadata.pickup_target.valid then metadata.pickup_target.destroy() end
     if metadata.drop_target and metadata.drop_target.valid then metadata.drop_target.destroy() end
     storage.programmable_inserters[metadata_index] = nil
@@ -110,6 +121,10 @@ end)
 local function update_targets(inserter)
   if not inserter or not storage.programmable_inserters[inserter.unit_number] or not valid(inserter.unit_number) then return end
   local metadata = storage.programmable_inserters[inserter.unit_number]
+  if not metadata.drop_target and not metadata.pickup_target then
+    storage.programmable_inserters[inserter.unit_number] = nil
+    return -- clear data, its no longer required
+  end
   for index, entity in pairs{
     drop_target = metadata.drop_target,
     pickup_target = metadata.pickup_target,
@@ -133,12 +148,16 @@ local function update_targets(inserter)
       if (target.type ~= "car" or target.name == "space-pod") and not target.prototype.hidden and proxy_targets[target.type][metadata[index .. "_inventory"]] then
         -- set new target and proper inventory target index
         entity.proxy_target_entity = target
-        entity.proxy_target_inventory = proxy_targets[target.type][metadata[index .. "_inventory"]]
+        entity.proxy_target_inventory = proxy_targets[target.type][metadata[index .. "_inventory"] --[[@as string]]]
         target.teleport(0) -- set it on top so its the default target
         inserter[index] = entity
         break
       end
     end
+  end
+  if not metadata.drop_target and not metadata.pickup_target then
+    storage.programmable_inserters[inserter.unit_number] = nil
+    return -- clear data, its no longer required
   end
 end
 
@@ -298,22 +317,22 @@ end)
 
 py.on_event(defines.events.on_gui_selection_state_changed, function (event)
   local element = event.element
-  if not element or element.get_mod() ~= "pycoalprocessing" or element.type ~= "drop-down" then return end
-
   local player = game.get_player(event.player_index)--[[@as LuaPlayer]]
-  local inserter = player.opened
-  if not inserter then return end
 
+  if not element or element.get_mod() ~= "pycoalprocessing" or element.type ~= "drop-down" or player.opened_gui_type ~= defines.gui_type.entity then return end
+
+  local entity = player.opened ---@cast entity LuaEntity
   local selection = element.items[element.selected_index][2][1]:sub(18)
-  
-  if inserter.type == "entity-ghost" then
-    local tags = inserter.tags or {}
+
+  if entity.type == "entity-ghost" then
+    local tags = entity.tags or {}
     tags["py-dynamic-inserter"] = tags["py-dynamic-inserter"] or {}
     tags["py-dynamic-inserter"][element.name .. "_inventory"] = element.selected_index ~= 1 and selection or nil
     if not tags["py-dynamic-inserter"].drop_target_inventory and not tags["py-dynamic-inserter"]--[[@as table]].pickup_target_inventory then tags["py-dynamic-inserter"] = nil end
-    inserter.tags = tags
+    entity.tags = tags
   else
-    local metadata = storage.programmable_inserters[inserter.unit_number] or { inserter = inserter }
+    ---@cast entity.unit_number -?
+    local metadata = storage.programmable_inserters[entity.unit_number] or { inserter = entity }
     -- "default" logic
     if element.selected_index == 1 then
       -- delete proxy container and remove it's reference
@@ -321,29 +340,29 @@ py.on_event(defines.events.on_gui_selection_state_changed, function (event)
       metadata[element.name] = nil
       metadata[element.name .. "_inventory"] = nil
       -- set target entity
-      inserter[element.name] = nil
+      entity[element.name] = nil
       -- remove from storage if neither exists
       if not metadata.drop_target and not metadata.pickup_target then
-        storage.programmable_inserters[inserter.unit_number] = nil
+        storage.programmable_inserters[entity.unit_number] = nil
       end
     else
       -- save the target inventory
       metadata[element.name .. "_inventory"] = selection
       -- create proxy container if required
-      metadata[element.name] = metadata[element.name] or inserter.surface--[[@cast -?]].create_entity{
+      metadata[element.name] = metadata[element.name] or entity.surface--[[@cast -?]].create_entity{
         name = "py-dynamic-inserter-target",
-        force = inserter.force,
-        position = inserter[element.name:sub(1, -7) .. "position"]
+        force = entity.force,
+        position = entity[element.name:sub(1, -7) .. "position"]
       }--[[@as LuaSurface.create_entity_param]]
       -- set target entity
-      inserter[element.name] = metadata[element.name]
+      entity[element.name] = metadata[element.name]
       
-      storage.programmable_inserters[inserter.unit_number] = metadata
-      update_targets(inserter)
+      storage.programmable_inserters[entity.unit_number] = metadata
+      update_targets(entity)
     end
   end
 
-  update_gui(inserter, event.player_index)
+  update_gui(entity, event.player_index)
 end)
 
 py.on_event(py.events.on_gui_click(), function (event)
@@ -368,7 +387,7 @@ local search_range = script.active_mods.bobinserters and 4 or script.active_mods
 py.on_event(py.events.on_built(), function (event) 
   if event.entity.type == "inserter" and event.tags and event.tags["py-dynamic-inserter"] then
     -- create relevant entities
-    local metadata = event.tags["py-dynamic-inserter"]
+    local metadata = event.tags["py-dynamic-inserter"] ---@cast metadata ProgrammableInserterData
     metadata.inserter = event.entity
     for index in pairs(metadata) do
       if index:sub(-9) == "inventory" then
@@ -380,7 +399,7 @@ py.on_event(py.events.on_built(), function (event)
       end
     end
     -- save data to storage
-    storage.programmable_inserters[event.entity.unit_number] = metadata
+    storage.programmable_inserters[event.entity.unit_number --[[@as uint]]] = metadata
     update_targets(event.entity)
   elseif (event.entity.type ~= "car" or event.entity.name == "space-pod") and proxy_targets[event.entity.type] then
     -- connect proxies to newly created entity
@@ -410,7 +429,7 @@ py.on_event(py.events.on_destroyed(), function (event)
   for _, entity in pairs(storage.programmable_inserters[event.entity.unit_number]) do
     if entity.type == "proxy-container" and entity.valid then entity.destroy() end
   end
-  storage.programmable_inserters[event.entity.unit_number] = nil
+  storage.programmable_inserters[event.entity.unit_number --[[@as uint]]] = nil
 end)
 
 py.on_event(defines.events.on_player_rotated_entity, function (event)
@@ -446,7 +465,6 @@ py.on_event(defines.events.on_entity_settings_pasted, function (event)
       storage.programmable_inserters[destination.unit_number] = nil
     elseif data and storage.programmable_inserters[destination.unit_number] then
       -- just update things
-      local metadata = storage.programmable_inserters[destination.unit_number]
       metadata.drop_target_inventory = data.drop_target_inventory
       if not metadata.drop_target and metadata.drop_target_inventory then
         metadata.drop_target = destination.surface.create_entity{
@@ -494,7 +512,6 @@ py.on_event(defines.events.on_entity_settings_pasted, function (event)
       update_targets(destination)
     end
   end
-
 end)
 
 ---@param event EventData.on_player_setup_blueprint
@@ -507,7 +524,7 @@ py.on_event(defines.events.on_player_setup_blueprint, function (event)
   local entities = blueprint.get_blueprint_entities()
   if not entities then return end
   -- update entities
-  local mapping -- we might need it, might not
+  local mapping ---@cast mapping table<uint32, LuaEntity> -- we might need it, might not
   for index, entity in pairs(entities) do
     -- add tags and remove proxy inventories as necessary
     if prototypes.entity[entity.name].type == "inserter" then
@@ -518,8 +535,8 @@ py.on_event(defines.events.on_player_setup_blueprint, function (event)
         elseif storage.programmable_inserters[mapping[index].unit_number] then
           -- we only need to add data if data is in storage
           blueprint.set_blueprint_entity_tag(index, "py-dynamic-inserter", {
-            drop_target_inventory = storage.programmable_inserters[mapping[index].unit_number].drop_target_inventory,
-            pickup_target_inventory = storage.programmable_inserters[mapping[index].unit_number].pickup_target_inventory
+            drop_target_inventory = storage.programmable_inserters[mapping[index].unit_number --[[@as uint]]].drop_target_inventory,
+            pickup_target_inventory = storage.programmable_inserters[mapping[index].unit_number --[[@as uint]]].pickup_target_inventory
           })
         end
       end
