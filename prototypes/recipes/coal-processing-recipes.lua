@@ -63,6 +63,10 @@ RECIPE{
     order = "h",
 }:add_unlock("ralesia")
 
+if mods.pyrawores then
+    RECIPE("ralesia"):replace_ingredient_unsafe("water", {type = "fluid", name = "hydrogen", amount = 300})
+end
+
 RECIPE{
     type = "recipe",
     name = "rich-clay",
@@ -164,6 +168,11 @@ RECIPE{
     order = "n",
 }:add_unlock("lab-instrument")
 
+if mods.pyrawores then
+    RECIPE("equipment-chassi"):replace_ingredient_unsafe("copper-plate", "tin-plate")
+    RECIPE("equipment-chassi"):replace_ingredient_unsafe("iron-plate", "duralumin")
+end
+
 RECIPE{
     type = "recipe",
     name = "lab-instrument",
@@ -203,6 +212,10 @@ RECIPE{
     subgroup = "py-items-hpf",
     order = "f",
 }:add_unlock("lab-instrument")
+
+if mods.pyrawores then
+    RECIPE("lens"):remove_ingredient("molten-glass"):add_ingredient_unsafe{type = "fluid", name = "molten-glass", amount = 100, fluidbox_index = 2}
+end
 
 RECIPE{
     type = "recipe",
@@ -324,6 +337,10 @@ RECIPE{
     order = "j",
 }:add_unlock("tar-processing")
 
+if mods.pyrawores then
+    RECIPE("tar-gasification"):remove_ingredient("water"):add_ingredient_unsafe{type = "fluid", name = "pressured-air", amount = 50}
+end
+
 RECIPE{
     type = "recipe",
     name = "coal-fawogae",
@@ -343,6 +360,10 @@ RECIPE{
     order = "g",
 }:add_unlock("coal-processing-1")
 
+if mods.pyrawores then
+    RECIPE("coal-fawogae"):replace_result_unsafe("coal", "raw-coal", 3)
+end
+
 RECIPE{
     type = "recipe",
     name = "coke-coal",
@@ -361,6 +382,10 @@ RECIPE{
     subgroup = "py-items-hpf",
     order = "h",
 }:add_unlock("coal-processing-1")
+
+if mods.pyrawores then
+    RECIPE("coke-coal"):replace_ingredient_unsafe("coal", "raw-coal", 10)
+end
 
 RECIPE{
     type = "recipe",
@@ -520,7 +545,7 @@ RECIPE{
     main_product = "syngas",
 }:add_unlock("coal-processing-3")
 
-RECIPE{
+local nichrome = RECIPE{
     type = "recipe",
     name = "nichrome",
     categories = {"hpf"},
@@ -535,6 +560,11 @@ RECIPE{
         {type = "item", name = "nichrome", amount = 1},
     },
 }:add_unlock("chromium")
+
+if mods.pyrawores then
+    RECIPE("nichrome"):replace_ingredient_unsafe("water", {type = "fluid", name = "nitrogen", amount = 100})
+    RECIPE("nichrome"):replace_ingredient_unsafe("iron-plate", "nickel-plate")
+end
 
 RECIPE{
     type = "recipe",
@@ -552,6 +582,10 @@ RECIPE{
         {type = "item", name = "active-carbon", amount = 5},
     },
 }:add_unlock("filtration")
+
+if mods.pyrawores then
+    RECIPE("active-carbon"):remove_ingredient("water"):add_ingredient_unsafe{type = "fluid", name = "nitrogen", amount = 50}:add_ingredient_unsafe{type = "item", name = "sodium-hydroxide", amount = 4}
+end
 
 RECIPE{
     type = "recipe",
@@ -573,6 +607,10 @@ RECIPE{
     icon_size = 32,
     order = "d [syn-gas]",
 }:add_unlock("filtration")
+
+if mods.pyrawores then
+    RECIPE("zinc-chloride"):replace_ingredient_unsafe("iron-plate", "zinc-plate"):replace_ingredient_unsafe("water", {type = "fluid", name = "hydrogen-chloride", amount = 20}):remove_ingredient("copper-plate"):add_result{type = "fluid", name = "hydrogen", amount = 20}
+end
 
 RECIPE{
     type = "recipe",
@@ -674,6 +712,14 @@ RECIPE{
     main_product = "niobium-oxide",
 }:add_unlock("niobium")
 
+if mods.pyrawores then
+    RECIPE("niobium-oxide"):replace_ingredient_unsafe("water", {type = "fluid", name = "nitrogen", amount = 250})
+end
+
+if mods.pyhightech then
+    RECIPE("niobium-oxide"):replace_ingredient_unsafe("water", {type = "fluid", name = "ammonia", amount = 250})
+end
+
 RECIPE{
     type = "recipe",
     name = "niobium-plate",
@@ -689,6 +735,10 @@ RECIPE{
     },
     main_product = "niobium-plate",
 }:add_unlock("niobium")
+
+if mods.pyrawores then
+    RECIPE("niobium-plate"):replace_ingredient_unsafe("coal", "salt").categories = {"electrolyzer"}
+end
 
 RECIPE{
     type = "recipe",
@@ -805,6 +855,10 @@ RECIPE{
     order = "f",
 }:add_unlock("chromium")
 
+if mods.pyrawores then
+    RECIPE("richdust-separation"):replace_result_unsafe("chromite-sand", "chromite-sand", 3)
+end
+
 RECIPE{
     type = "recipe",
     name = "organic-solvent",
@@ -911,6 +965,10 @@ RECIPE{
     order = "a",
 }:add_unlock("chromium")
 
+if mods.pyrawores then
+    data.raw.recipe["making-chromium"] = nil
+end
+
 RECIPE{
     type = "recipe",
     name = "wood-to-coal",
@@ -997,6 +1055,11 @@ RECIPE{
     order = "i",
 }:add_unlock("advanced-oil-processing")
 
+if mods.pyrawores then
+    RECIPE("oleochemicals-distilation"):replace_result_unsafe("coal", "raw-coal", 4)
+    RECIPE("oleochemicals-distilation"):replace_ingredient_unsafe("water", {type = "fluid", name = "oxygen", amount = 400})
+end
+
 RECIPE{
     type = "recipe",
     name = "oleo-gasification",
@@ -1014,6 +1077,10 @@ RECIPE{
     },
     main_product = "aromatics",
 }:add_unlock("mukmoux")
+
+if mods.pyrawores then
+    RECIPE("oleo-gasification"):replace_ingredient_unsafe("water", {type = "fluid", name = "oxygen", amount = 250})
+end
 --)) Coal Processing 2 ((--
 
 --(( Coal Processing 3 ))--

@@ -136,6 +136,10 @@ RECIPE{
     order = "f",
 }
 
+if mods.pyrawores then
+    RECIPE("flask"):remove_ingredient("molten-glass"):add_ingredient_unsafe{type = "fluid", name = "molten-glass", amount = 200, fluidbox_index = 2}
+end
+
 RECIPE{
     type = "recipe",
     name = "automation-science-pack",
@@ -157,7 +161,7 @@ RECIPE{
     enabled = false,
     energy_required = 2,
     ingredients = {
-        {type = "fluid", name = "steam", amount = 400},
+        {type = "fluid", name = "steam", amount = 400, minimum_temperature = 100},
     },
     results = {
         {type = "fluid", name = "water", amount = 400, temperature = 100},
@@ -176,7 +180,7 @@ RECIPE{
     enabled = false,
     energy_required = 2,
     ingredients = {
-        {type = "fluid", name = "steam", amount = 400},
+        {type = "fluid", name = "steam", amount = 400, minimum_temperature = 200},
     },
     results = {
         {type = "fluid", name = "water", amount = 400, temperature = 200},
@@ -382,6 +386,14 @@ RECIPE{
     },
 }:add_unlock("battery")
 
+if mods.pyrawores then
+    RECIPE("nas-battery"):replace_ingredient_unsafe("copper-ore", "sodium-hydroxide"):add_ingredient_unsafe{type = "item", name = "lead-plate", amount = 6}
+end
+
+if mods.pyhightech then
+    RECIPE("nas-battery"):add_ingredient_unsafe{type = "item", name = "rayon", amount = 2}
+end
+
 RECIPE{
     type = "recipe",
     name = "fluegas-filtration",
@@ -450,6 +462,11 @@ RECIPE{
     main_product = "glass-core",
 }:add_unlock("fine-electronics")
 
+if mods.pyrawores then
+    RECIPE("glass-core"):remove_ingredient("molten-glass"):add_ingredient_unsafe{type = "fluid", name = "molten-glass", amount = 100, fluidbox_index = 2}
+    RECIPE("glass-core"):replace_ingredient_unsafe("steel-plate", "silver-plate")
+end
+
 RECIPE{
     type = "recipe",
     name = "cladding",
@@ -465,6 +482,14 @@ RECIPE{
     },
     main_product = "cladding",
 }:add_unlock("fine-electronics")
+
+if mods.pyrawores then
+    RECIPE("cladding"):remove_ingredient("molten-glass"):add_ingredient_unsafe{type = "item", name = "glass", amount = 5}
+end
+
+if mods.pyhightech then
+    RECIPE("cladding"):add_ingredient_unsafe{type = "fluid", name = "nitrobenzene", amount = 50}
+end
 
 RECIPE{
     type = "recipe",
@@ -482,6 +507,14 @@ RECIPE{
     main_product = "ppd",
 }:add_unlock("kevlar")
 
+if mods.pyrawores then
+    RECIPE("ppd"):replace_ingredient_unsafe("water", {type = "fluid", name = "hydrogen", amount = 500}):add_ingredient_unsafe{type = "fluid", name = "chlorine", amount = 400}.categories = {"electrolyzer"}
+end
+
+if mods.pyhightech then
+    RECIPE("ppd"):replace_ingredient_unsafe("aromatics", {type = "fluid", name = "nitrobenzene", amount = 50})
+end
+
 RECIPE{
     type = "recipe",
     name = "kevlar",
@@ -498,6 +531,10 @@ RECIPE{
     },
     main_product = "kevlar",
 }:add_unlock("kevlar")
+
+if mods.pyhightech then
+    RECIPE("kevlar"):add_ingredient_unsafe{type = "item", name = "nylon", amount = 5}
+end
 
 RECIPE{
     type = "recipe",
@@ -531,6 +568,10 @@ RECIPE{
     main_product = "nbfe-alloy",
 }:add_unlock("niobium")
 
+if mods.pyrawores then
+    RECIPE("nbfe-alloy"):replace_category("hpf", "py-rawores-smelter")
+end
+
 RECIPE{
     type = "recipe",
     name = "nbfe-coating",
@@ -563,6 +604,10 @@ RECIPE{
     main_product = "cladded-core",
 }:add_unlock("fine-electronics")
 
+if mods.pyrawores then
+    RECIPE("cladded-core"):add_ingredient_unsafe{type = "item", name = "aramid", amount = 1}
+end
+
 RECIPE{
     type = "recipe",
     name = "copper-coating",
@@ -580,6 +625,11 @@ RECIPE{
     main_product = "copper-coating",
 }:add_unlock("fine-electronics")
 
+if mods.pyrawores then
+    RECIPE("copper-coating").categories = {"electrolyzer"}
+    RECIPE("copper-coating"):replace_ingredient_unsafe("organic-solvent", {type = "fluid", name = "water-saline", amount = 100})
+end
+
 RECIPE{
     type = "recipe",
     name = "optical-fiber",
@@ -595,6 +645,10 @@ RECIPE{
     },
     main_product = "optical-fiber",
 }:add_unlock("fine-electronics")
+
+if mods.pyrawores then
+    RECIPE("optical-fiber"):remove_ingredient("plastic-bar"):add_ingredient{type = "item", name = "plastic-bar", amount = 5}
+end
 
 RECIPE{
     type = "recipe",
@@ -613,6 +667,10 @@ RECIPE{
     main_product = "biofilm",
 }:add_unlock("biofilm")
 
+if mods.pyhightech then
+    RECIPE("biofilm"):add_ingredient_unsafe{type = "item", name = "rayon", amount = 2}
+end
+
 RECIPE{
     type = "recipe",
     name = "filtration-media",
@@ -629,6 +687,10 @@ RECIPE{
     },
     main_product = "filtration-media",
 }:add_unlock("advanced-oil-processing")
+
+if mods.pyrawores then
+    RECIPE("filtration-media"):add_ingredient_unsafe{type = "item", name = "glass", amount = 6}
+end
 
 RECIPE{
     type = "recipe",
