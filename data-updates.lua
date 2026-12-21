@@ -26,9 +26,9 @@ RECIPE("niobium-pipe-to-ground"):remove_unlock("py-storage-tanks"):add_unlock("n
 
 RECIPE("small-electric-pole"):replace_result("small-electric-pole", {type = "item", name = "small-electric-pole", amount = 1})
 
-RECIPE("medium-electric-pole"):add_ingredient {type = "item", name = "niobium-plate", amount = 1}:replace_ingredient("copper-plate", {type = "item", name = "copper-cable", amount = 5}):replace_ingredient("iron-stick", {type = "item", name = "nbfe-alloy", amount = 2}):remove_ingredient("steel-plate")
+RECIPE("medium-electric-pole"):add_ingredient{type = "item", name = "niobium-plate", amount = 1}:replace_ingredient("copper-plate", {type = "item", name = "copper-cable", amount = 5}):replace_ingredient("iron-stick", {type = "item", name = "nbfe-alloy", amount = 2}):remove_ingredient("steel-plate")
 
-RECIPE("big-electric-pole"):remove_ingredient("steel-plate"):remove_ingredient("copper-plate"):add_ingredient {type = "item", name = "niobium-plate", amount = 2}:add_ingredient {type = "item", name = "copper-cable", amount = 15}:replace_ingredient("iron-stick", {type = "item", name = "steel-plate", amount = 6})
+RECIPE("big-electric-pole"):remove_ingredient("steel-plate"):remove_ingredient("copper-plate"):add_ingredient{type = "item", name = "niobium-plate", amount = 2}:add_ingredient{type = "item", name = "copper-cable", amount = 15}:replace_ingredient("iron-stick", {type = "item", name = "steel-plate", amount = 6})
 
 RECIPE("chemical-plant"):remove_unlock("oil-processing"):hide()
 ENTITY("chemical-plant"):hide()
@@ -42,7 +42,7 @@ require "prototypes/recipes/fuel-canister-recipes"
 require "prototypes/updates/base-oil"
 
 --add handcrafting to player character
-for _, player_type in pairs {"character", "god-controller"} do
+for _, player_type in pairs{"character", "god-controller"} do
     for _, player in pairs(data.raw[player_type]) do
         player.crafting_categories = player.crafting_categories or {}
         table.insert(player.crafting_categories, "handcrafting")
@@ -190,31 +190,31 @@ local recipes_list =
     "tpa",
     "wood-to-coal",
     "zinc-chloride",
-    "niobium-plate"
+    "niobium-plate",
 }
 
 --adding to module limitation list
 py.allow_productivity(recipes_list)
 
 RECIPE("beacon")
-    :add_ingredient {type = "item", name = "sc-engine", amount = 2}
-    :add_ingredient {type = "item", name = "magnetic-ring", amount = 10}
-    :add_ingredient {type = "item", name = "intelligent-unit", amount = 1}
-    :add_ingredient {type = "item", name = "parametric-oscilator", amount = 1}
-    :add_ingredient {type = "item", name = "biopolymer", amount = 10}
-    :add_ingredient {type = "item", name = "super-alloy", amount = 10}
-    :add_ingredient {type = "item", name = "tower-mk04", amount = 1}
-    :add_ingredient {type = "item", name = "processing-unit", amount = 5}
-    :add_ingredient {type = "item", name = "metastable-quasicrystal", amount = 1}
-    :add_ingredient {type = "fluid", name = "r4", amount = 100}
+    :add_ingredient{type = "item", name = "sc-engine", amount = 2}
+    :add_ingredient{type = "item", name = "magnetic-ring", amount = 10}
+    :add_ingredient{type = "item", name = "intelligent-unit", amount = 1}
+    :add_ingredient{type = "item", name = "parametric-oscilator", amount = 1}
+    :add_ingredient{type = "item", name = "biopolymer", amount = 10}
+    :add_ingredient{type = "item", name = "super-alloy", amount = 10}
+    :add_ingredient{type = "item", name = "tower-mk04", amount = 1}
+    :add_ingredient{type = "item", name = "processing-unit", amount = 5}
+    :add_ingredient{type = "item", name = "metastable-quasicrystal", amount = 1}
+    :add_ingredient{type = "fluid", name = "r4", amount = 100}
 if mods.pyalternativeenergy then RECIPE("beacon"):replace_category("crafting", "crafting-with-fluid") end
 
 RECIPE("beacon-mk01")
-    :add_ingredient {type = "item", name = "self-assembly-monolayer", amount = 1}
-    :add_ingredient {type = "item", name = "mechanical-parts-02", amount = 1}
-    :add_ingredient {type = "item", name = "eva", amount = 10}
-    :add_ingredient {type = "item", name = "stainless-steel", amount = 10}
-    :add_ingredient {type = "item", name = "tower-mk02", amount = 1}
+    :add_ingredient{type = "item", name = "self-assembly-monolayer", amount = 1}
+    :add_ingredient{type = "item", name = "mechanical-parts-02", amount = 1}
+    :add_ingredient{type = "item", name = "eva", amount = 10}
+    :add_ingredient{type = "item", name = "stainless-steel", amount = 10}
+    :add_ingredient{type = "item", name = "tower-mk02", amount = 1}
 
 if register_cache_file ~= nil then
     register_cache_file({"pycoalprocessing"}, "__pycoalprocessing__/cached-configs/pycoalprocessing.lua")

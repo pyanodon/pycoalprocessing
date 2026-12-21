@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hpf",
     energy_required = 0.5,
@@ -12,8 +12,8 @@ RECIPE {
         {type = "item", name = "steam-engine",       amount = 1},
     },
     results = {
-        {type = "item", name = "hpf", amount = 1}
-    }
+        {type = "item", name = "hpf", amount = 1},
+    },
 }:add_unlock("coal-processing-1")
 
 for i = 1, 4 do
@@ -23,7 +23,7 @@ for i = 1, 4 do
     local icon = "__pycoalprocessinggraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -32,10 +32,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "p",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -57,7 +57,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 1
+                pollution = 1,
             },
         },
         energy_usage = (2 * i) .. "MW",
@@ -78,8 +78,8 @@ for i = 1, 4 do
                         width = 224,
                         height = 320,
                         animation_speed = 0.5,
-                        allow_reducing_frames = true
-                    }
+                        allow_reducing_frames = true,
+                    },
                 },
                 {
                     fadeout = true,
@@ -97,7 +97,7 @@ for i = 1, 4 do
                         animation_speed = 0.5,
                         allow_reducing_frames = true,
                         draw_as_glow = true,
-                    }
+                    },
                 },
             },
             animation = {
@@ -149,14 +149,14 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {3.0, 0.0}, direction = defines.direction.east}}
+                pipe_connections = {{flow_direction = "input", position = {3.0, 0.0}, direction = defines.direction.east}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-3.0, 0.0}, direction = defines.direction.west}}
+                pipe_connections = {{flow_direction = "output", position = {-3.0, 0.0}, direction = defines.direction.west}},
             },
         },
         impact_category = "metal",
@@ -164,12 +164,12 @@ for i = 1, 4 do
             sound = {filename = "__pycoalprocessinggraphics__/sounds/hpf.ogg"},
             idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/hpf.ogg", volume = 0.3},
         },
-    circuit_connector = circuit_connector_definitions["hpf"],
-    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
+        circuit_connector = circuit_connector_definitions["hpf"],
+        circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hpf-mk02",
     energy_required = 0.5,
@@ -184,11 +184,11 @@ RECIPE {
         {type = "item", name = "tin-plate",        amount = 30},
     },
     results = {
-        {type = "item", name = "hpf-mk02", amount = 1}
-    }
+        {type = "item", name = "hpf-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hpf-mk03",
     energy_required = 0.5,
@@ -205,15 +205,15 @@ RECIPE {
         {type = "item", name = "py-heat-exchanger",    amount = 1},
     },
     results = {
-        {type = "item", name = "hpf-mk03", amount = 1}
-    }
+        {type = "item", name = "hpf-mk03", amount = 1},
+    },
 }
 
 if mods.pyhightech then
-    RECIPE("hpf-mk03"):add_ingredient_unsafe {type = "item", name = "phosphate-glass", amount = 15}:add_ingredient_unsafe {type = "item", name = "heavy-fermion", amount = 10}:add_ingredient_unsafe {type = "item", name = "carbon-aerogel", amount = 10}
+    RECIPE("hpf-mk03"):add_ingredient_unsafe{type = "item", name = "phosphate-glass", amount = 15}:add_ingredient_unsafe{type = "item", name = "heavy-fermion", amount = 10}:add_ingredient_unsafe{type = "item", name = "carbon-aerogel", amount = 10}
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hpf-mk04",
     energy_required = 0.5,
@@ -229,10 +229,10 @@ RECIPE {
         {type = "item", name = "control-unit",          amount = 5},
     },
     results = {
-        {type = "item", name = "hpf-mk04", amount = 1}
-    }
+        {type = "item", name = "hpf-mk04", amount = 1},
+    },
 }
 
 if mods.pyhightech then
-    RECIPE("hpf-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe {type = "item", name = "superconductor-servomechanims", amount = 6}:add_ingredient_unsafe {type = "item", name = "quantum-vortex-storage-system", amount = 4}
+    RECIPE("hpf-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe{type = "item", name = "superconductor-servomechanims", amount = 6}:add_ingredient_unsafe{type = "item", name = "quantum-vortex-storage-system", amount = 4}
 end

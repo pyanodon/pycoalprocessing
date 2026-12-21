@@ -3,14 +3,14 @@ local pipes = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/methanol-reactor/pipe-ending-down.png",
         priority = "extra-high",
         width = 40,
-        height = 32
-    }
+        height = 32,
+    },
 }
 
 local pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.05, -0.75}, nil, nil, pipes)
 local pipe_covers = py.pipe_covers(true, true, true, true)
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "methanol-reactor",
     energy_required = 0.5,
@@ -20,11 +20,11 @@ RECIPE {
         {type = "item", name = "boiler",             amount = 2},
         {type = "item", name = "electronic-circuit", amount = 25},
         {type = "item", name = "steel-plate",        amount = 20},
-        {type = "item", name = "iron-gear-wheel",    amount = 15}
+        {type = "item", name = "iron-gear-wheel",    amount = 15},
     },
     results = {
-        {type = "item", name = "methanol-reactor", amount = 1}
-    }
+        {type = "item", name = "methanol-reactor", amount = 1},
+    },
 }:add_unlock("methanol-processing-1")
 
 if mods.pyrawores then
@@ -38,7 +38,7 @@ for i = 1, 4 do
     local icon = "__pycoalprocessinggraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -47,10 +47,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "q",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -72,7 +72,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 1
+                pollution = 1,
             },
         },
         energy_usage = i .. "MW",
@@ -87,7 +87,7 @@ for i = 1, 4 do
                         height = 247,
                         animation_speed = 0.4,
                         shift = {0.15, -0.79},
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/methanol-reactor/methanol-anim-mask.png",
@@ -99,9 +99,9 @@ for i = 1, 4 do
                         tint = py.tints[i],
                         shift = {0.15, -0.79},
                         allow_reducing_frames = true,
-                        draw_as_glow = true
-                    }
-                }
+                        draw_as_glow = true,
+                    },
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = true,
@@ -112,7 +112,7 @@ for i = 1, 4 do
                 pipe_covers = pipe_covers,
                 pipe_picture = pipe_picture,
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-0.5, -2.5}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "output", position = {-0.5, -2.5}, direction = defines.direction.north}},
             },
             --North, right
             {
@@ -120,7 +120,7 @@ for i = 1, 4 do
                 pipe_covers = pipe_covers,
                 pipe_picture = pipe_picture,
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {0.5, -2.5}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "output", position = {0.5, -2.5}, direction = defines.direction.north}},
             },
             --South, left
             {
@@ -128,7 +128,7 @@ for i = 1, 4 do
                 pipe_covers = pipe_covers,
                 pipe_picture = pipe_picture,
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-0.5, 2.5}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {-0.5, 2.5}, direction = defines.direction.south}},
             },
             --South, right
             {
@@ -136,7 +136,7 @@ for i = 1, 4 do
                 pipe_covers = pipe_covers,
                 pipe_picture = pipe_picture,
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {0.5, 2.5}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {0.5, 2.5}, direction = defines.direction.south}},
             },
             --West, top
             {
@@ -144,7 +144,7 @@ for i = 1, 4 do
                 pipe_covers = pipe_covers,
                 pipe_picture = pipe_picture,
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-2.5, -0.5}, direction = defines.direction.west}}
+                pipe_connections = {{flow_direction = "input", position = {-2.5, -0.5}, direction = defines.direction.west}},
             },
             --West, bottom
             {
@@ -152,7 +152,7 @@ for i = 1, 4 do
                 pipe_covers = pipe_covers,
                 pipe_picture = pipe_picture,
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-2.5, 0.5}, direction = defines.direction.west}}
+                pipe_connections = {{flow_direction = "input", position = {-2.5, 0.5}, direction = defines.direction.west}},
             },
             --East, top
             {
@@ -160,7 +160,7 @@ for i = 1, 4 do
                 pipe_covers = pipe_covers,
                 pipe_picture = pipe_picture,
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {2.5, -0.5}, direction = defines.direction.east}}
+                pipe_connections = {{flow_direction = "input", position = {2.5, -0.5}, direction = defines.direction.east}},
             },
             --East, bottom
             {
@@ -168,7 +168,7 @@ for i = 1, 4 do
                 pipe_covers = pipe_covers,
                 pipe_picture = pipe_picture,
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {2.5, 0.5}, direction = defines.direction.east}}
+                pipe_connections = {{flow_direction = "input", position = {2.5, 0.5}, direction = defines.direction.east}},
             },
         },
         impact_category = "metal",
@@ -176,12 +176,12 @@ for i = 1, 4 do
             sound = {filename = "__pycoalprocessinggraphics__/sounds/methanol-reactor.ogg"},
             idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/methanol-reactor.ogg", volume = 0.3},
         },
-    circuit_connector = circuit_connector_definitions["methanol-reactor"],
-    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
+        circuit_connector = circuit_connector_definitions["methanol-reactor"],
+        circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "methanol-reactor-mk02",
     energy_required = 0.5,
@@ -195,11 +195,11 @@ RECIPE {
         {type = "item", name = "duralumin",        amount = 20},
     },
     results = {
-        {type = "item", name = "methanol-reactor-mk02", amount = 1}
-    }
+        {type = "item", name = "methanol-reactor-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "methanol-reactor-mk03",
     energy_required = 0.5,
@@ -214,15 +214,15 @@ RECIPE {
         {type = "item", name = "nbti-alloy",            amount = 15},
     },
     results = {
-        {type = "item", name = "methanol-reactor-mk03", amount = 1}
-    }
+        {type = "item", name = "methanol-reactor-mk03", amount = 1},
+    },
 }
 
 if mods.pyhightech then
-    RECIPE("methanol-reactor-mk03"):add_ingredient_unsafe {type = "item", name = "biopolymer", amount = 30}:add_ingredient_unsafe {type = "item", name = "carbon-nanotube", amount = 30}:add_ingredient_unsafe {type = "item", name = "aerogel", amount = 15}
+    RECIPE("methanol-reactor-mk03"):add_ingredient_unsafe{type = "item", name = "biopolymer", amount = 30}:add_ingredient_unsafe{type = "item", name = "carbon-nanotube", amount = 30}:add_ingredient_unsafe{type = "item", name = "aerogel", amount = 15}
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "methanol-reactor-mk04",
     energy_required = 0.5,
@@ -237,13 +237,13 @@ RECIPE {
         {type = "item", name = "super-alloy",           amount = 10},
         {type = "item", name = "science-coating",       amount = 1},
         {type = "item", name = "control-unit",          amount = 3},
-        {type = "item", name = "wall-shield",           amount = 4}
+        {type = "item", name = "wall-shield",           amount = 4},
     },
     results = {
-        {type = "item", name = "methanol-reactor-mk04", amount = 1}
-    }
+        {type = "item", name = "methanol-reactor-mk04", amount = 1},
+    },
 }
 
 if mods.pyhightech then
-    RECIPE("methanol-reactor-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe {type = "item", name = "nems", amount = 5}:add_ingredient_unsafe {type = "item", name = "graphene-roll", amount = 15}
+    RECIPE("methanol-reactor-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe{type = "item", name = "nems", amount = 5}:add_ingredient_unsafe{type = "item", name = "graphene-roll", amount = 15}
 end

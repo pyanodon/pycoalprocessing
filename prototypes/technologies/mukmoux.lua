@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mukmoux",
     icon = "__pycoalprocessinggraphics__/graphics/technology/mukmoux.png",
@@ -10,8 +10,8 @@ TECHNOLOGY {
         count = 100,
         ingredients = {
             {"automation-science-pack", 1},
-            {"logistic-science-pack",   1}
+            {"logistic-science-pack",   1},
         },
-        time = 55
-    }
+        time = 55,
+    },
 }

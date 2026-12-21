@@ -14,7 +14,7 @@ remote.add_interface("pycoalprocessing", {
                 {type = "item",       name = "planter-box",                   quantity = 1},
                 {type = "item",       name = "small-parts-01",                quantity = 1},
                 {type = "item",       name = "automation-science-pack",       quantity = 1},
-                {type = "item",       name = "automation-science-pack",       quantity = 1000, next = "x10"},
+                {type = "item",       name = "automation-science-pack",       quantity = 1000,        next = "x10"},
 
                 {type = "group",      name = "Py Science 1"},
                 {type = "item",       name = "aluminium-plate",               quantity = 1},
@@ -39,7 +39,7 @@ remote.add_interface("pycoalprocessing", {
                 {type = "item",       name = "petri-dish-bacteria",           quantity = 1},
                 {type = "item",       name = "fawogae-substrate",             quantity = 1},
                 {type = "item",       name = "py-science-pack-1",             quantity = 1},
-                {type = "item",       name = "py-science-pack-1",             quantity = 1000, next = "x10"},
+                {type = "item",       name = "py-science-pack-1",             quantity = 1000,        next = "x10"},
 
                 {type = "group",      name = "Logistic"},
                 {type = "item",       name = "nexelit-plate",                 quantity = 1},
@@ -61,13 +61,13 @@ remote.add_interface("pycoalprocessing", {
                 {type = "item",       name = "solidified-sarcorus",           quantity = 1},
                 {type = "item",       name = "battery-mk01",                  quantity = 1},
                 {type = "item",       name = "logistic-science-pack",         quantity = 1},
-                {type = "item",       name = "logistic-science-pack",         quantity = 1000, next = "x10"},
+                {type = "item",       name = "logistic-science-pack",         quantity = 1000,        next = "x10"},
 
                 {type = "group",      name = "Military"},
                 {type = "item",       name = "piercing-rounds-magazine",      quantity = 1},
                 {type = "item",       name = "stone-wall",                    quantity = 1},
                 {type = "item",       name = "military-science-pack",         quantity = 1},
-                {type = "item",       name = "military-science-pack",         quantity = 1000, next = "x10"},
+                {type = "item",       name = "military-science-pack",         quantity = 1000,        next = "x10"},
 
                 {type = "group",      name = "Py Science 2"},
                 {type = "item",       name = "nichrome",                      quantity = 1},
@@ -94,7 +94,7 @@ remote.add_interface("pycoalprocessing", {
                 {type = "fluid",      name = "arqad-honey",                   quantity = 1},
                 {type = "fluid",      name = "flavonoids",                    quantity = 1},
                 {type = "item",       name = "py-science-pack-2",             quantity = 1},
-                {type = "item",       name = "py-science-pack-2",             quantity = 1000, next = "x10"},
+                {type = "item",       name = "py-science-pack-2",             quantity = 1000,        next = "x10"},
 
                 {type = "group",      name = "Chemical"},
                 {type = "item",       name = "electric-engine-unit",          quantity = 1},
@@ -114,7 +114,7 @@ remote.add_interface("pycoalprocessing", {
                 {type = "item",       name = "mechanical-parts-02",           quantity = 1},
                 {type = "item",       name = "stainless-steel",               quantity = 1},
                 {type = "item",       name = "chemical-science-pack",         quantity = 1},
-                {type = "item",       name = "chemical-science-pack",         quantity = 1000, next = "x10"},
+                {type = "item",       name = "chemical-science-pack",         quantity = 1000,        next = "x10"},
 
                 {type = "group",      name = "Py Science 3"},
                 {type = "item",       name = "biofilm",                       quantity = 1},
@@ -133,7 +133,7 @@ remote.add_interface("pycoalprocessing", {
                 {type = "item",       name = "negasium",                      quantity = 1},
                 {type = "item",       name = "re-magnet",                     quantity = 1},
                 {type = "item",       name = "py-science-pack-3",             quantity = 1},
-                {type = "item",       name = "py-science-pack-3",             quantity = 1000, next = "x10"},
+                {type = "item",       name = "py-science-pack-3",             quantity = 1000,        next = "x10"},
 
                 {type = "group",      name = "Production"},
                 {type = "item",       name = "lithium",                       quantity = 1},
@@ -154,7 +154,7 @@ remote.add_interface("pycoalprocessing", {
                 {type = "item",       name = "rocket-fuel",                   quantity = 1}, -- easy but for completeness' sake
                 {type = "fluid",      name = "tholins",                       quantity = 1},
                 {type = "item",       name = "production-science-pack",       quantity = 1},
-                {type = "item",       name = "production-science-pack",       quantity = 1000, next = "x10"},
+                {type = "item",       name = "production-science-pack",       quantity = 1000,        next = "x10"},
 
                 {type = "group",      name = "Py Science 4"},
                 {type = "item",       name = "th-oxide",                      quantity = 1},
@@ -179,7 +179,7 @@ remote.add_interface("pycoalprocessing", {
                 {type = "item",       name = "nonconductive-phazogen",        quantity = 1},
                 {type = "item",       name = "biopolymer",                    quantity = 1},
                 {type = "item",       name = "py-science-pack-4",             quantity = 1},
-                {type = "item",       name = "py-science-pack-4",             quantity = 1000, next = "x10"},
+                {type = "item",       name = "py-science-pack-4",             quantity = 1000,        next = "x10"},
 
                 -- Note: Aside from higher-tier processing recipes and AL modules, there really isn't much unlocked in the last two tiers
                 -- I've kept the direct science ingredients originally present here, but there's not much else to add
@@ -193,7 +193,7 @@ remote.add_interface("pycoalprocessing", {
                 {type = "item",       name = "superconductor-servomechanims", quantity = 1},
                 {type = "item",       name = "snarer-heart",                  quantity = 1},
                 {type = "item",       name = "utility-science-pack",          quantity = 1},
-                {type = "item",       name = "utility-science-pack",          quantity = 1000, next = "x10"},
+                {type = "item",       name = "utility-science-pack",          quantity = 1000,        next = "x10"},
 
                 {type = "group",      name = "Space"},
                 {type = "item",       name = "mechanical-parts-04",           quantity = 1},
@@ -207,7 +207,7 @@ remote.add_interface("pycoalprocessing", {
                 {type = "item",       name = "var-josephson-junction",        quantity = 1},
                 {type = "fluid",      name = "liquid-helium",                 quantity = 1},
                 {type = "item",       name = "space-science-pack",            quantity = 1},
-                {type = "item",       name = "space-science-pack",            quantity = 1000, next = "x10"},
+                {type = "item",       name = "space-science-pack",            quantity = 1000,        next = "x10"},
 
                 -- should possibly add upgraded versions of these
                 -- they're all (mostly) optional anyway
@@ -222,33 +222,33 @@ remote.add_interface("pycoalprocessing", {
                 {type = "item",       name = "tidal-mk01",                    quantity = 1},
                 {type = "item",       name = "hawt-turbine-mk01",             quantity = 1},
                 {type = "item",       name = "vawt-turbine-mk01",             quantity = 1},
-                {type = "item",       name = "lrf-building-mk01",             quantity = 1}, -- thermosolar mk01
-                {type = "item",       name = "solar-concentrator",            quantity = 1,    hidden = true}, -- thermosolar mk02
-                {type = "item",       name = "sut",                           quantity = 1,    hidden = true}, -- thermosolar mk03
-                {type = "item",       name = "solar-tower-building",          quantity = 1,    hidden = true}, -- thermosolar mk04
+                {type = "item",       name = "lrf-building-mk01",             quantity = 1},                          -- thermosolar mk01
+                {type = "item",       name = "solar-concentrator",            quantity = 1,           hidden = true}, -- thermosolar mk02
+                {type = "item",       name = "sut",                           quantity = 1,           hidden = true}, -- thermosolar mk03
+                {type = "item",       name = "solar-tower-building",          quantity = 1,           hidden = true}, -- thermosolar mk04
                 {type = "item",       name = "solar-panel-mk01",              quantity = 1},
                 {type = "item",       name = "nuclear-reactor-mk01",          quantity = 1},
                 {type = "item",       name = "mdh",                           quantity = 1},
                 {type = "item",       name = "fusion-reactor-mk01",           quantity = 1},
                 {type = "item",       name = "steam-turbine-mk01",            quantity = 1},
-                {type = "item",       name = "steam-turbine-mk02",            quantity = 1,    hidden = true},
-                {type = "item",       name = "steam-turbine-mk03",            quantity = 1,    hidden = true},
-                {type = "item",       name = "steam-turbine-mk04",            quantity = 1,    hidden = true},
+                {type = "item",       name = "steam-turbine-mk02",            quantity = 1,           hidden = true},
+                {type = "item",       name = "steam-turbine-mk03",            quantity = 1,           hidden = true},
+                {type = "item",       name = "steam-turbine-mk04",            quantity = 1,           hidden = true},
 
                 {type = "group",      name = "Flora and Fauna"},
                 -- autogenerated all tiers of AL module, inserted after ^ (see below)
                 -- this probably isn't very idiomatic lua but it works
                 {type = "item",       name = "tree-mk01",                     quantity = 1},
-                {type = "item",       name = "tree-mk02",                     quantity = 1,    hidden = true},
-                {type = "item",       name = "tree-mk03",                     quantity = 1,    hidden = true},
-                {type = "item",       name = "tree-mk04",                     quantity = 1,    hidden = true},
+                {type = "item",       name = "tree-mk02",                     quantity = 1,           hidden = true},
+                {type = "item",       name = "tree-mk03",                     quantity = 1,           hidden = true},
+                {type = "item",       name = "tree-mk04",                     quantity = 1,           hidden = true},
                 -- cottongut is cottongut, cottongut mk01-4 are studs
                 {type = "item",       name = "cottongut-mk01",                quantity = 1},
                 {type = "item",       name = "arqad-queen",                   quantity = 1},
                 {type = "item",       name = "zipir1",                        quantity = 1},
-                {type = "item",       name = "zipir2",                        quantity = 1,    hidden = true},
-                {type = "item",       name = "zipir3",                        quantity = 1,    hidden = true},
-                {type = "item",       name = "zipir4",                        quantity = 1,    hidden = true},
+                {type = "item",       name = "zipir2",                        quantity = 1,           hidden = true},
+                {type = "item",       name = "zipir3",                        quantity = 1,           hidden = true},
+                {type = "item",       name = "zipir4",                        quantity = 1,           hidden = true},
                 {type = "item",       name = "cridren",                       quantity = 1},
                 {type = "item",       name = "antelope",                      quantity = 1},
                 {type = "item",       name = "gobachov",                      quantity = 1},
@@ -259,9 +259,9 @@ remote.add_interface("pycoalprocessing", {
                 {type = "item",       name = "digosaurus",                    quantity = 1},
                 {type = "item",       name = "thikat",                        quantity = 1},
                 {type = "item",       name = "work-o-dile",                   quantity = 1},
-                {type = "alias",      name = "digosaurus-turd",  equals = "digosaurus",  quantity = 1},
-                {type = "alias",      name = "thikat-turd",      equals = "thikat",      quantity = 1},
-                {type = "alias",      name = "work-o-dile-turd", equals = "work-o-dile", quantity = 1},
+                {type = "alias",      name = "digosaurus-turd",               equals = "digosaurus",  quantity = 1},
+                {type = "alias",      name = "thikat-turd",                   equals = "thikat",      quantity = 1},
+                {type = "alias",      name = "work-o-dile-turd",              equals = "work-o-dile", quantity = 1},
 
                 -- This is a new group. Its purpose is to contain milestones for all the improved processing recipes.
                 -- Only the first (second unlocked) for each chain isn't hidden. Since milestones can only detect items
@@ -277,79 +277,79 @@ remote.add_interface("pycoalprocessing", {
                 {type = "item",       name = "crushed-coal",                  quantity = 1},
                 {type = "item",       name = "grade-3-ti",                    quantity = 1},
                 {type = "fluid",      name = "molten-aluminium",              quantity = 1},
-                {type = "fluid",      name = "molten-iron",                   quantity = 1,    hidden = true},
+                {type = "fluid",      name = "molten-iron",                   quantity = 1,           hidden = true},
                 {type = "item",       name = "grade-2-zinc",                  quantity = 1},
                 -- logi
-                {type = "item",       name = "coarse-coal",                   quantity = 1,    hidden = true},
-                {type = "fluid",      name = "molten-copper",                 quantity = 1,    hidden = true},
+                {type = "item",       name = "coarse-coal",                   quantity = 1,           hidden = true},
+                {type = "fluid",      name = "molten-copper",                 quantity = 1,           hidden = true},
                 {type = "item",       name = "warmer-stone-brick",            quantity = 1}, -- hot air 2
-                {type = "item",       name = "unslimed-iron",                 quantity = 1,    hidden = true},
-                {type = "fluid",      name = "molten-lead",                   quantity = 1,    hidden = true},
-                {type = "fluid",      name = "molten-nickel",                 quantity = 1,    hidden = true},
-                {type = "fluid",      name = "molten-steel",                  quantity = 1,    hidden = true},
-                {type = "fluid",      name = "molten-tin",                    quantity = 1,    hidden = true},
-                {type = "fluid",      name = "molten-zinc",                   quantity = 1,    hidden = true},
-                {type = "fluid",      name = "molten-solder",                 quantity = 1,    hidden = true},
+                {type = "item",       name = "unslimed-iron",                 quantity = 1,           hidden = true},
+                {type = "fluid",      name = "molten-lead",                   quantity = 1,           hidden = true},
+                {type = "fluid",      name = "molten-nickel",                 quantity = 1,           hidden = true},
+                {type = "fluid",      name = "molten-steel",                  quantity = 1,           hidden = true},
+                {type = "fluid",      name = "molten-tin",                    quantity = 1,           hidden = true},
+                {type = "fluid",      name = "molten-zinc",                   quantity = 1,           hidden = true},
+                {type = "fluid",      name = "molten-solder",                 quantity = 1,           hidden = true},
                 -- NOTE: red-hot coke is covered by the Py Science 2 group
-                {type = "fluid",      name = "al-pulp-02",                    quantity = 1,    hidden = true},
+                {type = "fluid",      name = "al-pulp-02",                    quantity = 1,           hidden = true},
                 {type = "item",       name = "grade-4-chromite",              quantity = 1},
-                {type = "item",       name = "powdered-quartz",               quantity = 1,    hidden = true},
+                {type = "item",       name = "powdered-quartz",               quantity = 1,           hidden = true},
                 -- py2
-                {type = "fluid",      name = "sb-pulp-02",                    quantity = 1,    hidden = true},
-                {type = "fluid",      name = "molten-titanium",               quantity = 1,    hidden = true},
+                {type = "fluid",      name = "sb-pulp-02",                    quantity = 1,           hidden = true},
+                {type = "fluid",      name = "molten-titanium",               quantity = 1,           hidden = true},
                 -- chem (yes py2 has only two improved chains, I checked)
-                {type = "fluid",      name = "fines-pulp",                    quantity = 1,    hidden = true},
+                {type = "fluid",      name = "fines-pulp",                    quantity = 1,           hidden = true},
                 {type = "fluid",      name = "molten-nexelit",                quantity = 1},
-                {type = "item",       name = "purified-quartz",               quantity = 1,    hidden = true},
-                {type = "item",       name = "high-grade-alumina",            quantity = 1,    hidden = true},
-                {type = "fluid",      name = "molten-chromium",               quantity = 1,    hidden = true},
-                {type = "item",       name = "high-grade-copper",             quantity = 1,    hidden = true},
-                {type = "item",       name = "high-grade-iron",               quantity = 1,    hidden = true},
-                {type = "item",       name = "high-grade-lead",               quantity = 1,    hidden = true},
-                {type = "item",       name = "high-grade-nickel",             quantity = 1,    hidden = true},
-                {type = "item",       name = "hot-stone-brick",               quantity = 1,    hidden = true}, -- hot air 3
+                {type = "item",       name = "purified-quartz",               quantity = 1,           hidden = true},
+                {type = "item",       name = "high-grade-alumina",            quantity = 1,           hidden = true},
+                {type = "fluid",      name = "molten-chromium",               quantity = 1,           hidden = true},
+                {type = "item",       name = "high-grade-copper",             quantity = 1,           hidden = true},
+                {type = "item",       name = "high-grade-iron",               quantity = 1,           hidden = true},
+                {type = "item",       name = "high-grade-lead",               quantity = 1,           hidden = true},
+                {type = "item",       name = "high-grade-nickel",             quantity = 1,           hidden = true},
+                {type = "item",       name = "hot-stone-brick",               quantity = 1,           hidden = true}, -- hot air 3
                 {type = "fluid",      name = "molten-silver",                 quantity = 1},
-                {type = "item",       name = "high-grade-tin",                quantity = 1,    hidden = true},
-                {type = "item",       name = "high-grade-ti",                 quantity = 1,    hidden = true},
-                {type = "item",       name = "high-grade-zinc",               quantity = 1,    hidden = true},
+                {type = "item",       name = "high-grade-tin",                quantity = 1,           hidden = true},
+                {type = "item",       name = "high-grade-ti",                 quantity = 1,           hidden = true},
+                {type = "item",       name = "high-grade-zinc",               quantity = 1,           hidden = true},
                 -- py3
-                {type = "fluid",      name = "sb-11-conc",                    quantity = 1,    hidden = true},
+                {type = "fluid",      name = "sb-11-conc",                    quantity = 1,           hidden = true},
                 -- prod (yes seriously)
-                {type = "item",       name = "reduced-aluminium",             quantity = 1,    hidden = true},
-                {type = "item",       name = "reduced-chromium",              quantity = 1,    hidden = true},
-                {type = "item",       name = "reduced-copper",                quantity = 1,    hidden = true},
-                {type = "item",       name = "reduced-iron",                  quantity = 1,    hidden = true},
-                {type = "item",       name = "reduced-lead",                  quantity = 1,    hidden = true},
-                {type = "item",       name = "reduced-nickel",                quantity = 1,    hidden = true},
-                {type = "fluid",      name = "high-grade-quartz-pulp",        quantity = 1,    hidden = true},
-                {type = "item",       name = "high-grade-silver",             quantity = 1,    hidden = true},
-                {type = "item",       name = "sponge-iron",                   quantity = 1,    hidden = true}, -- steel 3
-                {type = "item",       name = "reduced-tin",                   quantity = 1,    hidden = true},
-                {type = "item",       name = "reduced-ti",                    quantity = 1,    hidden = true},
-                {type = "item",       name = "reduced-zinc",                  quantity = 1,    hidden = true},
-                {type = "item",       name = "monocrystalline-slab",          quantity = 1,    hidden = true}, -- silicon 3
-                {type = "fluid",      name = "molten-stainless-steel-p3",     quantity = 1,    hidden = true},
-                {type = "item",       name = "high-grade-nexelit",            quantity = 1,    hidden = true},
-                {type = "item",       name = "high-purified-sb",              quantity = 1,    hidden = true},
+                {type = "item",       name = "reduced-aluminium",             quantity = 1,           hidden = true},
+                {type = "item",       name = "reduced-chromium",              quantity = 1,           hidden = true},
+                {type = "item",       name = "reduced-copper",                quantity = 1,           hidden = true},
+                {type = "item",       name = "reduced-iron",                  quantity = 1,           hidden = true},
+                {type = "item",       name = "reduced-lead",                  quantity = 1,           hidden = true},
+                {type = "item",       name = "reduced-nickel",                quantity = 1,           hidden = true},
+                {type = "fluid",      name = "high-grade-quartz-pulp",        quantity = 1,           hidden = true},
+                {type = "item",       name = "high-grade-silver",             quantity = 1,           hidden = true},
+                {type = "item",       name = "sponge-iron",                   quantity = 1,           hidden = true}, -- steel 3
+                {type = "item",       name = "reduced-tin",                   quantity = 1,           hidden = true},
+                {type = "item",       name = "reduced-ti",                    quantity = 1,           hidden = true},
+                {type = "item",       name = "reduced-zinc",                  quantity = 1,           hidden = true},
+                {type = "item",       name = "monocrystalline-slab",          quantity = 1,           hidden = true}, -- silicon 3
+                {type = "fluid",      name = "molten-stainless-steel-p3",     quantity = 1,           hidden = true},
+                {type = "item",       name = "high-grade-nexelit",            quantity = 1,           hidden = true},
+                {type = "item",       name = "high-purified-sb",              quantity = 1,           hidden = true},
                 -- similarly to its predecessors, py4 has no improved chains
                 -- util
-                {type = "item",       name = "sintered-aluminium",            quantity = 1,    hidden = true},
-                {type = "item",       name = "sintered-chromium",             quantity = 1,    hidden = true},
-                {type = "fluid",      name = "conditioned-fines",             quantity = 1,    hidden = true},
-                {type = "item",       name = "sintered-copper",               quantity = 1,    hidden = true},
-                {type = "item",       name = "sintered-iron",                 quantity = 1,    hidden = true},
-                {type = "item",       name = "sintered-lead",                 quantity = 1,    hidden = true},
-                {type = "item",       name = "reduced-nexelit",               quantity = 1,    hidden = true},
-                {type = "item",       name = "sintered-nickel",               quantity = 1,    hidden = true},
-                {type = "item",       name = "high-grade-quartz",             quantity = 1,    hidden = true},
-                {type = "item",       name = "reduced-silver",                quantity = 1,    hidden = true},
-                {type = "item",       name = "sintered-tin",                  quantity = 1,    hidden = true},
-                {type = "item",       name = "sintered-ti",                   quantity = 1,    hidden = true},
-                {type = "item",       name = "sintered-zinc",                 quantity = 1,    hidden = true},
-                {type = "fluid",      name = "molten-super-steel-p2",         quantity = 1,    hidden = true},
+                {type = "item",       name = "sintered-aluminium",            quantity = 1,           hidden = true},
+                {type = "item",       name = "sintered-chromium",             quantity = 1,           hidden = true},
+                {type = "fluid",      name = "conditioned-fines",             quantity = 1,           hidden = true},
+                {type = "item",       name = "sintered-copper",               quantity = 1,           hidden = true},
+                {type = "item",       name = "sintered-iron",                 quantity = 1,           hidden = true},
+                {type = "item",       name = "sintered-lead",                 quantity = 1,           hidden = true},
+                {type = "item",       name = "reduced-nexelit",               quantity = 1,           hidden = true},
+                {type = "item",       name = "sintered-nickel",               quantity = 1,           hidden = true},
+                {type = "item",       name = "high-grade-quartz",             quantity = 1,           hidden = true},
+                {type = "item",       name = "reduced-silver",                quantity = 1,           hidden = true},
+                {type = "item",       name = "sintered-tin",                  quantity = 1,           hidden = true},
+                {type = "item",       name = "sintered-ti",                   quantity = 1,           hidden = true},
+                {type = "item",       name = "sintered-zinc",                 quantity = 1,           hidden = true},
+                {type = "fluid",      name = "molten-super-steel-p2",         quantity = 1,           hidden = true},
                 -- space sci
-                {type = "item",       name = "sintered-silver",               quantity = 1,    hidden = true},
-                {type = "item",       name = "sintered-nexelit",              quantity = 1,    hidden = true},
+                {type = "item",       name = "sintered-silver",               quantity = 1,           hidden = true},
+                {type = "item",       name = "sintered-nexelit",              quantity = 1,           hidden = true},
 
                 {type = "group",      name = "Progress"},
                 {type = "item",       name = "assembling-machine-1",          quantity = 1},
@@ -357,55 +357,55 @@ remote.add_interface("pycoalprocessing", {
                 {type = "item",       name = "electric-mining-drill",         quantity = 1},
                 {type = "item",       name = "py-burner",                     quantity = 1},
                 {type = "item",       name = "oil-boiler-mk01",               quantity = 1},
-                {type = "item",       name = "rail",                          quantity = 1000, next = "x10"},
+                {type = "item",       name = "rail",                          quantity = 1000,        next = "x10"},
                 {type = "item",       name = "cliff-explosives",              quantity = 1},
                 -- note: I've hidden most (even important) higher-tier items because, while still "milestones", they take up a lot of space
                 {type = "item",       name = "locomotive",                    quantity = 1},
-                {type = "item",       name = "mk02-locomotive",               quantity = 1,    hidden = true},
-                {type = "item",       name = "ht-locomotive",                 quantity = 1,    hidden = true},
-                {type = "item",       name = "mk04-locomotive",               quantity = 1,    hidden = true},
+                {type = "item",       name = "mk02-locomotive",               quantity = 1,           hidden = true},
+                {type = "item",       name = "ht-locomotive",                 quantity = 1,           hidden = true},
+                {type = "item",       name = "mk04-locomotive",               quantity = 1,           hidden = true},
                 {type = "item",       name = "py-construction-robot-mk01",    quantity = 1},
-                {type = "item",       name = "py-construction-robot-mk02",    quantity = 1,    hidden = true},
-                {type = "item",       name = "py-construction-robot-mk03",    quantity = 1,    hidden = true},
-                {type = "item",       name = "py-construction-robot-mk04",    quantity = 1,    hidden = true},
+                {type = "item",       name = "py-construction-robot-mk02",    quantity = 1,           hidden = true},
+                {type = "item",       name = "py-construction-robot-mk03",    quantity = 1,           hidden = true},
+                {type = "item",       name = "py-construction-robot-mk04",    quantity = 1,           hidden = true},
                 {type = "item",       name = "py-logistic-robot-mk01",        quantity = 1},
-                {type = "item",       name = "py-logistic-robot-mk02",        quantity = 1,    hidden = true},
-                {type = "item",       name = "py-logistic-robot-mk03",        quantity = 1,    hidden = true},
-                {type = "item",       name = "py-logistic-robot-mk04",        quantity = 1,    hidden = true},
+                {type = "item",       name = "py-logistic-robot-mk02",        quantity = 1,           hidden = true},
+                {type = "item",       name = "py-logistic-robot-mk03",        quantity = 1,           hidden = true},
+                {type = "item",       name = "py-logistic-robot-mk04",        quantity = 1,           hidden = true},
                 {type = "item",       name = "productivity-module",           quantity = 1},
-                {type = "item",       name = "productivity-module-2",         quantity = 1,    hidden = true},
-                {type = "item",       name = "productivity-module-3",         quantity = 1,    hidden = true},
+                {type = "item",       name = "productivity-module-2",         quantity = 1,           hidden = true},
+                {type = "item",       name = "productivity-module-3",         quantity = 1,           hidden = true},
                 {type = "item",       name = "speed-module",                  quantity = 1},
-                {type = "item",       name = "speed-module-2",                quantity = 1,    hidden = true},
-                {type = "item",       name = "speed-module-3",                quantity = 1,    hidden = true},
+                {type = "item",       name = "speed-module-2",                quantity = 1,           hidden = true},
+                {type = "item",       name = "speed-module-3",                quantity = 1,           hidden = true},
                 {type = "item",       name = "efficiency-module",             quantity = 1},
-                {type = "item",       name = "efficiency-module-2",           quantity = 1,    hidden = true},
-                {type = "item",       name = "efficiency-module-3",           quantity = 1,    hidden = true},
+                {type = "item",       name = "efficiency-module-2",           quantity = 1,           hidden = true},
+                {type = "item",       name = "efficiency-module-3",           quantity = 1,           hidden = true},
                 {type = "item",       name = "brain-cartridge-01",            quantity = 1},
-                {type = "item",       name = "brain-cartridge-02",            quantity = 1,    hidden = true},
-                {type = "item",       name = "brain-cartridge-03",            quantity = 1,    hidden = true},
-                {type = "item",       name = "brain-cartridge-04",            quantity = 1,    hidden = true},
+                {type = "item",       name = "brain-cartridge-02",            quantity = 1,           hidden = true},
+                {type = "item",       name = "brain-cartridge-03",            quantity = 1,           hidden = true},
+                {type = "item",       name = "brain-cartridge-04",            quantity = 1,           hidden = true},
                 {type = "item",       name = "beacon-mk01",                   quantity = 1},
                 {type = "item",       name = "beacon",                        quantity = 1},
                 {type = "item",       name = "caravan",                       quantity = 1},
                 {type = "item",       name = "flyavan",                       quantity = 1},
                 {type = "item",       name = "nukavan",                       quantity = 1},
                 -- see previous note about TURD upgraded creatures
-                {type = "alias",      name = "caravan-turd", equals = "caravan", quantity = 1},
-                {type = "alias",      name = "flyavan-turd", equals = "flyavan", quantity = 1},
-                {type = "alias",      name = "nukavan-turd", equals = "nukavan", quantity = 1},
+                {type = "alias",      name = "caravan-turd",                  equals = "caravan",     quantity = 1},
+                {type = "alias",      name = "flyavan-turd",                  equals = "flyavan",     quantity = 1},
+                {type = "alias",      name = "nukavan-turd",                  equals = "nukavan",     quantity = 1},
                 {type = "item",       name = "ocula",                         quantity = 1},
                 {type = "item",       name = "crawdad",                       quantity = 1},
                 {type = "item",       name = "dingrido",                      quantity = 1},
                 {type = "item",       name = "phadaisus",                     quantity = 1},
                 {type = "item",       name = "spidertron",                    quantity = 1},
-                {type = "item",       name = "wyrmhole",                       quantity = 1},
+                {type = "item",       name = "wyrmhole",                      quantity = 1},
                 {type = "item",       name = "bioport",                       quantity = 1},
                 {type = "technology", name = "pyrrhic",                       quantity = 1},
 
                 {type = "group",      name = "Kills"},
-                {type = "kill",       name = "character",                     quantity = 1,    next = "x5"},
-            }
+                {type = "kill",       name = "character",                     quantity = 1,           next = "x5"},
+            },
         }
 
         -- this could probably be imported from AL but whatever
@@ -473,7 +473,7 @@ remote.add_interface("pycoalprocessing", {
             end
         end
         return {
-            ["Full Py Mods"] = preset
+            ["Full Py Mods"] = preset,
         }
-    end
+    end,
 })

@@ -1,4 +1,4 @@
-data:extend {{
+data:extend{{
     type = "container",
     name = "py-logo-15tiles",
     icon = "__pycoalprocessinggraphics__/graphics/icons/py-logo-15tiles.png",
@@ -17,11 +17,11 @@ data:extend {{
         width = 1000,
         height = 298,
         shift = util.by_pixel(0, 0),
-        scale = 0.5
-    }
+        scale = 0.5,
+    },
 }}
 
-ITEM {
+ITEM{
     name = "py-logo-15tiles",
     type = "item",
     stack_size = 10,
@@ -30,10 +30,10 @@ ITEM {
     place_result = "py-logo-15tiles",
     flags = {},
     subgroup = "py-walls",
-    order = "zz"
+    order = "zz",
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-logo-15tiles",
     energy_required = 0.5,
@@ -44,6 +44,6 @@ RECIPE {
     },
     categories = {"crafting-with-fluid"},
     results = {
-        {type = "item", name = "py-logo-15tiles", amount = 1}
-    }
-}:add_unlock("py-asphalt-mk03"):add_ingredient {type = "fluid", name = "flue-gas", amount = 200}:add_ingredient {type = "item", name = "small-parts-01", amount = 10}
+        {type = "item", name = "py-logo-15tiles", amount = 1},
+    },
+}:add_unlock("py-asphalt-mk03"):add_ingredient{type = "fluid", name = "flue-gas", amount = 200}:add_ingredient{type = "item", name = "small-parts-01", amount = 10}

@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "acidgas",
     icon = "__pycoalprocessinggraphics__/graphics/icons/acidgas.png",
@@ -10,5 +10,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fluid-handling",
-    order = "f"
+    order = "f",
 }

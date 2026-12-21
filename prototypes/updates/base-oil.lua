@@ -14,9 +14,9 @@ RECIPE("coal-liquefaction"):remove_unlock("coal-liquefaction"):hide()
 
 TECHNOLOGY("oil-processing"):set("research_trigger", nil)
 
-TECHNOLOGY("flammables"):set_fields {enabled = false}:hide()
+TECHNOLOGY("flammables"):set_fields{enabled = false}:hide()
 
-TECHNOLOGY("coal-liquefaction"):set_fields {enabled = false}:hide()
+TECHNOLOGY("coal-liquefaction"):set_fields{enabled = false}:hide()
 
 TECHNOLOGY("lubricant"):remove_pack("chemical-science-pack"):remove_prereq("advanced-oil-processing")
 

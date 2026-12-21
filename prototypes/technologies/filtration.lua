@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "filtration",
     icon = "__pycoalprocessinggraphics__/graphics/technology/filtration-mk01.png",
@@ -10,13 +10,13 @@ TECHNOLOGY {
         count = 40,
         ingredients = {
             {"automation-science-pack", 1},
-            {"logistic-science-pack",   1}
+            {"logistic-science-pack",   1},
         },
-        time = 55
-    }
+        time = 55,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "filtration-mk02",
     icon = "__pycoalprocessinggraphics__/graphics/technology/filtration-mk02.png",
@@ -29,8 +29,8 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
-            {"chemical-science-pack",   1}
+            {"chemical-science-pack",   1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }

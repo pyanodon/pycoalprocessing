@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "flue-gas",
     icon = "__pycoalprocessinggraphics__/graphics/icons/flue-gas.png",

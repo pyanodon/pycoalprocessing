@@ -1,4 +1,4 @@
-ITEM {
+ITEM{
     type = "item",
     name = "ash",
     icon = "__pycoalprocessinggraphics__/graphics/icons/ash.png",
@@ -6,10 +6,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "ash",
-    stack_size = 1000
+    stack_size = 1000,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "chromium",
     icon = "__pycoalprocessinggraphics__/graphics/icons/chromium.png",
@@ -17,10 +17,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "chromium",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "gravel",
     icon = "__pycoalprocessinggraphics__/graphics/icons/gravel.png",
@@ -28,10 +28,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "gravel",
-    stack_size = 200
+    stack_size = 200,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "coke",
     fuel_value = "5MJ",
@@ -41,10 +41,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "coke",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "nichrome",
     icon = "__pycoalprocessinggraphics__/graphics/icons/nichrome.png",
@@ -52,10 +52,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "nichrome",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "iron-oxide",
     icon = "__pycoalprocessinggraphics__/graphics/icons/iron-oxide.png",
@@ -63,10 +63,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "iron-oxide",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "active-carbon",
     fuel_value = "15MJ",
@@ -76,10 +76,10 @@ ITEM {
     flags = {},
     subgroup = "py-items-hpf",
     order = "hpf-[active-carbon]",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "zinc-chloride",
     icon = "__pycoalprocessinggraphics__/graphics/icons/zinc-chloride.png",
@@ -87,10 +87,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "zinc-chloride",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "tailings-dust",
     icon = "__pycoalprocessinggraphics__/graphics/icons/tailings_dust.png",
@@ -98,10 +98,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "tailings-dust",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "soil",
     icon = "__pycoalprocessinggraphics__/graphics/icons/soil.png",
@@ -109,10 +109,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "soil",
-    stack_size = 200
+    stack_size = 200,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "nexelit-ore",
     icon = "__pycoalprocessinggraphics__/graphics/icons/mip/nexelit-ore.png",
@@ -123,15 +123,15 @@ ITEM {
         {size = 64, filename = "__pycoalprocessinggraphics__/graphics/icons/mip/nexelit-ore.png",   scale = 0.66},
         {size = 64, filename = "__pycoalprocessinggraphics__/graphics/icons/mip/nexelit-ore-1.png", scale = 0.66},
         {size = 64, filename = "__pycoalprocessinggraphics__/graphics/icons/mip/nexelit-ore-2.png", scale = 0.66},
-        {size = 64, filename = "__pycoalprocessinggraphics__/graphics/icons/mip/nexelit-ore-3.png", scale = 0.66}
+        {size = 64, filename = "__pycoalprocessinggraphics__/graphics/icons/mip/nexelit-ore-3.png", scale = 0.66},
     },
     flags = {},
     subgroup = "py-items",
     order = "g",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "drill-head",
     icon = "__pycoalprocessinggraphics__/graphics/icons/drill-head.png",
@@ -141,10 +141,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "sand",
     icon = "__pycoalprocessinggraphics__/graphics/icons/sand.png",
@@ -152,10 +152,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "sand",
-    stack_size = 200
+    stack_size = 200,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "pure-sand",
     icon = "__pycoalprocessinggraphics__/graphics/icons/pure-sand.png",
@@ -163,10 +163,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "pure-sand",
-    stack_size = 200
+    stack_size = 200,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "limestone",
     icon = "__pycoalprocessinggraphics__/graphics/icons/limestone.png",
@@ -174,10 +174,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "limestone",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "organics",
     icon = "__pycoalprocessinggraphics__/graphics/icons/organics.png",
@@ -190,7 +190,7 @@ ITEM {
     fuel_categories = {"biomass"},
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "coarse",
     icon = "__pycoalprocessinggraphics__/graphics/icons/coarse.png",
@@ -198,10 +198,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "coarse",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "rich-dust",
     icon = "__pycoalprocessinggraphics__/graphics/icons/richdust.png",
@@ -209,10 +209,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "rich-dust",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "coal-dust",
     icon = "__pycoalprocessinggraphics__/graphics/icons/coal_dust.png",
@@ -222,10 +222,10 @@ ITEM {
     fuel_categories = {"chemical"},
     subgroup = "py-items",
     order = "coal-dust",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "chromite-sand",
     icon = "__pycoalprocessinggraphics__/graphics/icons/chromite_sand.png",
@@ -233,10 +233,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "chromite-sand",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "nexelit-plate",
     icon = "__pycoalprocessinggraphics__/graphics/icons/nexelit-plate.png",
@@ -244,10 +244,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "nexelit-plate",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "sand-casting",
     icon = "__pycoalprocessinggraphics__/graphics/icons/sand-casting.png",
@@ -255,10 +255,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "sand-casting",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "lithium-peroxide",
     icon = "__pycoalprocessinggraphics__/graphics/icons/lithium-peroxide.png",
@@ -266,10 +266,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "nexelit-cartridge",
     icon = "__pycoalprocessinggraphics__/graphics/icons/nexelit-cartridge.png",
@@ -277,10 +277,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "saturated-nexelit-cartridge",
     icon = "__pycoalprocessinggraphics__/graphics/icons/saturated-nexelit-cartridge.png",
@@ -288,10 +288,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "lime",
     icon = "__pycoalprocessinggraphics__/graphics/icons/lime.png",
@@ -299,10 +299,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "fuelrod-mk01",
     fuel_value = "75MJ",
@@ -312,10 +312,10 @@ ITEM {
     flags = {},
     subgroup = "py-items-hpf",
     order = "hpf-[active-carbon]",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "fawogae",
     icon = "__pycoalprocessinggraphics__/graphics/icons/fawogae-icon.png",
@@ -323,10 +323,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "z",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "fawogae-substrate",
     icon = "__pycoalprocessinggraphics__/graphics/icons/fawogae-substrate.png",
@@ -334,10 +334,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "flask",
     icon = "__pycoalprocessinggraphics__/graphics/icons/mip/glassware-01.png",
@@ -354,10 +354,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "bonemeal",
     icon = "__pycoalprocessinggraphics__/graphics/icons/bonemeal.png",
@@ -365,10 +365,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "z",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "raw-borax",
     icon = "__pycoalprocessinggraphics__/graphics/icons/mip/raw-borax.png",
@@ -377,15 +377,15 @@ ITEM {
         {size = 64, filename = "__pycoalprocessinggraphics__/graphics/icons/mip/raw-borax.png",   scale = 0.66},
         {size = 64, filename = "__pycoalprocessinggraphics__/graphics/icons/mip/raw-borax-1.png", scale = 0.66},
         {size = 64, filename = "__pycoalprocessinggraphics__/graphics/icons/mip/raw-borax-2.png", scale = 0.66},
-        {size = 64, filename = "__pycoalprocessinggraphics__/graphics/icons/mip/raw-borax-3.png", scale = 0.66}
+        {size = 64, filename = "__pycoalprocessinggraphics__/graphics/icons/mip/raw-borax-3.png", scale = 0.66},
     },
     flags = {},
     subgroup = "py-items",
     order = "g",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "borax",
     icon = "__pycoalprocessinggraphics__/graphics/icons/mip/borax.png",
@@ -394,16 +394,16 @@ ITEM {
         {size = 64, filename = "__pycoalprocessinggraphics__/graphics/icons/mip/borax.png",   scale = 0.66},
         {size = 64, filename = "__pycoalprocessinggraphics__/graphics/icons/mip/borax-1.png", scale = 0.66},
         {size = 64, filename = "__pycoalprocessinggraphics__/graphics/icons/mip/borax-2.png", scale = 0.66},
-        {size = 64, filename = "__pycoalprocessinggraphics__/graphics/icons/mip/borax-3.png", scale = 0.66}
+        {size = 64, filename = "__pycoalprocessinggraphics__/graphics/icons/mip/borax-3.png", scale = 0.66},
     },
     flags = {},
     subgroup = "py-items",
     order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
 if not mods["pyalienlife"] then
-    ITEM {
+    ITEM{
         type = "item",
         name = "ralesia",
         icon = "__pycoalprocessinggraphics__/graphics/icons/ralesia.png",
@@ -411,14 +411,14 @@ if not mods["pyalienlife"] then
         flags = {},
         subgroup = "py-items",
         order = "g",
-        stack_size = 100
+        stack_size = 100,
     }
 else
-    ITEM {
+    ITEM{
         type = "module",
         name = "ralesia",
         icons = {
-            {icon = "__pyalienlifegraphics__/graphics/icons/ralesia.png"}
+            {icon = "__pyalienlifegraphics__/graphics/icons/ralesia.png"},
         },
         icon_size = 64,
         category = "ralesia",
@@ -431,7 +431,7 @@ else
     }
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "rich-clay",
     icon = "__pycoalprocessinggraphics__/graphics/icons/rich-clay.png",
@@ -439,10 +439,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "ground-sample01",
     icon = "__pycoalprocessinggraphics__/graphics/icons/ground-sample01.png",
@@ -450,10 +450,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "bio-sample01",
     icon = "__pycoalprocessinggraphics__/graphics/icons/bio-sample01.png",
@@ -461,10 +461,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "alien-sample01",
     icon = "__pycoalprocessinggraphics__/graphics/icons/alien-sample01.png",
@@ -472,10 +472,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "equipment-chassi",
     icon = "__pycoalprocessinggraphics__/graphics/icons/equipment-chassi.png",
@@ -483,10 +483,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "lab-instrument",
     icon = "__pycoalprocessinggraphics__/graphics/icons/mip/lab-05.png",
@@ -510,10 +510,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "lens",
     icon = "__pycoalprocessinggraphics__/graphics/icons/lens.png",
@@ -521,10 +521,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "boron-trioxide",
     icon = "__pycoalprocessinggraphics__/graphics/icons/boron-trioxide.png",
@@ -532,10 +532,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "ralesia-seeds",
     icon = "__pycoalprocessinggraphics__/graphics/icons/ralesia-seeds.png",
@@ -543,10 +543,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "niobium-ore",
     icon = "__pycoalprocessinggraphics__/graphics/icons/mip/niobium-ore.png",
@@ -557,25 +557,25 @@ ITEM {
         {size = 64, filename = "__pycoalprocessinggraphics__/graphics/icons/mip/niobium-ore.png",    scale = 0.66},
         {size = 64, filename = "__pycoalprocessinggraphics__/graphics/icons/mip/niobium-ore-01.png", scale = 0.66},
         {size = 64, filename = "__pycoalprocessinggraphics__/graphics/icons/mip/niobium-ore-02.png", scale = 0.66},
-        {size = 64, filename = "__pycoalprocessinggraphics__/graphics/icons/mip/niobium-ore-03.png", scale = 0.66}
+        {size = 64, filename = "__pycoalprocessinggraphics__/graphics/icons/mip/niobium-ore-03.png", scale = 0.66},
     },
     flags = {},
     subgroup = "py-items-hpf",
     order = "g",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "niobium-powder",
     icon = "__pycoalprocessinggraphics__/graphics/icons/niobium-powder.png",
     icon_size = 32,
     flags = {},
     subgroup = "py-crusher",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "niobium-dust",
     icon = "__pycoalprocessinggraphics__/graphics/icons/niobium-dust.png",
@@ -583,10 +583,10 @@ ITEM {
     flags = {},
     subgroup = "py-mill",
     --order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "niobium-concentrate",
     icon = "__pycoalprocessinggraphics__/graphics/icons/niobium-concentrate.png",
@@ -594,10 +594,10 @@ ITEM {
     flags = {},
     subgroup = "py-items-class",
     order = "d",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "mukmoux-fat",
     icon = "__pycoalprocessinggraphics__/graphics/icons/mukmoux-fat.png",
@@ -605,10 +605,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     --order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "niobium-oxide",
     icon = "__pycoalprocessinggraphics__/graphics/icons/niobium-oxide.png",
@@ -616,10 +616,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     --order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "niobium-plate",
     icon = "__pycoalprocessinggraphics__/graphics/icons/niobium-plate.png",
@@ -627,10 +627,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     --order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "glass-core",
     icon = "__pycoalprocessinggraphics__/graphics/icons/glass-core.png",
@@ -638,10 +638,10 @@ ITEM {
     flags = {},
     subgroup = "py-items-hpf",
     --order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "cladding",
     icon = "__pycoalprocessinggraphics__/graphics/icons/cladding.png",
@@ -649,10 +649,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     --order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "ppd",
     icon = "__pycoalprocessinggraphics__/graphics/icons/ppd.png",
@@ -660,10 +660,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     --order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "kevlar",
     icon = "__pycoalprocessinggraphics__/graphics/icons/kevlar.png",
@@ -671,10 +671,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     --order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "kevlar-coating",
     icon = "__pycoalprocessinggraphics__/graphics/icons/kevlar-coating.png",
@@ -682,10 +682,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     --order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "nbfe-alloy",
     icon = "__pycoalprocessinggraphics__/graphics/icons/nbfe-alloy.png",
@@ -693,10 +693,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     --order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "nbfe-coating",
     icon = "__pycoalprocessinggraphics__/graphics/icons/nbfe-coating.png",
@@ -704,10 +704,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     --order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "cladded-core",
     icon = "__pycoalprocessinggraphics__/graphics/icons/cladded-core.png",
@@ -715,10 +715,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     --order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "copper-coating",
     icon = "__pycoalprocessinggraphics__/graphics/icons/copper-coating.png",
@@ -726,10 +726,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     --order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "optical-fiber",
     icon = "__pycoalprocessinggraphics__/graphics/icons/optical-fiber.png",
@@ -737,10 +737,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     --order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "biofilm",
     icon = "__pycoalprocessinggraphics__/graphics/icons/biofilm.png",
@@ -748,10 +748,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     --order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "filtration-media",
     icon = "__pycoalprocessinggraphics__/graphics/icons/filtration-media.png",
@@ -759,10 +759,10 @@ ITEM {
     icon_size = 32,
     subgroup = "py-items",
     --order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "coal-briquette",
     fuel_value = "60MJ",
@@ -772,10 +772,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     --order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "crushed-iron",
     icon = "__pycoalprocessinggraphics__/graphics/icons/crusher/crushed-iron.png",
@@ -783,10 +783,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "crushed-copper",
     icon = "__pycoalprocessinggraphics__/graphics/icons/crusher/crushed-copper.png",
@@ -794,7 +794,7 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
 if mods.pyrawores then
@@ -802,7 +802,7 @@ if mods.pyrawores then
     ITEM("crushed-iron"):hide()
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "log",
     fuel_value = "4MJ",
@@ -822,10 +822,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "a2",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "treated-wood",
     icon = "__pycoalprocessinggraphics__/graphics/icons/treated-wood.png",
@@ -835,10 +835,10 @@ ITEM {
     order = "treated-wood",
     fuel_value = "4MJ",
     fuel_categories = {"biomass"},
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "empty-fuel-canister",
     icon = "__pycoalprocessinggraphics__/graphics/icons/jerry-can.png",
@@ -846,10 +846,10 @@ ITEM {
     flags = {},
     subgroup = "py-cans",
     order = "fuel-canister",
-    stack_size = 20
+    stack_size = 20,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "crushed-quartz",
     icon = "__pycoalprocessinggraphics__/graphics/icons/crushed-quartz.png",
@@ -857,10 +857,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "caa",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "powdered-quartz",
     icon = "__pycoalprocessinggraphics__/graphics/icons/powdered-quartz.png",
@@ -868,10 +868,10 @@ ITEM {
     flags = {},
     subgroup = "py-items",
     order = "cab",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "gunpowder",
     icon = "__pycoalprocessinggraphics__/graphics/icons/gunpowder.png",
@@ -881,5 +881,5 @@ ITEM {
     fuel_categories = {"chemical"},
     subgroup = "py-items",
     order = "caa",
-    stack_size = 100
+    stack_size = 100,
 }

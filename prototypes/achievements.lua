@@ -1,28 +1,28 @@
 local vanilla_achievements_to_disable = {
-    {cat = "research-achievement", name = "eco-unfriendly"},
-    {cat = "group-attack-achievement", name = "it-stinks-and-they-dont-like-it"},
-    {cat = "build-entity-achievement", name = "getting-on-track-like-a-pro"},
-    {cat = "produce-achievement", name = "mass-production-1"},
-    {cat = "produce-achievement", name = "mass-production-2"},
-    {cat = "produce-achievement", name = "mass-production-3"},
-    {cat = "produce-per-hour-achievement", name = "circuit-veteran-1"},
-    {cat = "produce-per-hour-achievement", name = "circuit-veteran-2"},
-    {cat = "produce-per-hour-achievement", name = "circuit-veteran-3"},
-    {cat = "produce-per-hour-achievement", name = "computer-age-1"},
-    {cat = "produce-per-hour-achievement", name = "computer-age-2"},
-    {cat = "produce-per-hour-achievement", name = "computer-age-3"},
-    {cat = "produce-per-hour-achievement", name = "iron-throne-1"},
-    {cat = "produce-per-hour-achievement", name = "iron-throne-2"},
-    {cat = "produce-per-hour-achievement", name = "iron-throne-3"},
+    {cat = "research-achievement",                             name = "eco-unfriendly"},
+    {cat = "group-attack-achievement",                         name = "it-stinks-and-they-dont-like-it"},
+    {cat = "build-entity-achievement",                         name = "getting-on-track-like-a-pro"},
+    {cat = "produce-achievement",                              name = "mass-production-1"},
+    {cat = "produce-achievement",                              name = "mass-production-2"},
+    {cat = "produce-achievement",                              name = "mass-production-3"},
+    {cat = "produce-per-hour-achievement",                     name = "circuit-veteran-1"},
+    {cat = "produce-per-hour-achievement",                     name = "circuit-veteran-2"},
+    {cat = "produce-per-hour-achievement",                     name = "circuit-veteran-3"},
+    {cat = "produce-per-hour-achievement",                     name = "computer-age-1"},
+    {cat = "produce-per-hour-achievement",                     name = "computer-age-2"},
+    {cat = "produce-per-hour-achievement",                     name = "computer-age-3"},
+    {cat = "produce-per-hour-achievement",                     name = "iron-throne-1"},
+    {cat = "produce-per-hour-achievement",                     name = "iron-throne-2"},
+    {cat = "produce-per-hour-achievement",                     name = "iron-throne-3"},
     {cat = "dont-use-entity-in-energy-production-achievement", name = "solaris"},
-    {cat = "kill-achievement", name = "steamrolled"},
-    {cat = "combat-robot-count-achievement", name = "minions"},
+    {cat = "kill-achievement",                                 name = "steamrolled"},
+    {cat = "combat-robot-count-achievement",                   name = "minions"},
     {cat = "dont-use-entity-in-energy-production-achievement", name = "steam-all-the-way"},
-    {cat = "dont-build-entity-achievement", name = "raining-bullets"},
-    {cat = "dont-build-entity-achievement", name = "logistic-network-embargo"},
-    {cat = "complete-objective-achievement", name = "no-time-for-chitchat"},
-    {cat = "complete-objective-achievement", name = "there-is-no-spoon"},
-    mods.pypetroleumhandling and {cat = "complete-objective-achievement", name = "smoke-me-a-kipper-i-will-be-back-for-breakfast"} or nil
+    {cat = "dont-build-entity-achievement",                    name = "raining-bullets"},
+    {cat = "dont-build-entity-achievement",                    name = "logistic-network-embargo"},
+    {cat = "complete-objective-achievement",                   name = "no-time-for-chitchat"},
+    {cat = "complete-objective-achievement",                   name = "there-is-no-spoon"},
+    mods.pypetroleumhandling and {cat = "complete-objective-achievement", name = "smoke-me-a-kipper-i-will-be-back-for-breakfast"} or nil,
 }
 
 for _, cheevo in pairs(vanilla_achievements_to_disable) do
@@ -53,7 +53,7 @@ data:extend
         amount = 1000000,
         icon = "__base__/graphics/achievement/mass-production-1.png",
         icon_size = 128,
-        limited_to_one_game = true
+        limited_to_one_game = true,
     },
     {
         type = "produce-achievement",
@@ -63,7 +63,7 @@ data:extend
         amount = 1000000,
         icon = "__base__/graphics/achievement/mass-production-1.png",
         icon_size = 128,
-        limited_to_one_game = true
+        limited_to_one_game = true,
     },
     {
         type = "complete-objective-achievement",
@@ -71,11 +71,11 @@ data:extend
         order = "0ac",
         objective_condition = "game-finished",
         icon = "__pycoalprocessinggraphics__/graphics/achievement/smoke-me-a-kipper-i-will-be-back-for-breakfast.png",
-        icon_size = 128
+        icon_size = 128,
     },
 }
 if mods.pypetroleumhandling then
-    data:extend {
+    data:extend{
         {
             type = "produce-achievement",
             name = "what-do-you-mean-i-didnt-win-the-game",
@@ -84,12 +84,12 @@ if mods.pypetroleumhandling then
             amount = 1,
             icon = "__pycoalprocessinggraphics__/graphics/achievement/what-do-you-mean-i-didnt-win-the-game.png",
             icon_size = 128,
-            limited_to_one_game = false
+            limited_to_one_game = false,
         },
     }
 end
 if mods.pyalienlife then
-    data:extend {
+    data:extend{
         {
             type = "dont-use-entity-in-energy-production-achievement",
             name = "training-regimen",
@@ -99,7 +99,7 @@ if mods.pyalienlife then
             included = "generator-1",
             minimum_energy_produced = "1TJ",
             icon = "__pycoalprocessinggraphics__/graphics/achievement/training-regimen.png",
-            icon_size = 128
+            icon_size = 128,
         },
         {
             type = "build-entity-achievement",
@@ -107,7 +107,7 @@ if mods.pyalienlife then
             order = "0gb",
             to_build = "caravan",
             icon = "__pycoalprocessinggraphics__/graphics/achievement/animal-labor.png",
-            icon_size = 128
+            icon_size = 128,
         },
         {
             type = "build-entity-achievement",
@@ -115,7 +115,7 @@ if mods.pyalienlife then
             order = "0gc",
             to_build = "flyavan",
             icon = "__pycoalprocessinggraphics__/graphics/achievement/is-it-a-bird.png",
-            icon_size = 128
+            icon_size = 128,
         },
         {
             type = "build-entity-achievement",
@@ -123,7 +123,7 @@ if mods.pyalienlife then
             order = "0gd",
             to_build = "nukavan",
             icon = "__pycoalprocessinggraphics__/graphics/achievement/as-per-my-last-email.png",
-            icon_size = 128
+            icon_size = 128,
         },
         {
             type = "build-entity-achievement",
@@ -131,26 +131,26 @@ if mods.pyalienlife then
             order = "0ge",
             to_build = "ocula",
             icon = "__pycoalprocessinggraphics__/graphics/achievement/cthulhu-fhtagn.png",
-            icon_size = 128
+            icon_size = 128,
         },
         {
             type = "achievement",
             name = "no-ulterior-motives-behind-this-acronym",
             order = "0gf",
             icon = "__pycoalprocessinggraphics__/graphics/achievement/no-ulterior-motives-behind-this-acronym.png",
-            icon_size = 128
+            icon_size = 128,
         },
         {
             type = "achievement",
             name = "polished-turd",
             order = "0gg",
             icon = "__pycoalprocessinggraphics__/graphics/achievement/polished-turd.png",
-            icon_size = 128
+            icon_size = 128,
         },
     }
 end
 if mods.pyalternativeenergy then
-    data:extend {
+    data:extend{
         {
             type = "produce-achievement",
             name = "taste-the-rainbow",
@@ -159,7 +159,7 @@ if mods.pyalternativeenergy then
             amount = 1,
             icon = "__pycoalprocessinggraphics__/graphics/achievement/what-do-you-mean-i-didnt-win-the-game.png",
             icon_size = 128,
-            limited_to_one_game = true
+            limited_to_one_game = true,
         },
         {
             type = "produce-achievement",
@@ -169,7 +169,7 @@ if mods.pyalternativeenergy then
             amount = 1,
             icon = "__pycoalprocessinggraphics__/graphics/achievement/what-do-you-mean-i-didnt-win-the-game.png",
             icon_size = 128,
-            limited_to_one_game = true
+            limited_to_one_game = true,
         },
     }
 end

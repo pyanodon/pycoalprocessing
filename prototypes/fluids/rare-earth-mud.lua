@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "rare-earth-mud",
     icon = "__pycoalprocessinggraphics__/graphics/icons/rare-earth-mud.png",

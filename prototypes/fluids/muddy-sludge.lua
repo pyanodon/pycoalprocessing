@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "muddy-sludge",
     icon = "__pycoalprocessinggraphics__/graphics/icons/dirty-water-light.png",
@@ -10,5 +10,5 @@ FLUID {
     flow_color = {r = 1, g = 1, b = 1},
     max_temperature = 100,
     subgroup = "py-washer",
-    order = "z"
+    order = "z",
 }

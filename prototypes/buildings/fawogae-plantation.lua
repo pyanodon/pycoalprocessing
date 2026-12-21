@@ -3,17 +3,17 @@ local pipes = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/fawogae-plantation/pipe-north.png",
         priority = "low",
         width = 32,
-        height = 32
+        height = 32,
     },
     south = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/fawogae-plantation/pipe-south.png",
         priority = "extra-high",
         width = 32,
-        height = 32
-    }
+        height = 32,
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-plantation-mk01",
     energy_required = 0.5,
@@ -25,11 +25,11 @@ RECIPE {
         {type = "item", name = "steam-engine",       amount = 1},
         {type = "item", name = "copper-cable",       amount = 25},
         {type = "item", name = "iron-plate",         amount = 20},
-        {type = "item", name = "wood",               amount = 100}
+        {type = "item", name = "wood",               amount = 100},
     },
     results = {
-        {type = "item", name = "fawogae-plantation-mk01", amount = 1}
-    }
+        {type = "item", name = "fawogae-plantation-mk01", amount = 1},
+    },
 }
 
 if mods.pyrawores then
@@ -44,14 +44,14 @@ if mods.pyalienlife then
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", {0, 0.22}, {0.02, -1}, nil, nil, pipes),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-0.5, -2.5}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {-0.5, -2.5}, direction = defines.direction.north}},
         },
         {
             production_type = "input",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", {0, 0.22}, {0.02, -1}, nil, nil, pipes),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {0.5, 2.5}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {0.5, 2.5}, direction = defines.direction.south}},
         },
     }
 else
@@ -61,7 +61,7 @@ else
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", {0, 0.22}, {0.02, -1}, nil, nil, pipes),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-0.5, -2.5}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {-0.5, -2.5}, direction = defines.direction.north}},
         },
     }
 end
@@ -73,7 +73,7 @@ for i = 1, 4 do
     local icon = "__pycoalprocessinggraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -82,10 +82,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "b",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -107,7 +107,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = -10
+                pollution = -10,
             },
         },
         energy_usage = (200 * i) .. "kW",
@@ -122,7 +122,7 @@ for i = 1, 4 do
                         line_length = 10,
                         animation_speed = 0.4,
                         shift = {0.13, -0.03},
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/fawogae-plantation/fawogae-mask.png",
@@ -133,9 +133,9 @@ for i = 1, 4 do
                         animation_speed = 0.4,
                         shift = {0.13, -0.03},
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
-                }
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = true,
@@ -144,12 +144,12 @@ for i = 1, 4 do
         working_sound = {
             sound = {filename = "__pycoalprocessinggraphics__/sounds/fawogae-plantation.ogg"},
         },
-    circuit_connector = circuit_connector_definitions["fawogae-plantation"],
-    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
+        circuit_connector = circuit_connector_definitions["fawogae-plantation"],
+        circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-plantation-mk02",
     energy_required = 0.5,
@@ -163,11 +163,11 @@ RECIPE {
         {type = "item", name = "steel-plate",             amount = 10},
     },
     results = {
-        {type = "item", name = "fawogae-plantation-mk02", amount = 1}
-    }
+        {type = "item", name = "fawogae-plantation-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-plantation-mk03",
     energy_required = 0.5,
@@ -183,16 +183,16 @@ RECIPE {
         {type = "item", name = "agzn-alloy",              amount = 15},
     },
     results = {
-        {type = "item", name = "fawogae-plantation-mk03", amount = 1}
-    }
+        {type = "item", name = "fawogae-plantation-mk03", amount = 1},
+    },
 }
 
 if mods.pyhightech then
-    RECIPE("fawogae-plantation-mk03"):add_ingredient_unsafe {type = "item", name = "biopolymer", amount = 30}:add_ingredient_unsafe {type = "item", name = "carbon-nanotube", amount = 30}:add_ingredient_unsafe {type = "item", name = "aerogel", amount = 15}
+    RECIPE("fawogae-plantation-mk03"):add_ingredient_unsafe{type = "item", name = "biopolymer", amount = 30}:add_ingredient_unsafe{type = "item", name = "carbon-nanotube", amount = 30}:add_ingredient_unsafe{type = "item", name = "aerogel", amount = 15}
     RECIPE("fawogae-plantation-mk03"):replace_ingredient_unsafe("treated-wood", "fiberboard")
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-plantation-mk04",
     energy_required = 0.5,
@@ -206,10 +206,10 @@ RECIPE {
         {type = "item", name = "control-unit",            amount = 5},
     },
     results = {
-        {type = "item", name = "fawogae-plantation-mk04", amount = 1}
-    }
+        {type = "item", name = "fawogae-plantation-mk04", amount = 1},
+    },
 }
 
 if mods.pyhightech then
-    RECIPE("fawogae-plantation-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe {type = "item", name = "nems", amount = 5}:add_ingredient_unsafe {type = "item", name = "graphene-roll", amount = 15}
+    RECIPE("fawogae-plantation-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe{type = "item", name = "nems", amount = 5}:add_ingredient_unsafe{type = "item", name = "graphene-roll", amount = 15}
 end

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "solid-separator",
     energy_required = 0.5,
@@ -8,11 +8,11 @@ RECIPE {
         {type = "item", name = "electronic-circuit", amount = 30},
         {type = "item", name = "steel-plate",        amount = 50},
         {type = "item", name = "iron-plate",         amount = 20},
-        {type = "item", name = "iron-gear-wheel",    amount = 50}
+        {type = "item", name = "iron-gear-wheel",    amount = 50},
     },
     results = {
-        {type = "item", name = "solid-separator", amount = 1}
-    }
+        {type = "item", name = "solid-separator", amount = 1},
+    },
 }:add_unlock("separation")
 
 for i = 1, 4 do
@@ -22,7 +22,7 @@ for i = 1, 4 do
     local icon = "__pycoalprocessinggraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -31,10 +31,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "x",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -55,7 +55,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 1
+                pollution = 1,
             },
         },
         energy_usage = (1.5 * i) .. "MW",
@@ -81,7 +81,7 @@ for i = 1, 4 do
                         shift = {0.37, -1.169},
                         tint = py.tints[i],
                     },
-                }
+                },
             },
         },
         impact_category = "metal",
@@ -89,12 +89,12 @@ for i = 1, 4 do
             sound = {filename = "__pycoalprocessinggraphics__/sounds/solid-separator.ogg"},
             idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/solid-separator.ogg", volume = 0.3},
         },
-    circuit_connector = circuit_connector_definitions["solid-seperator"],
-    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
+        circuit_connector = circuit_connector_definitions["solid-seperator"],
+        circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "solid-separator-mk02",
     energy_required = 0.5,
@@ -109,11 +109,11 @@ RECIPE {
         {type = "item", name = "tin-plate",        amount = 30},
     },
     results = {
-        {type = "item", name = "solid-separator-mk02", amount = 1}
-    }
+        {type = "item", name = "solid-separator-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "solid-separator-mk03",
     energy_required = 0.5,
@@ -132,15 +132,15 @@ RECIPE {
         {type = "item", name = "py-heat-exchanger",    amount = 1},
     },
     results = {
-        {type = "item", name = "solid-separator-mk03", amount = 1}
-    }
+        {type = "item", name = "solid-separator-mk03", amount = 1},
+    },
 }
 
 if mods.pyhightech then
-    RECIPE("solid-separator-mk03"):add_ingredient_unsafe {type = "item", name = "heavy-fermion", amount = 20}:add_ingredient_unsafe {type = "item", name = "superconductor", amount = 10}
+    RECIPE("solid-separator-mk03"):add_ingredient_unsafe{type = "item", name = "heavy-fermion", amount = 20}:add_ingredient_unsafe{type = "item", name = "superconductor", amount = 10}
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "solid-separator-mk04",
     energy_required = 0.5,
@@ -156,10 +156,10 @@ RECIPE {
         {type = "item", name = "control-unit",          amount = 5},
     },
     results = {
-        {type = "item", name = "solid-separator-mk04", amount = 1}
-    }
+        {type = "item", name = "solid-separator-mk04", amount = 1},
+    },
 }
 
 if mods.pyhightech then
-    RECIPE("solid-separator-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe {type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient_unsafe {type = "item", name = "harmonic-absorber", amount = 10}
+    RECIPE("solid-separator-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe{type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient_unsafe{type = "item", name = "harmonic-absorber", amount = 10}
 end

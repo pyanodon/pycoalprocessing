@@ -1,30 +1,30 @@
-data:extend {{
+data:extend{{
     type = "generator-equipment",
     name = "portable-gasoline-generator",
     power = "180kW",
     burner = {
         type = "burner",
         emissions_per_minute = {
-            pollution = 6
+            pollution = 6,
         },
         fuel_inventory_size = 4,
         burnt_inventory_size = 4,
-        fuel_categories = {"jerry"}
+        fuel_categories = {"jerry"},
     },
     energy_source = {
         type = "electric",
-        usage_priority = "secondary-output"
+        usage_priority = "secondary-output",
     },
     categories = {"armor"},
     shape = {type = "full", width = 2, height = 2},
     sprite = {
         width = 64,
         height = 64,
-        filename = "__pyindustrygraphics__/graphics/icons/gasoline-burner.png"
-    }
+        filename = "__pyindustrygraphics__/graphics/icons/gasoline-burner.png",
+    },
 }}
 
-ITEM {
+ITEM{
     type = "item",
     name = "portable-gasoline-generator",
     icon = "__pyindustrygraphics__/graphics/icons/gasoline-burner.png",
@@ -33,10 +33,10 @@ ITEM {
     order = "a[energy-source]-a[portable-gasoline-generator]",
     stack_size = 10,
     place_as_equipment_result = "portable-gasoline-generator",
-    localised_description = {"equipment-description.portable-gasoline-generator"}
+    localised_description = {"equipment-description.portable-gasoline-generator"},
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "portable-gasoline-generator",
     energy_required = 10,
@@ -47,11 +47,11 @@ RECIPE {
         {type = "item", name = "boiler",              amount = 1},
         {type = "item", name = "steel-plate",         amount = 20},
         {type = "item", name = "iron-gear-wheel",     amount = 14},
-        {type = "item", name = "small-electric-pole", amount = 1}
+        {type = "item", name = "small-electric-pole", amount = 1},
     },
     results = {
-        {type = "item", name = "portable-gasoline-generator", amount = 1}
-    }
+        {type = "item", name = "portable-gasoline-generator", amount = 1},
+    },
 }:add_unlock("personal-roboport-equipment")
 
 data.raw.recipe["personal-roboport-equipment"].ingredients = {

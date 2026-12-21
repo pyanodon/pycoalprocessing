@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "tailings",
     icon = "__pycoalprocessinggraphics__/graphics/icons/dirty-water.png",

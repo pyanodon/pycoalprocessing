@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-corral-mk01",
     energy_required = 0.5,
@@ -9,14 +9,14 @@ RECIPE {
         {type = "item", name = "stone-brick",        amount = 10},
         {type = "item", name = "iron-gear-wheel",    amount = 5}, --bob steel-bearing
         {type = "item", name = "iron-plate",         amount = 10},
-        {type = "item", name = "electronic-circuit", amount = 10}
+        {type = "item", name = "electronic-circuit", amount = 10},
     },
     results = {
-        {type = "item", name = "ulric-corral-mk01", amount = 1}
-    }
+        {type = "item", name = "ulric-corral-mk01", amount = 1},
+    },
 }:add_unlock("ulric")
 
-ITEM {
+ITEM{
     type = "item",
     name = "ulric-corral-mk01",
     icon = "__pycoalprocessinggraphics__/graphics/icons/ulric-corral.png",
@@ -25,10 +25,10 @@ ITEM {
     subgroup = "coal-processing",
     order = "c",
     place_result = "ulric-corral-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "ulric-corral-mk01",
     icon = "__pycoalprocessinggraphics__/graphics/icons/ulric-corral.png",
@@ -49,7 +49,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = -5
+            pollution = -5,
         },
     },
     energy_usage = "100kW",
@@ -66,8 +66,8 @@ ENTITY {
                     line_length = 10,
                     width = 70,
                     height = 46,
-                    animation_speed = 0.2
-                }
+                    animation_speed = 0.2,
+                },
             },
             {
                 north_position = {-0.25, 1.62},
@@ -81,8 +81,8 @@ ENTITY {
                     width = 32,
                     height = 48,
                     run_mode = "forward-then-backward",
-                    animation_speed = 0.2
-                }
+                    animation_speed = 0.2,
+                },
             },
             {
                 north_position = {1.87, 0.46},
@@ -95,8 +95,8 @@ ENTITY {
                     line_length = 10,
                     width = 64,
                     height = 64,
-                    animation_speed = 0.2
-                }
+                    animation_speed = 0.2,
+                },
             },
             {
                 north_position = {2.5, 2.81},
@@ -108,8 +108,8 @@ ENTITY {
                     frame_count = 1,
                     width = 32,
                     height = 32,
-                    animation_speed = 0.6
-                }
+                    animation_speed = 0.6,
+                },
             },
             {
                 north_position = {-2.0, 2.56},
@@ -122,7 +122,7 @@ ENTITY {
                     width = 32,
                     height = 32,
                     --animation_speed = 0.6
-                }
+                },
             },
             {
                 north_position = {2.5, 2.81},
@@ -135,7 +135,7 @@ ENTITY {
                     width = 32,
                     height = 32,
                     --animation_speed = 0.6
-                }
+                },
             },
             {
                 north_position = {1.81, 3.12},
@@ -148,8 +148,8 @@ ENTITY {
                     line_length = 10,
                     width = 40,
                     height = 25,
-                    animation_speed = 0.2
-                }
+                    animation_speed = 0.2,
+                },
             },
             {
                 north_position = {2.56, 1.0},
@@ -162,7 +162,7 @@ ENTITY {
                     width = 32,
                     height = 68,
                     --animation_speed = 0.5
-                }
+                },
             },
         },
         animation = {
@@ -174,7 +174,7 @@ ENTITY {
                     frame_count = 60,
                     line_length = 8,
                     shift = {0.0, 0.0},
-                    animation_speed = 0.6
+                    animation_speed = 0.6,
                 },
                 {
                     filename = "__pycoalprocessinggraphics__/graphics/entity/ulric-corral/ulric-corral-base-mask.png",
@@ -184,7 +184,7 @@ ENTITY {
                     line_length = 8,
                     shift = {0.0, 0.0},
                     animation_speed = 0.6,
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pycoalprocessinggraphics__/graphics/entity/ulric-corral/ulric-corral-top.png",
@@ -193,9 +193,9 @@ ENTITY {
                     frame_count = 60,
                     line_length = 8,
                     shift = {0.0, -4.0},
-                    animation_speed = 0.6
+                    animation_speed = 0.6,
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",

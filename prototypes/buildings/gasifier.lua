@@ -3,11 +3,11 @@ local pipes = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/gasifier/pipe-north.png",
         priority = "low",
         width = 44,
-        height = 25
-    }
+        height = 25,
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gasifier",
     energy_required = 0.5,
@@ -17,11 +17,11 @@ RECIPE {
         {type = "item", name = "pipe",               amount = 20},
         {type = "item", name = "iron-plate",         amount = 10},
         {type = "item", name = "steam-engine",       amount = 2},
-        {type = "item", name = "electronic-circuit", amount = 4}
+        {type = "item", name = "electronic-circuit", amount = 4},
     },
     results = {
-        {type = "item", name = "gasifier", amount = 1}
-    }
+        {type = "item", name = "gasifier", amount = 1},
+    },
 }:add_unlock("tar-processing")
 
 for i = 1, 4 do
@@ -31,7 +31,7 @@ for i = 1, 4 do
     local icon = "__pycoalprocessinggraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -40,10 +40,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "o",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -65,7 +65,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 1
+                pollution = 1,
             },
         },
         energy_usage = (500 * i) .. "kW",
@@ -81,7 +81,7 @@ for i = 1, 4 do
                         line_length = 6,
                         animation_speed = 1,
                         shift = {0.15, 0.3},
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/gasifier/gasifier-anim-mask.png",
@@ -93,9 +93,9 @@ for i = 1, 4 do
                         animation_speed = 1,
                         shift = {0.15, 0.3},
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
-                }
+                },
             },
         },
         fluid_boxes = {
@@ -104,55 +104,55 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", {0.05, 0.575}, {0.0, -0.95}, nil, nil, pipes),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {3.5, -0.5}, direction = defines.direction.east}}
+                pipe_connections = {{flow_direction = "input", position = {3.5, -0.5}, direction = defines.direction.east}},
             },
             {
                 production_type = "input",
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
                 pipe_picture = py.pipe_pictures("assembling-machine-3", {0.05, 0.575}, {0.0, -0.95}, nil, nil, pipes),
-                pipe_connections = {{flow_direction = "input", position = {3.5, -2.5}, direction = defines.direction.east}}
+                pipe_connections = {{flow_direction = "input", position = {3.5, -2.5}, direction = defines.direction.east}},
             },
             {
                 production_type = "input",
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
                 pipe_picture = py.pipe_pictures("assembling-machine-3", {0.05, 0.575}, {0.0, -0.95}, nil, nil, pipes),
-                pipe_connections = {{flow_direction = "input", position = {3.5, 2.5}, direction = defines.direction.east}}
+                pipe_connections = {{flow_direction = "input", position = {3.5, 2.5}, direction = defines.direction.east}},
             },
             {
                 production_type = "output",
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
                 pipe_picture = py.pipe_pictures("assembling-machine-3", {0.05, 0.575}, {0.0, -0.95}, nil, nil, pipes),
-                pipe_connections = {{flow_direction = "output", position = {-3.5, -0.5}, direction = defines.direction.west}}
+                pipe_connections = {{flow_direction = "output", position = {-3.5, -0.5}, direction = defines.direction.west}},
             },
             {
                 production_type = "output",
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
                 pipe_picture = py.pipe_pictures("assembling-machine-3", {0.05, 0.575}, {0.0, -0.95}, nil, nil, pipes),
-                pipe_connections = {{flow_direction = "output", position = {-3.5, -2.5}, direction = defines.direction.west}}
+                pipe_connections = {{flow_direction = "output", position = {-3.5, -2.5}, direction = defines.direction.west}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-3", {0.05, 0.575}, {0.00, -0.95}, nil, nil, pipes),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-3.5, 2.5}, direction = defines.direction.west}}
-            }
+                pipe_connections = {{flow_direction = "output", position = {-3.5, 2.5}, direction = defines.direction.west}},
+            },
         },
         impact_category = "metal",
         working_sound = {
             sound = {filename = "__pycoalprocessinggraphics__/sounds/gasifier.ogg"},
             idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/gasifier.ogg", volume = 0.3},
         },
-    circuit_connector = circuit_connector_definitions["gasifier"],
-    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
+        circuit_connector = circuit_connector_definitions["gasifier"],
+        circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gasifier-mk02",
     energy_required = 0.5,
@@ -164,14 +164,14 @@ RECIPE {
         {type = "item", name = "engine-unit",      amount = 2},
         {type = "item", name = "advanced-circuit", amount = 10},
         {type = "item", name = "duralumin",        amount = 20},
-        {type = "item", name = "lead-plate",       amount = 20}
+        {type = "item", name = "lead-plate",       amount = 20},
     },
     results = {
-        {type = "item", name = "gasifier-mk02", amount = 1}
-    }
+        {type = "item", name = "gasifier-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gasifier-mk03",
     energy_required = 0.5,
@@ -189,15 +189,15 @@ RECIPE {
         {type = "item", name = "boron-carbide",        amount = 20},
     },
     results = {
-        {type = "item", name = "gasifier-mk03", amount = 1}
-    }
+        {type = "item", name = "gasifier-mk03", amount = 1},
+    },
 }
 
 if mods.pyhightech then
-    RECIPE("gasifier-mk03"):add_ingredient_unsafe {type = "item", name = "diamagnetic-material", amount = 20}:add_ingredient_unsafe {type = "item", name = "paramagnetic-material", amount = 20}:add_ingredient_unsafe {type = "item", name = "harmonic-absorber", amount = 10}
+    RECIPE("gasifier-mk03"):add_ingredient_unsafe{type = "item", name = "diamagnetic-material", amount = 20}:add_ingredient_unsafe{type = "item", name = "paramagnetic-material", amount = 20}:add_ingredient_unsafe{type = "item", name = "harmonic-absorber", amount = 10}
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gasifier-mk04",
     energy_required = 0.5,
@@ -215,9 +215,9 @@ RECIPE {
     },
     results = {
         {type = "item", name = "gasifier-mk04", amount = 1},
-    }
+    },
 }
 
 if mods.pyhightech then
-    RECIPE("gasifier-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe {type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient_unsafe {type = "item", name = "parametric-oscilator", amount = 2}
+    RECIPE("gasifier-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe{type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient_unsafe{type = "item", name = "parametric-oscilator", amount = 2}
 end

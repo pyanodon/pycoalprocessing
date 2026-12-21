@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "glycerol",
     icon = "__pycoalprocessinggraphics__/graphics/icons/glycerol.png",
@@ -10,5 +10,5 @@ FLUID {
     flow_color = {r = 1, g = 1, b = 1},
     max_temperature = 100,
     subgroup = "py-fluids",
-    order = "z-[glycerol]"
+    order = "z-[glycerol]",
 }

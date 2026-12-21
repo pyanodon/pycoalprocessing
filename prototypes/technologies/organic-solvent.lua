@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "organic-solvent",
     icon = "__pycoalprocessinggraphics__/graphics/technology/organic-solvent.png",
@@ -12,6 +12,6 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }

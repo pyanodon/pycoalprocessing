@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "glass",
     categories = {"glassworks"},
@@ -8,18 +8,18 @@ RECIPE {
         {type = "item", name = "sand", amount = 20},
     },
     results = {
-        {type = "fluid", name = "molten-glass", amount = 20}
+        {type = "fluid", name = "molten-glass", amount = 20},
     },
     main_product = "molten-glass",
     subgroup = "py-fluids",
-    order = "aac"
+    order = "aac",
 }
 
 if mods.pyrawores then
-    RECIPE("glass"):set_fields {enabled = false}:hide()
+    RECIPE("glass"):set_fields{enabled = false}:hide()
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "glass-2",
     categories = {"glassworks"},
@@ -30,15 +30,15 @@ RECIPE {
         {type = "item", name = "pure-sand",       amount = 10},
     },
     results = {
-        {type = "fluid", name = "molten-glass", amount = 50}
+        {type = "fluid", name = "molten-glass", amount = 50},
     },
     main_product = "molten-glass",
     subgroup = "py-fluids",
-    order = "aac"
+    order = "aac",
 }:add_unlock("advanced-material-processing")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "molten-glass",
     icon = "__pycoalprocessinggraphics__/graphics/icons/molten-glass.png",
@@ -49,5 +49,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fluids",
-    order = "c"
+    order = "c",
 }

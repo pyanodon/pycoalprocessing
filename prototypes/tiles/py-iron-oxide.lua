@@ -1,21 +1,21 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-iron-oxide",
     categories = {"hpf"},
     enabled = false,
     ingredients = {
-        {type = "item",  name = "iron-oxide",        amount = 4},
-        {type = "item",  name = "pipe",              amount = 1},
-        {type = "fluid", name = "muddy-sludge", amount = 20}
+        {type = "item",  name = "iron-oxide",   amount = 4},
+        {type = "item",  name = "pipe",         amount = 1},
+        {type = "fluid", name = "muddy-sludge", amount = 20},
     },
     results = {
-        {type = "item", name = "py-iron-oxide", amount = 2}
+        {type = "item", name = "py-iron-oxide", amount = 2},
     },
     requester_paste_multiplier = 4,
-    energy_required = 3
+    energy_required = 3,
 }:add_unlock("py-asphalt")
 
-ITEM {
+ITEM{
     type = "item",
     name = "py-iron-oxide",
     icon = "__pyindustrygraphics__/graphics/icons/py-iron-oxide.png",
@@ -24,10 +24,10 @@ ITEM {
     subgroup = "py-tiles",
     order = "a-iron-oxide",
     stack_size = 1000,
-    place_as_tile = {result = "py-iron-oxide", condition_size = 1, condition = {layers = {water_tile = true}}}
+    place_as_tile = {result = "py-iron-oxide", condition_size = 1, condition = {layers = {water_tile = true}}},
 }
 
-TILE {
+TILE{
     type = "tile",
     name = "py-iron-oxide",
     needs_correction = false,
@@ -42,23 +42,23 @@ TILE {
         {
             filename = "__pyindustrygraphics__/sounds/iron-foot-01.ogg",
             volume = 0.3,
-            speed = 1.2
+            speed = 1.2,
         },
         {
             filename = "__pyindustrygraphics__/sounds/iron-foot-02.ogg",
             volume = 0.3,
-            speed = 1.2
+            speed = 1.2,
         },
         {
             filename = "__pyindustrygraphics__/sounds/iron-foot-03.ogg",
             volume = 0.3,
-            speed = 1.2
+            speed = 1.2,
         },
         {
             filename = "__pyindustrygraphics__/sounds/iron-foot-04.ogg",
             volume = 0.3,
-            speed = 1.2
-        }
+            speed = 1.2,
+        },
     },
     map_color = {r = 87, g = 33, b = 3, a = 1},
     absorptions_per_second = {pollution = 0},
@@ -69,7 +69,7 @@ TILE {
         {
             picture = "__pyindustrygraphics__/graphics/tiles/py-iron-oxide/py-iron-oxide.png",
             count = 2,
-            scale = 0.5
-        }
-    }
+            scale = 0.5,
+        },
+    },
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "boric-acid",
     categories = {"gasifier"}, --bob electrolysis
@@ -6,18 +6,18 @@ RECIPE {
     energy_required = 2,
     ingredients = {
         {type = "fluid", name = "diborane", amount = 100},
-        {type = "fluid", name = "water",    amount = 500}
+        {type = "fluid", name = "water",    amount = 500},
     },
     results = {
-        {type = "fluid", name = "boric-acid", amount = 500}
-    }
+        {type = "fluid", name = "boric-acid", amount = 500},
+    },
 }:add_unlock("lab-instrument")
 
 if mods.pyrawores then
     RECIPE("boric-acid").categories = {"electrolyzer"}
 end
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "boric-acid",
     icon = "__pycoalprocessinggraphics__/graphics/icons/boric-acid.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-syngas",
-    order = "z-[boric-acid]"
+    order = "z-[boric-acid]",
 }

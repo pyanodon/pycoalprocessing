@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "kevlar",
     icon = "__pycoalprocessinggraphics__/graphics/technology/kevlar.png",
@@ -10,14 +10,14 @@ TECHNOLOGY {
         count = 50,
         ingredients = {
             {"automation-science-pack", 1},
-            {"logistic-science-pack",   1}
+            {"logistic-science-pack",   1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }
 
 if mods["pypetroleumhandling"] then
-    TECHNOLOGY {
+    TECHNOLOGY{
         type = "technology",
         name = "kevlar-mk02",
         icon = "__pycoalprocessinggraphics__/graphics/technology/kevlar-2.png",
@@ -30,9 +30,9 @@ if mods["pypetroleumhandling"] then
             ingredients = {
                 {"automation-science-pack", 1},
                 {"logistic-science-pack",   1},
-                {"chemical-science-pack",   1}
+                {"chemical-science-pack",   1},
             },
-            time = 30
-        }
+            time = 30,
+        },
     }
 end

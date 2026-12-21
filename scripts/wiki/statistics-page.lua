@@ -66,7 +66,7 @@ end
 
 local function comma_value(n)
     local left, num, right = string.match(n, "^([^%d]*%d)(%d*)(.-)$")
-    return left .. (num--[[@cast -?]]:reverse():gsub("(%d%d%d)", "%1,"):reverse()) .. right
+    return left .. (num --[[@cast -?]]:reverse():gsub("(%d%d%d)", "%1,"):reverse()) .. right
 end
 
 local floor = math.floor
@@ -102,7 +102,7 @@ local function calculate_statistics(player, include_laggy_calculations)
     end
 
     if include_laggy_calculations then
-        statistics.buildings_placed = surface.count_entities_filtered {force = force, collision_mask = "object"}
+        statistics.buildings_placed = surface.count_entities_filtered{force = force, collision_mask = "object"}
     end
 
     statistics.active_mods = -1
@@ -184,9 +184,9 @@ local function calculate_statistics(player, include_laggy_calculations)
 
     statistics.rockets_launched = comma_value(force.rockets_launched)
 
-    statistics.trains = #game.train_manager.get_trains {
+    statistics.trains = #game.train_manager.get_trains{
         surface = surface,
-        force = force
+        force = force,
     }
 
     if remote.interfaces["caravans"] then
@@ -203,7 +203,7 @@ local function add_statistic(gui, localised_string)
     if gui[name] then
         gui[name].caption = localised_string
     else
-        local label = gui.add {type = "label", caption = localised_string, name = name}
+        local label = gui.add{type = "label", caption = localised_string, name = name}
         label.style.single_line = false
         label.style.bottom_margin = 7
     end
@@ -239,48 +239,48 @@ py.register_on_nth_tick(60, "wiki", "pycp", function()
 end)
 
 local function create_statistics_page(gui, player)
-    gui = gui.add {type = "flow", direction = "vertical", name = "statistics_flow"}
+    gui = gui.add{type = "flow", direction = "vertical", name = "statistics_flow"}
     gui.style.horizontal_align = "center"
     gui.style.horizontally_stretchable = true
 
-    gui.add {type = "label", caption = ""}
-    local logo_frame = gui.add {type = "frame"}
-    local inner_logo_frame = logo_frame.add {type = "frame", style = "window_content_frame_packed"}
+    gui.add{type = "label", caption = ""}
+    local logo_frame = gui.add{type = "frame"}
+    local inner_logo_frame = logo_frame.add{type = "frame", style = "window_content_frame_packed"}
     inner_logo_frame.style.top_margin = 5
-    inner_logo_frame.add {type = "sprite", sprite = "pywiki-logos"}
+    inner_logo_frame.add{type = "sprite", sprite = "pywiki-logos"}
 
-    gui.add {type = "label", caption = ""}
-    gui.add {type = "label", caption = {"pywiki-statistics.info"}}.style.single_line = false
-    gui.add {type = "label", caption = {"pywiki-statistics.info-2"}}.style.single_line = false
-    gui.add {type = "label", caption = ""}
+    gui.add{type = "label", caption = ""}
+    gui.add{type = "label", caption = {"pywiki-statistics.info"}}.style.single_line = false
+    gui.add{type = "label", caption = {"pywiki-statistics.info-2"}}.style.single_line = false
+    gui.add{type = "label", caption = ""}
 
-    local discord_flow = gui.add {type = "flow", direction = "horizontal"}
+    local discord_flow = gui.add{type = "flow", direction = "horizontal"}
     discord_flow.style.vertical_align = "center"
-    discord_flow.add {type = "label", caption = {"pywiki-statistics.info-3"}}
-    local discord_link = discord_flow.add {type = "text-box", text = discord}
+    discord_flow.add{type = "label", caption = {"pywiki-statistics.info-3"}}
+    local discord_link = discord_flow.add{type = "text-box", text = discord}
     discord_link.selectable = true
     discord_link.word_wrap = false
     discord_link.read_only = true
 
-    local patreon_flow = gui.add {type = "flow", direction = "horizontal"}
+    local patreon_flow = gui.add{type = "flow", direction = "horizontal"}
     patreon_flow.style.vertical_align = "center"
-    patreon_flow.add {type = "label", caption = {"pywiki-statistics.info-4"}}
-    local patreon_link = patreon_flow.add {type = "text-box", text = patreon}
+    patreon_flow.add{type = "label", caption = {"pywiki-statistics.info-4"}}
+    local patreon_link = patreon_flow.add{type = "text-box", text = patreon}
     patreon_link.selectable = true
     patreon_link.word_wrap = false
     patreon_link.read_only = true
     patreon_link.style.width = 230
 
-    local bugs_flow = gui.add {type = "flow", direction = "horizontal"}
+    local bugs_flow = gui.add{type = "flow", direction = "horizontal"}
     bugs_flow.style.vertical_align = "center"
-    bugs_flow.add {type = "label", caption = {"pywiki-statistics.info-5"}}
-    local bugs_link = bugs_flow.add {type = "text-box", text = bugs}
+    bugs_flow.add{type = "label", caption = {"pywiki-statistics.info-5"}}
+    local bugs_link = bugs_flow.add{type = "text-box", text = bugs}
     bugs_link.selectable = true
     bugs_link.word_wrap = false
     bugs_link.read_only = true
     bugs_link.style.width = 315
 
-    gui.add {type = "label", caption = ""}
+    gui.add{type = "label", caption = ""}
 
     update_statistics_page(gui, player, true)
 end

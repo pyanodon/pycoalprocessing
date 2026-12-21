@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "borax-mine",
     energy_required = 0.5,
@@ -8,11 +8,11 @@ RECIPE {
         {type = "item", name = "soil-extractor-mk01",   amount = 1},
         {type = "item", name = "electronic-circuit",    amount = 20},
         {type = "item", name = "iron-gear-wheel",       amount = 15},
-        {type = "item", name = "transport-belt",        amount = 20}
+        {type = "item", name = "transport-belt",        amount = 20},
     },
     results = {
-        {type = "item", name = "borax-mine", amount = 1}
-    }
+        {type = "item", name = "borax-mine", amount = 1},
+    },
 }:add_unlock("energy-1")
 
 for i = 1, 4 do
@@ -33,7 +33,7 @@ for i = 1, 4 do
                 frame_count = 90,
                 animation_speed = 0.1,
                 shift = {0.0, 2.25},
-                allow_reducing_frames = true
+                allow_reducing_frames = true,
             },
             {
                 filename = "__pycoalprocessinggraphics__/graphics/entity/borax-mine/top-borax-mk0" .. i .. ".png",
@@ -43,15 +43,15 @@ for i = 1, 4 do
                 frame_count = 90,
                 animation_speed = 0.1,
                 shift = {0.0, -2.25},
-                allow_reducing_frames = true
-            }
-        }
+                allow_reducing_frames = true,
+            },
+        },
     }
 
     -- Start w/ empty table
     local wet_graphics = {}
     -- Insert, and follow by adding in the appropriate pipe graphics
-    for abbreviation, direction in pairs {N = "north", E = "east", S = "south", W = "west"} do
+    for abbreviation, direction in pairs{N = "north", E = "east", S = "south", W = "west"} do
         wet_graphics[direction] = util.copy(dry_graphics)
         wet_graphics[direction].layers[3] = {
             priority = "extra-high",
@@ -61,11 +61,11 @@ for i = 1, 4 do
             height = 288,
             frame_count = 1,
             repeat_count = 90,
-            shift = util.by_pixel(0, 0.0)
+            shift = util.by_pixel(0, 0.0),
         }
     end
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -74,10 +74,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "a",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "mining-drill",
         name = name,
         icon = icon,
@@ -97,8 +97,8 @@ for i = 1, 4 do
             pipe_connections = {
                 {direction = defines.direction.west,  position = {-4, 0}},
                 {direction = defines.direction.east,  position = {4, 0}},
-                {direction = defines.direction.south, position = {0, 4}}
-            }
+                {direction = defines.direction.south, position = {0, 4}},
+            },
         },
         module_slots = i,
         allowed_effects = {"consumption", "speed", "productivity"},
@@ -107,7 +107,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 1
+                pollution = 1,
             },
         },
         energy_usage = (420 * i) .. "kW",
@@ -117,15 +117,15 @@ for i = 1, 4 do
         radius_visualisation_picture = {
             filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
             width = 12,
-            height = 12
+            height = 12,
         },
         circuit_connector = circuit_connector_definitions["borax-mine-mkxx"],
         circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
         graphics_set = {
-            animation = dry_graphics
+            animation = dry_graphics,
         },
         wet_mining_graphics_set = {
-            animation = wet_graphics
+            animation = wet_graphics,
         },
         impact_category = "metal",
         working_sound = {
@@ -135,7 +135,7 @@ for i = 1, 4 do
     }
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "borax-mine-mk02",
     energy_required = 0.5,
@@ -148,14 +148,14 @@ RECIPE {
         {type = "item", name = "engine-unit",         amount = 3},
         {type = "item", name = "fast-transport-belt", amount = 30},
         {type = "item", name = "duralumin",           amount = 15},
-        {type = "item", name = "stainless-steel",     amount = 20}
+        {type = "item", name = "stainless-steel",     amount = 20},
     },
     results = {
-        {type = "item", name = "borax-mine-mk02", amount = 1}
-    }
+        {type = "item", name = "borax-mine-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "borax-mine-mk03",
     energy_required = 0.5,
@@ -169,18 +169,18 @@ RECIPE {
         {type = "item", name = "titanium-plate",         amount = 40},
         {type = "item", name = "super-steel",            amount = 30},
         {type = "item", name = "nenbit-matrix",          amount = 20},
-        {type = "item", name = "molybdenum-plate",       amount = 15}
+        {type = "item", name = "molybdenum-plate",       amount = 15},
     },
     results = {
-        {type = "item", name = "borax-mine-mk03", amount = 1}
-    }
+        {type = "item", name = "borax-mine-mk03", amount = 1},
+    },
 }
 
 if mods.pyhightech then
-    RECIPE("borax-mine-mk03"):add_ingredient_unsafe {type = "item", name = "phosphate-glass", amount = 40}:add_ingredient_unsafe {type = "item", name = "harmonic-absorber", amount = 20}:add_ingredient_unsafe {type = "item", name = "carbon-aerogel", amount = 20}
+    RECIPE("borax-mine-mk03"):add_ingredient_unsafe{type = "item", name = "phosphate-glass", amount = 40}:add_ingredient_unsafe{type = "item", name = "harmonic-absorber", amount = 20}:add_ingredient_unsafe{type = "item", name = "carbon-aerogel", amount = 20}
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "borax-mine-mk04",
     energy_required = 0.5,
@@ -197,10 +197,10 @@ RECIPE {
         {type = "item", name = "control-unit",          amount = 5},
     },
     results = {
-        {type = "item", name = "borax-mine-mk04", amount = 1}
-    }
+        {type = "item", name = "borax-mine-mk04", amount = 1},
+    },
 }
 
 if mods.pyhightech then
-    RECIPE("borax-mine-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe {type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient_unsafe {type = "item", name = "parametric-oscilator", amount = 1}
+    RECIPE("borax-mine-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe{type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient_unsafe{type = "item", name = "parametric-oscilator", amount = 1}
 end

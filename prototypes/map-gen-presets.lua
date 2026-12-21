@@ -52,7 +52,8 @@ local non_rocks = {
     ["ree"] = true,
     ["antimonium"] = true,
 }
-]] --
+]]
+--
 
 
 
@@ -62,69 +63,69 @@ mapgens["py-recommended"] = {
     basic_settings = {
         autoplace_controls = {
             ["enemy-base"] = {
-                frequency = 0
+                frequency = 0,
             },
             water = {frequency = 0.75, size = 0.75},
         },
         cliff_settings = {
             cliff_elevation_interval = 40 / 0.5,
-            richness = 3
+            richness = 3,
         },
-        starting_area = mods["rso-mod"] and "normal" or 4
+        starting_area = mods["rso-mod"] and "normal" or 4,
     },
     advanced_settings = {
         pollution = {
-            enabled = false
+            enabled = false,
         },
         enemy_evolution = {
             time_factor = 0.00000002,
             destroy_factor = 0.001,
-            pollution_factor = 0
+            pollution_factor = 0,
         },
         enemy_expansion = {
             enabled = true,
-            max_expansion_distance = 2,            -- Creep only
-            min_expansion_cooldown = 60 * 60 * 60, -- 60 min
-            max_expansion_cooldown = 60 * 60 * 180 -- 180 min
+            max_expansion_distance = 2,             -- Creep only
+            min_expansion_cooldown = 60 * 60 * 60,  -- 60 min
+            max_expansion_cooldown = 60 * 60 * 180, -- 180 min
         },
-    }
+    },
 }
 
 local non_rock_values = {
     ["rich-resources"] = {
-        richness = 2.0
+        richness = 2.0,
     },
     ["rail-world"] = {
         frequency = 0.33,
-        size = 3.0
+        size = 3.0,
     },
     ["py-recommended"] = {
         frequency = 0.33,
         richness = 4,
-        size = 0.75
+        size = 0.75,
     },
     ["ribbon-world"] = {
         frequency = 3.0,
         size = 0.5,
-        richness = 2.0
-    }
+        richness = 2.0,
+    },
 }
 local rock_values = {
     ["rich-resources"] = {
-        richness = 2.0
+        richness = 2.0,
     },
     ["rail-world"] = {
         frequency = 0.33,
-        richness = 3.0
+        richness = 3.0,
     },
     ["py-recommended"] = {
         frequency = 0.33,
-        richness = 5
+        richness = 5,
     },
     ["ribbon-world"] = {
         frequency = 3.0,
-        richness = 1.0
-    }
+        richness = 1.0,
+    },
 }
 
 for name in pairs(data.raw["autoplace-control"]) do

@@ -37,138 +37,138 @@ circuit_connector_definitions["tailings-pond"] = circuit_connector_definitions.c
     )
 
 circuit_connector_definitions["lab"] = circuit_connector_definitions.create_single(
-        universal_connector_template,
-        { variation = 26, main_offset = util.by_pixel( 53.625, -178.25), shadow_offset = {4, -.45}, show_shadow = true }
-    )
+    universal_connector_template,
+    {variation = 26, main_offset = util.by_pixel(53.625, -178.25), shadow_offset = {4, -.45}, show_shadow = true}
+)
 
 circuit_connector_definitions["adv-foundry"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 2, main_offset = {2.5, 1.2}, shadow_offset = {3, 2.5}, show_shadow = false},
-            {variation = 2, main_offset = {2.5, 1.2}, shadow_offset = {3, 2.5}, show_shadow = false},
-            {variation = 2, main_offset = {2.5, 1.2}, shadow_offset = {3, 2.5}, show_shadow = false},
-            {variation = 2, main_offset = {2.5, 1.2}, shadow_offset = {3, 2.5}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 2, main_offset = {2.5, 1.2}, shadow_offset = {3, 2.5}, show_shadow = false},
+        {variation = 2, main_offset = {2.5, 1.2}, shadow_offset = {3, 2.5}, show_shadow = false},
+        {variation = 2, main_offset = {2.5, 1.2}, shadow_offset = {3, 2.5}, show_shadow = false},
+        {variation = 2, main_offset = {2.5, 1.2}, shadow_offset = {3, 2.5}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["automated-factory"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 26, main_offset = {-0.15, 1.35}, shadow_offset = {.6, 2.1}, show_shadow = false},
-            {variation = 26, main_offset = {-0.15, 1.35}, shadow_offset = {.6, 2.1}, show_shadow = false},
-            {variation = 26, main_offset = {-0.15, 1.35}, shadow_offset = {.6, 2.1}, show_shadow = false},
-            {variation = 26, main_offset = {-0.15, 1.35}, shadow_offset = {.6, 2.1}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 26, main_offset = {-0.15, 1.35}, shadow_offset = {.6, 2.1}, show_shadow = false},
+        {variation = 26, main_offset = {-0.15, 1.35}, shadow_offset = {.6, 2.1}, show_shadow = false},
+        {variation = 26, main_offset = {-0.15, 1.35}, shadow_offset = {.6, 2.1}, show_shadow = false},
+        {variation = 26, main_offset = {-0.15, 1.35}, shadow_offset = {.6, 2.1}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["ball-mill"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 23, main_offset = {1.25, 1.25}, shadow_offset = {2, 1.5}, show_shadow = false},
-            {variation = 23, main_offset = {1.25, 1.25}, shadow_offset = {2, 1.5}, show_shadow = false},
-            {variation = 23, main_offset = {1.25, 1.25}, shadow_offset = {2, 1.5}, show_shadow = false},
-            {variation = 23, main_offset = {1.25, 1.25}, shadow_offset = {2, 1.5}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 23, main_offset = {1.25, 1.25}, shadow_offset = {2, 1.5}, show_shadow = false},
+        {variation = 23, main_offset = {1.25, 1.25}, shadow_offset = {2, 1.5}, show_shadow = false},
+        {variation = 23, main_offset = {1.25, 1.25}, shadow_offset = {2, 1.5}, show_shadow = false},
+        {variation = 23, main_offset = {1.25, 1.25}, shadow_offset = {2, 1.5}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["botanical-nursery"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 23, main_offset = {1, 2.5}, shadow_offset = {1, 2.5}, show_shadow = false},
-            {variation = 23, main_offset = {1, 2.5}, shadow_offset = {1, 2.5}, show_shadow = false},
-            {variation = 23, main_offset = {1, 2.5}, shadow_offset = {1, 2.5}, show_shadow = false},
-            {variation = 23, main_offset = {1, 2.5}, shadow_offset = {1, 2.5}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 23, main_offset = {1, 2.5}, shadow_offset = {1, 2.5}, show_shadow = false},
+        {variation = 23, main_offset = {1, 2.5}, shadow_offset = {1, 2.5}, show_shadow = false},
+        {variation = 23, main_offset = {1, 2.5}, shadow_offset = {1, 2.5}, show_shadow = false},
+        {variation = 23, main_offset = {1, 2.5}, shadow_offset = {1, 2.5}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["carbon-filter"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 7, main_offset = {-1.8, 1.9}, shadow_offset = {-1.75, 2.1}, show_shadow = false},
-            {variation = 1, main_offset = {2.05, 1.8}, shadow_offset = {2.1, 2.0}, show_shadow = true},
-            {variation = 7, main_offset = {-1.8, 1.9}, shadow_offset = {-1.75, 2.1}, show_shadow = false},
-            {variation = 1, main_offset = {2.05, 1.8}, shadow_offset = {2.1, 2.0}, show_shadow = true},
-        }
+    universal_connector_template,
+    {
+        {variation = 7, main_offset = {-1.8, 1.9}, shadow_offset = {-1.75, 2.1}, show_shadow = false},
+        {variation = 1, main_offset = {2.05, 1.8}, shadow_offset = {2.1, 2.0},   show_shadow = true},
+        {variation = 7, main_offset = {-1.8, 1.9}, shadow_offset = {-1.75, 2.1}, show_shadow = false},
+        {variation = 1, main_offset = {2.05, 1.8}, shadow_offset = {2.1, 2.0},   show_shadow = true},
+    }
 )
 
 circuit_connector_definitions["chemical-plant"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 27, main_offset = {-0.8, -0.2}, shadow_offset = {1.2, 2}, show_shadow = false},
-            {variation = 27, main_offset = {-0.8, -0.2}, shadow_offset = {1.2, 2}, show_shadow = false},
-            {variation = 27, main_offset = {-0.8, -0.2}, shadow_offset = {1.2, 2}, show_shadow = false},
-            {variation = 27, main_offset = {-0.8, -0.2}, shadow_offset = {1.2, 2}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 27, main_offset = {-0.8, -0.2}, shadow_offset = {1.2, 2}, show_shadow = false},
+        {variation = 27, main_offset = {-0.8, -0.2}, shadow_offset = {1.2, 2}, show_shadow = false},
+        {variation = 27, main_offset = {-0.8, -0.2}, shadow_offset = {1.2, 2}, show_shadow = false},
+        {variation = 27, main_offset = {-0.8, -0.2}, shadow_offset = {1.2, 2}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["classifier"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 26, main_offset = {0, -1.35}, shadow_offset = {1.2, 1}, show_shadow = false},
-            {variation = 26, main_offset = {0, -1.35}, shadow_offset = {1.2, 1}, show_shadow = false},
-            {variation = 26, main_offset = {0, -1.35}, shadow_offset = {1.2, 1}, show_shadow = false},
-            {variation = 26, main_offset = {0, -1.35}, shadow_offset = {1.2, 1}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 26, main_offset = {0, -1.35}, shadow_offset = {1.2, 1}, show_shadow = false},
+        {variation = 26, main_offset = {0, -1.35}, shadow_offset = {1.2, 1}, show_shadow = false},
+        {variation = 26, main_offset = {0, -1.35}, shadow_offset = {1.2, 1}, show_shadow = false},
+        {variation = 26, main_offset = {0, -1.35}, shadow_offset = {1.2, 1}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["co2-absorber"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 35, main_offset = {-1.7, -0.1}, shadow_offset = {-.4, .5}, show_shadow = false},
-            {variation = 35, main_offset = {-1.7, -0.1}, shadow_offset = {-.4, .5}, show_shadow = false}, --unused
-            {variation = 35, main_offset = {-1.7, -0.1}, shadow_offset = {-.4, .5}, show_shadow = false}, --unused
-            {variation = 35, main_offset = {-1.7, -0.1}, shadow_offset = {-.4, .5}, show_shadow = false}, --unused
-        }
+    universal_connector_template,
+    {
+        {variation = 35, main_offset = {-1.7, -0.1}, shadow_offset = {-.4, .5}, show_shadow = false},
+        {variation = 35, main_offset = {-1.7, -0.1}, shadow_offset = {-.4, .5}, show_shadow = false}, --unused
+        {variation = 35, main_offset = {-1.7, -0.1}, shadow_offset = {-.4, .5}, show_shadow = false}, --unused
+        {variation = 35, main_offset = {-1.7, -0.1}, shadow_offset = {-.4, .5}, show_shadow = false}, --unused
+    }
 )
 
 circuit_connector_definitions["cooling-tower-mk1"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 9, main_offset = {-.8, -1}, shadow_offset = {-.2, -.2}, show_shadow = false},
-            {variation = 9, main_offset = {-.8, -1}, shadow_offset = {-.2, -.2}, show_shadow = false},
-            {variation = 9, main_offset = {-.8, -1}, shadow_offset = {-.2, -.2}, show_shadow = false},
-            {variation = 9, main_offset = {-.8, -1}, shadow_offset = {-.2, -.2}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 9, main_offset = {-.8, -1}, shadow_offset = {-.2, -.2}, show_shadow = false},
+        {variation = 9, main_offset = {-.8, -1}, shadow_offset = {-.2, -.2}, show_shadow = false},
+        {variation = 9, main_offset = {-.8, -1}, shadow_offset = {-.2, -.2}, show_shadow = false},
+        {variation = 9, main_offset = {-.8, -1}, shadow_offset = {-.2, -.2}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["cooling-tower-mk2"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 17, main_offset = {-1.2, -.5}, shadow_offset = {0, .5}, show_shadow = false},
-            {variation = 17, main_offset = {-1.2, -.5}, shadow_offset = {0, .5}, show_shadow = false},
-            {variation = 17, main_offset = {-1.2, -.5}, shadow_offset = {0, .5}, show_shadow = false},
-            {variation = 17, main_offset = {-1.2, -.5}, shadow_offset = {0, .5}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 17, main_offset = {-1.2, -.5}, shadow_offset = {0, .5}, show_shadow = false},
+        {variation = 17, main_offset = {-1.2, -.5}, shadow_offset = {0, .5}, show_shadow = false},
+        {variation = 17, main_offset = {-1.2, -.5}, shadow_offset = {0, .5}, show_shadow = false},
+        {variation = 17, main_offset = {-1.2, -.5}, shadow_offset = {0, .5}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["desulfurizator-unit"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 2, main_offset = {1.4, .9}, shadow_offset = {2, .5}, show_shadow = false},
-            {variation = 6, main_offset = {-1.1, 1.1}, shadow_offset = {-.5, .7}, show_shadow = false},
-            {variation = 2, main_offset = {1.4, .9}, shadow_offset = {2, .5}, show_shadow = false},
-            {variation = 6, main_offset = {-1.1, 1.1}, shadow_offset = {-.5, .7}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 2, main_offset = {1.4, .9},   shadow_offset = {2, .5},   show_shadow = false},
+        {variation = 6, main_offset = {-1.1, 1.1}, shadow_offset = {-.5, .7}, show_shadow = false},
+        {variation = 2, main_offset = {1.4, .9},   shadow_offset = {2, .5},   show_shadow = false},
+        {variation = 6, main_offset = {-1.1, 1.1}, shadow_offset = {-.5, .7}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["distilator"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 25, main_offset = {.5, .4}, shadow_offset = {2.5, 2}, show_shadow = false},
-            {variation = 25, main_offset = {.5, .4}, shadow_offset = {2.5, 2}, show_shadow = false},
-            {variation = 25, main_offset = {.5, .4}, shadow_offset = {2.5, 2}, show_shadow = false},
-            {variation = 25, main_offset = {.5, .4}, shadow_offset = {2.5, 2}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 25, main_offset = {.5, .4}, shadow_offset = {2.5, 2}, show_shadow = false},
+        {variation = 25, main_offset = {.5, .4}, shadow_offset = {2.5, 2}, show_shadow = false},
+        {variation = 25, main_offset = {.5, .4}, shadow_offset = {2.5, 2}, show_shadow = false},
+        {variation = 25, main_offset = {.5, .4}, shadow_offset = {2.5, 2}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["evaporator"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 2, main_offset = {1, 1.5}, shadow_offset = {1.5, 1.75}, show_shadow = false},
-            {variation = 2, main_offset = {-1, 1.5}, shadow_offset = {-.5, 1.75}, show_shadow = false},
-            {variation = 2, main_offset = {1, 1.5}, shadow_offset = {1.5, 1.75}, show_shadow = false},
-            {variation = 2, main_offset = {-1, 1.5}, shadow_offset = {-.5, 1.75}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 2, main_offset = {1, 1.5},  shadow_offset = {1.5, 1.75}, show_shadow = false},
+        {variation = 2, main_offset = {-1, 1.5}, shadow_offset = {-.5, 1.75}, show_shadow = false},
+        {variation = 2, main_offset = {1, 1.5},  shadow_offset = {1.5, 1.75}, show_shadow = false},
+        {variation = 2, main_offset = {-1, 1.5}, shadow_offset = {-.5, 1.75}, show_shadow = false},
+    }
 )
 
 --fawogae-plantation connector
@@ -180,7 +180,7 @@ local redled = {
     shift = {0.53, -.95},
     draw_as_glow = true,
     scale = 0.5,
-    line_length = 8
+    line_length = 8,
 }
 
 local greenled = {
@@ -191,7 +191,7 @@ local greenled = {
     shift = {0.53, -.95},
     draw_as_glow = true,
     scale = 0.5,
-    line_length = 8
+    line_length = 8,
 }
 
 local blueled = {
@@ -202,7 +202,7 @@ local blueled = {
     shift = {0.69, -0.8},
     draw_as_glow = true,
     scale = 0.5,
-    line_length = 8
+    line_length = 8,
 }
 
 local boffled = {
@@ -213,16 +213,20 @@ local boffled = {
     shift = {0.69, -0.8},
     draw_as_glow = true,
     scale = 0.5,
-    line_length = 8
+    line_length = 8,
 }
 
 local lightled = {
     intensity = 0.8,
-    size = 0.9
+    size = 0.9,
 }
 
 local sprites = {
-    led_red = redled, led_green = greenled, led_blue = blueled, led_blue_off = boffled, led_light = lightled,
+    led_red = redled,
+    led_green = greenled,
+    led_blue = blueled,
+    led_blue_off = boffled,
+    led_light = lightled,
     blue_led_light_offset = {0.69, -0.8},
     red_green_led_light_offset = {0.53, -.95},
 }
@@ -230,239 +234,239 @@ local sprites = {
 local points = {
     wire = {
         red = {0.33, -1.4},
-        green = {0.33, -1.3}
+        green = {0.33, -1.3},
     },
     shadow = {
         red = {0.5, -1},
-        green = {0.45, -1}
-    }
+        green = {0.45, -1},
+    },
 }
 
 circuit_connector_definitions["fawogae-plantation"] = {
     {
         sprites = sprites,
-        points = points
+        points = points,
     },
     {
         sprites = sprites,
-        points = points
+        points = points,
     },
     {
         sprites = sprites,
-        points = points
+        points = points,
     },
     {
         sprites = sprites,
-        points = points
-    }
+        points = points,
+    },
 }
 
 circuit_connector_definitions["fluid-separator"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 25, main_offset = {1.5, 0}, shadow_offset = {3, 1.5}, show_shadow = true},
-            {variation = 25, main_offset = {1.5, 0}, shadow_offset = {3, 1.5}, show_shadow = true},
-            {variation = 25, main_offset = {1.5, 0}, shadow_offset = {3, 1.5}, show_shadow = true},
-            {variation = 25, main_offset = {1.5, 0}, shadow_offset = {3, 1.5}, show_shadow = true},
-        }
+    universal_connector_template,
+    {
+        {variation = 25, main_offset = {1.5, 0}, shadow_offset = {3, 1.5}, show_shadow = true},
+        {variation = 25, main_offset = {1.5, 0}, shadow_offset = {3, 1.5}, show_shadow = true},
+        {variation = 25, main_offset = {1.5, 0}, shadow_offset = {3, 1.5}, show_shadow = true},
+        {variation = 25, main_offset = {1.5, 0}, shadow_offset = {3, 1.5}, show_shadow = true},
+    }
 )
 
 circuit_connector_definitions["fts-reactor"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 17, main_offset = {-3, -1}, shadow_offset = {1, 2.5}, show_shadow = false},
-            {variation = 17, main_offset = {-3, -1}, shadow_offset = {1, 2.5}, show_shadow = false},
-            {variation = 17, main_offset = {-3, -1}, shadow_offset = {1, 2.5}, show_shadow = false},
-            {variation = 17, main_offset = {-3, -1}, shadow_offset = {1, 2.5}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 17, main_offset = {-3, -1}, shadow_offset = {1, 2.5}, show_shadow = false},
+        {variation = 17, main_offset = {-3, -1}, shadow_offset = {1, 2.5}, show_shadow = false},
+        {variation = 17, main_offset = {-3, -1}, shadow_offset = {1, 2.5}, show_shadow = false},
+        {variation = 17, main_offset = {-3, -1}, shadow_offset = {1, 2.5}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["gasifier"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 2, main_offset = {-2.1, 2.2}, shadow_offset = {-1, 3.5}, show_shadow = false},
-            {variation = 2, main_offset = {-2.1, 2.2}, shadow_offset = {-1, 3.5}, show_shadow = false},
-            {variation = 2, main_offset = {-2.1, 2.2}, shadow_offset = {-1, 3.5}, show_shadow = false},
-            {variation = 2, main_offset = {-2.1, 2.2}, shadow_offset = {-1, 3.5}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 2, main_offset = {-2.1, 2.2}, shadow_offset = {-1, 3.5}, show_shadow = false},
+        {variation = 2, main_offset = {-2.1, 2.2}, shadow_offset = {-1, 3.5}, show_shadow = false},
+        {variation = 2, main_offset = {-2.1, 2.2}, shadow_offset = {-1, 3.5}, show_shadow = false},
+        {variation = 2, main_offset = {-2.1, 2.2}, shadow_offset = {-1, 3.5}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["glassworks"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 32, main_offset = {-1.9, -.25}, shadow_offset = {-1, .25}, show_shadow = false},
-            {variation = 32, main_offset = {-1.9, -.25}, shadow_offset = {-1, .25}, show_shadow = false},
-            {variation = 32, main_offset = {-1.9, -.25}, shadow_offset = {-1, .25}, show_shadow = false},
-            {variation = 32, main_offset = {-1.9, -.25}, shadow_offset = {-1, .25}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 32, main_offset = {-1.9, -.25}, shadow_offset = {-1, .25}, show_shadow = false},
+        {variation = 32, main_offset = {-1.9, -.25}, shadow_offset = {-1, .25}, show_shadow = false},
+        {variation = 32, main_offset = {-1.9, -.25}, shadow_offset = {-1, .25}, show_shadow = false},
+        {variation = 32, main_offset = {-1.9, -.25}, shadow_offset = {-1, .25}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["ground-borer"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 7, main_offset = {1.3, -3.7}, shadow_offset = {3.5, -1}, show_shadow = false},
-            {variation = 7, main_offset = {1.3, -3.7}, shadow_offset = {3.5, -1}, show_shadow = false},
-            {variation = 7, main_offset = {1.3, -3.7}, shadow_offset = {3.5, -1}, show_shadow = false},
-            {variation = 7, main_offset = {1.3, -3.7}, shadow_offset = {3.5, -1}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 7, main_offset = {1.3, -3.7}, shadow_offset = {3.5, -1}, show_shadow = false},
+        {variation = 7, main_offset = {1.3, -3.7}, shadow_offset = {3.5, -1}, show_shadow = false},
+        {variation = 7, main_offset = {1.3, -3.7}, shadow_offset = {3.5, -1}, show_shadow = false},
+        {variation = 7, main_offset = {1.3, -3.7}, shadow_offset = {3.5, -1}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["hpf"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 11, main_offset = {2, .6}, shadow_offset = {3, 1.5}, show_shadow = false},
-            {variation = 11, main_offset = {2, .6}, shadow_offset = {3, 1.5}, show_shadow = false},
-            {variation = 11, main_offset = {2, .6}, shadow_offset = {3, 1.5}, show_shadow = false},
-            {variation = 11, main_offset = {2, .6}, shadow_offset = {3, 1.5}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 11, main_offset = {2, .6}, shadow_offset = {3, 1.5}, show_shadow = false},
+        {variation = 11, main_offset = {2, .6}, shadow_offset = {3, 1.5}, show_shadow = false},
+        {variation = 11, main_offset = {2, .6}, shadow_offset = {3, 1.5}, show_shadow = false},
+        {variation = 11, main_offset = {2, .6}, shadow_offset = {3, 1.5}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["jaw-crusher"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 25, main_offset = {-2, -1.4}, shadow_offset = {-1.4, -.5}, show_shadow = false},
-            {variation = 25, main_offset = {-2, -1.4}, shadow_offset = {-1.4, -.5}, show_shadow = false},
-            {variation = 25, main_offset = {-2, -1.4}, shadow_offset = {-1.4, -.5}, show_shadow = false},
-            {variation = 25, main_offset = {-2, -1.4}, shadow_offset = {-1.4, -.5}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 25, main_offset = {-2, -1.4}, shadow_offset = {-1.4, -.5}, show_shadow = false},
+        {variation = 25, main_offset = {-2, -1.4}, shadow_offset = {-1.4, -.5}, show_shadow = false},
+        {variation = 25, main_offset = {-2, -1.4}, shadow_offset = {-1.4, -.5}, show_shadow = false},
+        {variation = 25, main_offset = {-2, -1.4}, shadow_offset = {-1.4, -.5}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["methanol-reactor"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 17, main_offset = {-2.1, 1.2}, shadow_offset = {-1.5, 2}, show_shadow = false},
-            {variation = 17, main_offset = {-2.1, 1.2}, shadow_offset = {-1.5, 2}, show_shadow = false},
-            {variation = 17, main_offset = {-2.1, 1.2}, shadow_offset = {-1.5, 2}, show_shadow = false},
-            {variation = 17, main_offset = {-2.1, 1.2}, shadow_offset = {-1.5, 2}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 17, main_offset = {-2.1, 1.2}, shadow_offset = {-1.5, 2}, show_shadow = false},
+        {variation = 17, main_offset = {-2.1, 1.2}, shadow_offset = {-1.5, 2}, show_shadow = false},
+        {variation = 17, main_offset = {-2.1, 1.2}, shadow_offset = {-1.5, 2}, show_shadow = false},
+        {variation = 17, main_offset = {-2.1, 1.2}, shadow_offset = {-1.5, 2}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["mukmoux-pasture"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 1, main_offset = {-3.1, -4.5}, shadow_offset = {-2.4, -4}, show_shadow = false},
-            {variation = 1, main_offset = {-3.1, -4.5}, shadow_offset = {-2.4, -4}, show_shadow = false},
-            {variation = 1, main_offset = {-3.1, -4.5}, shadow_offset = {-2.4, -4}, show_shadow = false},
-            {variation = 1, main_offset = {-3.1, -4.5}, shadow_offset = {-2.4, -4}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 1, main_offset = {-3.1, -4.5}, shadow_offset = {-2.4, -4}, show_shadow = false},
+        {variation = 1, main_offset = {-3.1, -4.5}, shadow_offset = {-2.4, -4}, show_shadow = false},
+        {variation = 1, main_offset = {-3.1, -4.5}, shadow_offset = {-2.4, -4}, show_shadow = false},
+        {variation = 1, main_offset = {-3.1, -4.5}, shadow_offset = {-2.4, -4}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["olefin-plant"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 2, main_offset = {-.5, 1.9}, shadow_offset = {1, 3}, show_shadow = false},
-            {variation = 2, main_offset = {-.5, 1.9}, shadow_offset = {1, 3}, show_shadow = false},
-            {variation = 2, main_offset = {-.5, 1.9}, shadow_offset = {1, 3}, show_shadow = false},
-            {variation = 2, main_offset = {-.5, 1.9}, shadow_offset = {1, 3}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 2, main_offset = {-.5, 1.9}, shadow_offset = {1, 3}, show_shadow = false},
+        {variation = 2, main_offset = {-.5, 1.9}, shadow_offset = {1, 3}, show_shadow = false},
+        {variation = 2, main_offset = {-.5, 1.9}, shadow_offset = {1, 3}, show_shadow = false},
+        {variation = 2, main_offset = {-.5, 1.9}, shadow_offset = {1, 3}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["power-house"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 25, main_offset = {1.8, 0}, shadow_offset = {3, .8}, show_shadow = false},
-            {variation = 25, main_offset = {1.8, 0}, shadow_offset = {3, .8}, show_shadow = false},
-            {variation = 25, main_offset = {1.8, 0}, shadow_offset = {3, .8}, show_shadow = false},
-            {variation = 25, main_offset = {1.8, 0}, shadow_offset = {3, .8}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 25, main_offset = {1.8, 0}, shadow_offset = {3, .8}, show_shadow = false},
+        {variation = 25, main_offset = {1.8, 0}, shadow_offset = {3, .8}, show_shadow = false},
+        {variation = 25, main_offset = {1.8, 0}, shadow_offset = {3, .8}, show_shadow = false},
+        {variation = 25, main_offset = {1.8, 0}, shadow_offset = {3, .8}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["quenching-tower"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 2, main_offset = {-1.4, -.4}, shadow_offset = {-.25, .4}, show_shadow = false},
-            {variation = 2, main_offset = {-1.4, -.4}, shadow_offset = {-.25, .4}, show_shadow = false},
-            {variation = 2, main_offset = {-1.4, -.4}, shadow_offset = {-.25, .4}, show_shadow = false},
-            {variation = 2, main_offset = {-1.4, -.4}, shadow_offset = {-.25, .4}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 2, main_offset = {-1.4, -.4}, shadow_offset = {-.25, .4}, show_shadow = false},
+        {variation = 2, main_offset = {-1.4, -.4}, shadow_offset = {-.25, .4}, show_shadow = false},
+        {variation = 2, main_offset = {-1.4, -.4}, shadow_offset = {-.25, .4}, show_shadow = false},
+        {variation = 2, main_offset = {-1.4, -.4}, shadow_offset = {-.25, .4}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["ralesia-plantation"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 25, main_offset = {-2.3, 2.35}, shadow_offset = {-2.3, 2.45}, show_shadow = true},
-            {variation = 25, main_offset = {-2.3, 2.35}, shadow_offset = {-2.3, 2.45}, show_shadow = true},
-            {variation = 25, main_offset = {-2.3, 2.35}, shadow_offset = {-2.3, 2.45}, show_shadow = true},
-            {variation = 25, main_offset = {-2.3, 2.35}, shadow_offset = {-2.3, 2.45}, show_shadow = true},
-        }
+    universal_connector_template,
+    {
+        {variation = 25, main_offset = {-2.3, 2.35}, shadow_offset = {-2.3, 2.45}, show_shadow = true},
+        {variation = 25, main_offset = {-2.3, 2.35}, shadow_offset = {-2.3, 2.45}, show_shadow = true},
+        {variation = 25, main_offset = {-2.3, 2.35}, shadow_offset = {-2.3, 2.45}, show_shadow = true},
+        {variation = 25, main_offset = {-2.3, 2.35}, shadow_offset = {-2.3, 2.45}, show_shadow = true},
+    }
 )
 
 circuit_connector_definitions["rectisol"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 25, main_offset = {1.6, 1}, shadow_offset = {2.8, 2}, show_shadow = false},
-            {variation = 25, main_offset = {1.6, 1}, shadow_offset = {2.8, 2}, show_shadow = false},
-            {variation = 25, main_offset = {1.6, 1}, shadow_offset = {2.8, 2}, show_shadow = false},
-            {variation = 25, main_offset = {1.6, 1}, shadow_offset = {2.8, 2}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 25, main_offset = {1.6, 1}, shadow_offset = {2.8, 2}, show_shadow = false},
+        {variation = 25, main_offset = {1.6, 1}, shadow_offset = {2.8, 2}, show_shadow = false},
+        {variation = 25, main_offset = {1.6, 1}, shadow_offset = {2.8, 2}, show_shadow = false},
+        {variation = 25, main_offset = {1.6, 1}, shadow_offset = {2.8, 2}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["sand-extractor"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 1, main_offset = {1, -2.4}, shadow_offset = {1.2, -2.2}, show_shadow = false},
-            {variation = 1, main_offset = {1, -2.4}, shadow_offset = {1.2, -2.2}, show_shadow = false},
-            {variation = 1, main_offset = {1, -2.4}, shadow_offset = {1.2, -2.2}, show_shadow = false},
-            {variation = 1, main_offset = {1, -2.4}, shadow_offset = {1.2, -2.2}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 1, main_offset = {1, -2.4}, shadow_offset = {1.2, -2.2}, show_shadow = false},
+        {variation = 1, main_offset = {1, -2.4}, shadow_offset = {1.2, -2.2}, show_shadow = false},
+        {variation = 1, main_offset = {1, -2.4}, shadow_offset = {1.2, -2.2}, show_shadow = false},
+        {variation = 1, main_offset = {1, -2.4}, shadow_offset = {1.2, -2.2}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["soil-extractor"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 8, main_offset = {-.2, -1}, shadow_offset = {1.5, 1.5}, show_shadow = false},
-            {variation = 8, main_offset = {-.2, -1}, shadow_offset = {1.5, 1.5}, show_shadow = false},
-            {variation = 8, main_offset = {-.2, -1}, shadow_offset = {1.5, 1.5}, show_shadow = false},
-            {variation = 8, main_offset = {-.2, -1}, shadow_offset = {1.5, 1.5}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 8, main_offset = {-.2, -1}, shadow_offset = {1.5, 1.5}, show_shadow = false},
+        {variation = 8, main_offset = {-.2, -1}, shadow_offset = {1.5, 1.5}, show_shadow = false},
+        {variation = 8, main_offset = {-.2, -1}, shadow_offset = {1.5, 1.5}, show_shadow = false},
+        {variation = 8, main_offset = {-.2, -1}, shadow_offset = {1.5, 1.5}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["solid-seperator"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 1, main_offset = {1.4, -.7}, shadow_offset = {1.7, .7}, show_shadow = false},
-            {variation = 1, main_offset = {1.4, -.7}, shadow_offset = {1.7, .7}, show_shadow = false},
-            {variation = 1, main_offset = {1.4, -.7}, shadow_offset = {1.7, .7}, show_shadow = false},
-            {variation = 1, main_offset = {1.4, -.7}, shadow_offset = {1.7, .7}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 1, main_offset = {1.4, -.7}, shadow_offset = {1.7, .7}, show_shadow = false},
+        {variation = 1, main_offset = {1.4, -.7}, shadow_offset = {1.7, .7}, show_shadow = false},
+        {variation = 1, main_offset = {1.4, -.7}, shadow_offset = {1.7, .7}, show_shadow = false},
+        {variation = 1, main_offset = {1.4, -.7}, shadow_offset = {1.7, .7}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["tar-processing-unit"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 2, main_offset = {.6, -.05}, shadow_offset = {1.5, 1.66}, show_shadow = false},
-            {variation = 2, main_offset = {.6, -.05}, shadow_offset = {1.5, 1.66}, show_shadow = false},
-            {variation = 2, main_offset = {.6, -.05}, shadow_offset = {1.5, 1.66}, show_shadow = false},
-            {variation = 2, main_offset = {.6, -.05}, shadow_offset = {1.5, 1.66}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 2, main_offset = {.6, -.05}, shadow_offset = {1.5, 1.66}, show_shadow = false},
+        {variation = 2, main_offset = {.6, -.05}, shadow_offset = {1.5, 1.66}, show_shadow = false},
+        {variation = 2, main_offset = {.6, -.05}, shadow_offset = {1.5, 1.66}, show_shadow = false},
+        {variation = 2, main_offset = {.6, -.05}, shadow_offset = {1.5, 1.66}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["ulric-corral"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 26, main_offset = {1.6, -2.5}, shadow_offset = {1.8, -2.2}, show_shadow = false},
-            {variation = 26, main_offset = {1.6, -2.5}, shadow_offset = {1.8, -2.2}, show_shadow = false},
-            {variation = 26, main_offset = {1.6, -2.5}, shadow_offset = {1.8, -2.2}, show_shadow = false},
-            {variation = 26, main_offset = {1.6, -2.5}, shadow_offset = {1.8, -2.2}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 26, main_offset = {1.6, -2.5}, shadow_offset = {1.8, -2.2}, show_shadow = false},
+        {variation = 26, main_offset = {1.6, -2.5}, shadow_offset = {1.8, -2.2}, show_shadow = false},
+        {variation = 26, main_offset = {1.6, -2.5}, shadow_offset = {1.8, -2.2}, show_shadow = false},
+        {variation = 26, main_offset = {1.6, -2.5}, shadow_offset = {1.8, -2.2}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["washer"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 2, main_offset = {.2, 2}, shadow_offset = {.6, 2.3}, show_shadow = false},
-            {variation = 2, main_offset = {.2, 2}, shadow_offset = {.6, 2.3}, show_shadow = false},
-            {variation = 2, main_offset = {.2, 2}, shadow_offset = {.6, 2.3}, show_shadow = false},
-            {variation = 2, main_offset = {.2, 2}, shadow_offset = {.6, 2.3}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 2, main_offset = {.2, 2}, shadow_offset = {.6, 2.3}, show_shadow = false},
+        {variation = 2, main_offset = {.2, 2}, shadow_offset = {.6, 2.3}, show_shadow = false},
+        {variation = 2, main_offset = {.2, 2}, shadow_offset = {.6, 2.3}, show_shadow = false},
+        {variation = 2, main_offset = {.2, 2}, shadow_offset = {.6, 2.3}, show_shadow = false},
+    }
 )
 
 circuit_connector_definitions["wpu"] = circuit_connector_definitions.create_vector(
-        universal_connector_template,
-        {
-            {variation = 2, main_offset = {-.5, 1.6}, shadow_offset = {0, 2.6}, show_shadow = false},
-            {variation = 2, main_offset = {-.5, 1.6}, shadow_offset = {0, 2.6}, show_shadow = false},
-            {variation = 2, main_offset = {-.5, 1.6}, shadow_offset = {0, 2.6}, show_shadow = false},
-            {variation = 2, main_offset = {-.5, 1.6}, shadow_offset = {0, 2.6}, show_shadow = false},
-        }
+    universal_connector_template,
+    {
+        {variation = 2, main_offset = {-.5, 1.6}, shadow_offset = {0, 2.6}, show_shadow = false},
+        {variation = 2, main_offset = {-.5, 1.6}, shadow_offset = {0, 2.6}, show_shadow = false},
+        {variation = 2, main_offset = {-.5, 1.6}, shadow_offset = {0, 2.6}, show_shadow = false},
+        {variation = 2, main_offset = {-.5, 1.6}, shadow_offset = {0, 2.6}, show_shadow = false},
+    }
 )

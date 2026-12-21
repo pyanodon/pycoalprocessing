@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "olefin-plant",
     energy_required = 0.5,
@@ -8,11 +8,11 @@ RECIPE {
         {type = "item", name = "chemical-plant-mk01", amount = 2},
         {type = "item", name = "advanced-circuit",    amount = 5},
         {type = "item", name = "steel-plate",         amount = 40},
-        {type = "item", name = "iron-gear-wheel",     amount = 15}
+        {type = "item", name = "iron-gear-wheel",     amount = 15},
     },
     results = {
-        {type = "item", name = "olefin-plant", amount = 1}
-    }
+        {type = "item", name = "olefin-plant", amount = 1},
+    },
 }:add_unlock("lubricant")
 
 if mods.pyrawores then
@@ -30,7 +30,7 @@ for i = 1, 4 do
     local icon = "__pycoalprocessinggraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -39,10 +39,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "r",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -64,7 +64,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 1
+                pollution = 1,
             },
         },
         energy_usage = (2 * i) .. "MW",
@@ -86,7 +86,7 @@ for i = 1, 4 do
                                 width = 256,
                                 height = 139,
                                 animation_speed = 0.4,
-                                allow_reducing_frames = true
+                                allow_reducing_frames = true,
                             },
                             {
                                 filename = "__pycoalprocessinggraphics__/graphics/entity/olefin-plant/anim-mask.png",
@@ -97,10 +97,10 @@ for i = 1, 4 do
                                 animation_speed = 0.4,
                                 allow_reducing_frames = true,
                                 tint = py.tints[i],
-                            }
-                        }
-                    }
-                }
+                            },
+                        },
+                    },
+                },
             },
             animation = {
                 layers = {
@@ -119,7 +119,7 @@ for i = 1, 4 do
                         shift = util.by_pixel(9, -23),
                         tint = py.tints[i],
                     },
-                }
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = true,
@@ -130,7 +130,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.0, -0.95}, nil, nil),
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {1.5, -3.5}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "output", position = {1.5, -3.5}, direction = defines.direction.north}},
             },
             --North2
             {
@@ -138,7 +138,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.0, -0.95}, nil, nil),
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-1.5, -3.5}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "output", position = {-1.5, -3.5}, direction = defines.direction.north}},
             },
             --South
             {
@@ -146,7 +146,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.00, -0.95}, nil, nil),
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-1.5, 3.5}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {-1.5, 3.5}, direction = defines.direction.south}},
             },
             --South2
             {
@@ -154,7 +154,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.00, -0.95}, nil, nil),
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {1.5, 3.5}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {1.5, 3.5}, direction = defines.direction.south}},
             },
         },
         impact_category = "metal",
@@ -162,12 +162,12 @@ for i = 1, 4 do
             sound = {filename = "__pycoalprocessinggraphics__/sounds/olefin-plant.ogg"},
             idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/olefin-plant.ogg", volume = 0.3},
         },
-    circuit_connector = circuit_connector_definitions["olefin-plant"],
-    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
+        circuit_connector = circuit_connector_definitions["olefin-plant"],
+        circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "olefin-plant-mk02",
     energy_required = 0.5,
@@ -181,14 +181,14 @@ RECIPE {
         {type = "item", name = "engine-unit",      amount = 2},
         {type = "item", name = "nexelit-plate",    amount = 10},
         {type = "item", name = "duralumin",        amount = 15},
-        {type = "item", name = "tin-plate",        amount = 25}
+        {type = "item", name = "tin-plate",        amount = 25},
     },
     results = {
-        {type = "item", name = "olefin-plant-mk02", amount = 1}
-    }
+        {type = "item", name = "olefin-plant-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "olefin-plant-mk03",
     energy_required = 0.5,
@@ -205,18 +205,18 @@ RECIPE {
         {type = "item", name = "stainless-steel",      amount = 30},
         {type = "item", name = "nbti-alloy",           amount = 15},
         {type = "item", name = "boron-carbide",        amount = 20},
-        {type = "item", name = "py-heat-exchanger",    amount = 1}
+        {type = "item", name = "py-heat-exchanger",    amount = 1},
     },
     results = {
-        {type = "item", name = "olefin-plant-mk03", amount = 1}
-    }
+        {type = "item", name = "olefin-plant-mk03", amount = 1},
+    },
 }
 
 if mods.pyhightech then
-    RECIPE("olefin-plant-mk03"):add_ingredient_unsafe {type = "item", name = "biopolymer", amount = 15}:add_ingredient_unsafe {type = "item", name = "carbon-aerogel", amount = 20}
+    RECIPE("olefin-plant-mk03"):add_ingredient_unsafe{type = "item", name = "biopolymer", amount = 15}:add_ingredient_unsafe{type = "item", name = "carbon-aerogel", amount = 20}
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "olefin-plant-mk04",
     energy_required = 0.5,
@@ -234,10 +234,10 @@ RECIPE {
         {type = "item", name = "control-unit",          amount = 5},
     },
     results = {
-        {type = "item", name = "olefin-plant-mk04", amount = 1}
-    }
+        {type = "item", name = "olefin-plant-mk04", amount = 1},
+    },
 }
 
 if mods.pyhightech then
-    RECIPE("olefin-plant-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe {type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient_unsafe {type = "item", name = "quantum-dots", amount = 5}
+    RECIPE("olefin-plant-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe{type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient_unsafe{type = "item", name = "quantum-dots", amount = 5}
 end

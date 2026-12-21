@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "anthraquinone",
     categories = {"rectisol"},
@@ -7,18 +7,18 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "aromatics", amount = 100},
         {type = "fluid", name = "steam",     amount = 600},
-        {type = "item",  name = "chromium",  amount = 2}
+        {type = "item",  name = "chromium",  amount = 2},
     },
     results = {
-        {type = "fluid", name = "anthraquinone", amount = 50}
-    }
+        {type = "fluid", name = "anthraquinone", amount = 50},
+    },
 }:add_unlock("sulfur-processing")
 
 if mods.pyrawores then
-    RECIPE("anthraquinone"):remove_ingredient("steam"):add_ingredient_unsafe {type = "fluid", name = "liquid-nitrogen", amount = 10}
+    RECIPE("anthraquinone"):remove_ingredient("steam"):add_ingredient_unsafe{type = "fluid", name = "liquid-nitrogen", amount = 10}
 end
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "anthraquinone",
     icon = "__pycoalprocessinggraphics__/graphics/icons/anthraquinone.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-syngas",
-    order = "z-[anthraquinone]"
+    order = "z-[anthraquinone]",
 }

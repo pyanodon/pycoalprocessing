@@ -4,12 +4,12 @@ local resource_autoplace = require "resource-autoplace"
 data.raw.planet.nauvis.map_gen_settings.autoplace_controls["niobium"] = {}
 data.raw.planet.nauvis.map_gen_settings.autoplace_settings.entity.settings["niobium"] = {}
 
-data:extend {{
+data:extend{{
     type = "autoplace-control",
     name = "niobium",
     richness = true,
     order = "p-nio",
-    category = "resource"
+    category = "resource",
 }}
 
 --[[TODO: GET THIS A REAL FIX
@@ -17,9 +17,10 @@ data:extend{{
     type = "noise-layer",
     name = "niobium"
 }}
-    ]] --
+    ]]
+--
 
-ENTITY {
+ENTITY{
     type = "resource",
     name = "niobium",
     category = "niobium",
@@ -33,10 +34,10 @@ ENTITY {
         -- mining_particle = "niobium-particle",
         mining_time = 3,
         results = {
-            {type = "item", name = "niobium-ore", amount = 1}
+            {type = "item", name = "niobium-ore", amount = 1},
         },
         fluid_amount = 60,
-        required_fluid = "refsyngas"
+        required_fluid = "refsyngas",
     },
     collision_box = {{-0.1, -0.1}, {0.1, 0.1}},
     selection_box = {{-0.5, -0.5}, {0.5, 0.5}},
@@ -53,7 +54,7 @@ ENTITY {
             random_spot_size_maximum = 4,
             regular_rq_factor_multiplier = 1,
             starting_rq_factor_multiplier = 2,
-            candidate_spot_count = 20
+            candidate_spot_count = 20,
         },
     stage_counts = {20000, 13000, 10000, 5000, 3000, 1000, 500, 100},
     stages = {
@@ -64,7 +65,7 @@ ENTITY {
             height = 128,
             frame_count = 8,
             variation_count = 8,
-            scale = 0.5
-        }
-    }
+            scale = 0.5,
+        },
+    },
 }

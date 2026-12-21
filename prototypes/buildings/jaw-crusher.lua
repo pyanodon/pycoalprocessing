@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "jaw-crusher",
     energy_required = 0.5,
@@ -7,11 +7,11 @@ RECIPE {
         {type = "item", name = "iron-plate",         amount = 25},
         {type = "item", name = "steam-engine",       amount = 4},
         {type = "item", name = "steel-plate",        amount = 30},
-        {type = "item", name = "electronic-circuit", amount = 15}
+        {type = "item", name = "electronic-circuit", amount = 15},
     },
     results = {
-        {type = "item", name = "jaw-crusher", amount = 1}
-    }
+        {type = "item", name = "jaw-crusher", amount = 1},
+    },
 }:add_unlock("crusher")
 
 if mods.pyhightech then
@@ -25,7 +25,7 @@ for i = 1, 4 do
     local icon = "__pycoalprocessinggraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -34,10 +34,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "s",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -58,7 +58,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 1
+                pollution = 1,
             },
         },
         energy_usage = i .. "MW",
@@ -72,7 +72,7 @@ for i = 1, 4 do
                         line_length = 21,
                         frame_count = 161,
                         shift = {-2.0, -0.5},
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/jaw-crusher/sprite-mid.png",
@@ -81,7 +81,7 @@ for i = 1, 4 do
                         line_length = 21,
                         frame_count = 161,
                         shift = {1.0, -0.5},
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/jaw-crusher/sprite-right.png",
@@ -90,7 +90,7 @@ for i = 1, 4 do
                         line_length = 64,
                         frame_count = 161,
                         shift = {3.0, -0.5},
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/jaw-crusher/sprite-left-mask.png",
@@ -100,7 +100,7 @@ for i = 1, 4 do
                         frame_count = 161,
                         shift = {-2.0, -0.5},
                         animation_speed = 0.5,
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/jaw-crusher/sprite-mid-mask.png",
@@ -110,9 +110,9 @@ for i = 1, 4 do
                         frame_count = 161,
                         shift = {1.0, -0.5},
                         animation_speed = 0.5,
-                        tint = py.tints[i]
-                    }
-                }
+                        tint = py.tints[i],
+                    },
+                },
             },
         },
         impact_category = "metal",
@@ -120,12 +120,12 @@ for i = 1, 4 do
             sound = {filename = "__pycoalprocessinggraphics__/sounds/classifier.ogg", volume = 0.85},
             idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/classifier.ogg", volume = 0.3},
         },
-    circuit_connector = circuit_connector_definitions["jaw-crusher"],
-    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
+        circuit_connector = circuit_connector_definitions["jaw-crusher"],
+        circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "jaw-crusher-mk02",
     energy_required = 0.5,
@@ -140,11 +140,11 @@ RECIPE {
         {type = "item", name = "tin-plate",        amount = 30},
     },
     results = {
-        {type = "item", name = "jaw-crusher-mk02", amount = 1}
-    }
+        {type = "item", name = "jaw-crusher-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "jaw-crusher-mk03",
     energy_required = 0.5,
@@ -160,15 +160,15 @@ RECIPE {
         {type = "item", name = "sc-unit",              amount = 2},
     },
     results = {
-        {type = "item", name = "jaw-crusher-mk03", amount = 1}
-    }
+        {type = "item", name = "jaw-crusher-mk03", amount = 1},
+    },
 }
 
 if mods.pyhightech then
-    RECIPE("jaw-crusher-mk03"):add_ingredient_unsafe {type = "item", name = "heavy-fermion", amount = 40}:add_ingredient_unsafe {type = "item", name = "re-magnet", amount = 30}:add_ingredient_unsafe {type = "item", name = "harmonic-absorber", amount = 10}
+    RECIPE("jaw-crusher-mk03"):add_ingredient_unsafe{type = "item", name = "heavy-fermion", amount = 40}:add_ingredient_unsafe{type = "item", name = "re-magnet", amount = 30}:add_ingredient_unsafe{type = "item", name = "harmonic-absorber", amount = 10}
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "jaw-crusher-mk04",
     energy_required = 0.5,
@@ -184,10 +184,10 @@ RECIPE {
         {type = "item", name = "control-unit",     amount = 5},
     },
     results = {
-        {type = "item", name = "jaw-crusher-mk04", amount = 1}
-    }
+        {type = "item", name = "jaw-crusher-mk04", amount = 1},
+    },
 }
 
 if mods.pyhightech then
-    RECIPE("jaw-crusher-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe {type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient_unsafe {type = "item", name = "nv-center", amount = 2}
+    RECIPE("jaw-crusher-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe{type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient_unsafe{type = "item", name = "nv-center", amount = 2}
 end

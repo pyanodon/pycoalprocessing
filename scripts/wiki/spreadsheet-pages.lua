@@ -24,7 +24,7 @@ local function update_spreadsheet(gui, player, data, sort_by, asc)
     if gui.content then
         gui.content.destroy()
     end
-    local content = gui.add {type = "flow", direction = "vertical", name = "content"}
+    local content = gui.add{type = "flow", direction = "vertical", name = "content"}
 
     local rows = data.rows
     local columns = data.columns
@@ -42,8 +42,8 @@ local function update_spreadsheet(gui, player, data, sort_by, asc)
     end)
 
     for _, row in pairs(rows) do
-        local container = content.add {type = "flow", direction = "vertical", name = row.search_key}
-        local flow = container.add {type = "flow", direction = "horizontal"} --, tags = row}
+        local container = content.add{type = "flow", direction = "vertical", name = row.search_key}
+        local flow = container.add{type = "flow", direction = "horizontal"} --, tags = row}
         for i, column in pairs(columns) do
             local line_item = row[column.name]
             local caption = line_item.value
@@ -52,12 +52,12 @@ local function update_spreadsheet(gui, player, data, sort_by, asc)
 
             local label
             if type(caption) == "table" and caption.function_name then
-                label = flow.add {type = "flow", direction = "horizontal"}
+                label = flow.add{type = "flow", direction = "horizontal"}
                 local f = spreadsheet_row_functions[caption.function_name]
                 if not f then error("No function named " .. caption.function_name) end
                 f(label, table.unpack(caption.args))
             else
-                label = flow.add {type = "label", caption = caption, elem_tooltip = elem_tooltip, tooltip = tooltip}
+                label = flow.add{type = "label", caption = caption, elem_tooltip = elem_tooltip, tooltip = tooltip}
             end
 
             if i == 1 then
@@ -67,35 +67,35 @@ local function update_spreadsheet(gui, player, data, sort_by, asc)
                 label.style.width = column.width + 10
             end
         end
-        container.add {type = "line", direction = "horizontal"}
+        container.add{type = "line", direction = "horizontal"}
     end
 
     data.prefered_sorts[player.index] = {sort_by, asc}
 
-    local search_key = remote.call("pywiki", "get_page_searchbar", player)--[[@cast -?]].text
+    local search_key = remote.call("pywiki", "get_page_searchbar", player) --[[@cast -?]].text
     on_search(search_key, gui)
 end
 
 local function create_spreadsheet(gui, player, data)
-    local title = gui.add {direction = "horizontal", type = "frame", style = "subheader_frame_with_text_on_the_right"}
+    local title = gui.add{direction = "horizontal", type = "frame", style = "subheader_frame_with_text_on_the_right"}
     title.style.right_margin = -2000
     title.style.left_margin = -15
     title.style.horizontally_stretchable = true
-    title.add {type = "empty-widget"}.style.width = 5
+    title.add{type = "empty-widget"}.style.width = 5
 
     local sort_settings = data.prefered_sorts[player.index] or data.default_sort
     local sort_by, asc = sort_settings[1], sort_settings[2]
     for _, column in pairs(data.columns) do
-        local flow = title.add {type = "flow", direction = "horizontal"}
+        local flow = title.add{type = "flow", direction = "horizontal"}
         flow.style.width = column.width
         flow.style.vertical_align = "center"
 
-        flow.add {
+        flow.add{
             type = "label", style = "subheader_label",
-            caption = {"", "[font=default-semibold][color=255,230,192]", {"pywiki-spreadsheets." .. column.name}, "[/color][/font]"}
+            caption = {"", "[font=default-semibold][color=255,230,192]", {"pywiki-spreadsheets." .. column.name}, "[/color][/font]"},
         }.style.maximal_width = column.width - 20
-        flow.add {type = "empty-widget", style = "py_empty_widget"}
-        local button = flow.add {type = "sprite-button", name = "py_spreadsheet_sort_" .. column.name, style = "py_schedule_move_button_alt", sprite = "white-circle"}
+        flow.add{type = "empty-widget", style = "py_empty_widget"}
+        local button = flow.add{type = "sprite-button", name = "py_spreadsheet_sort_" .. column.name, style = "py_schedule_move_button_alt", sprite = "white-circle"}
         button.tags = {data_source = data.name, column_name = column.name}
 
         if sort_by == column.name then
@@ -104,9 +104,9 @@ local function create_spreadsheet(gui, player, data)
             button.clicked_sprite = asc and "up-black" or "down-black"
         end
 
-        title.add {type = "line", direction = "vertical"}
+        title.add{type = "line", direction = "vertical"}
     end
-    title.add {type = "empty-widget"}.style.horizontally_stretchable = true
+    title.add{type = "empty-widget"}.style.horizontally_stretchable = true
 
     update_spreadsheet(gui, player, data, sort_by, asc)
 end
@@ -122,7 +122,7 @@ remote.add_interface("pywiki_spreadsheets", {
     create_solid_fuel_page = function(gui, player) create_spreadsheet(gui, player, storage.solid_fuel_spreadsheet_data) end,
     create_item_decay_page = function(gui, player) create_spreadsheet(gui, player, storage.item_decay_spreadsheet_data) end,
     create_recipe_decay_page = function(gui, player) create_spreadsheet(gui, player, storage.recipe_decay_spreadsheet_data) end,
-    on_search = on_search
+    on_search = on_search,
 })
 
 local function funny_square(color)
@@ -259,7 +259,7 @@ local function calculate_unlocked_at(required_science, name, recipe)
         value = required_science_pack,
         order = required_science or #science_pack_names + 1,
         pack = science_pack_names[required_science or 0] or "",
-        elem_tooltip = elem_tooltip
+        elem_tooltip = elem_tooltip,
     }
 end
 
@@ -275,7 +275,7 @@ local function generate_fluid_spreadsheet_data(required_science)
         rows = {},
         name = "fluid_spreadsheet_data",
         default_sort = {"localised-name", false},
-        prefered_sorts = {}
+        prefered_sorts = {},
     }
 
     for name, fluid in pairs(prototypes.fluid) do
@@ -300,24 +300,24 @@ local function generate_fluid_spreadsheet_data(required_science)
                 ["localised-name"] = {
                     value = {"", "[fluid=" .. name .. "] ", fluid.localised_name},
                     order = name,
-                    elem_tooltip = {type = "fluid", name = name}
+                    elem_tooltip = {type = "fluid", name = name},
                 },
                 voidable = {
                     value = voidable,
                     order = voidable,
-                    elem_tooltip = voidable_elem_tooltip
+                    elem_tooltip = voidable_elem_tooltip,
                 },
                 ["fuel-value"] = {
                     value = fuel_value,
-                    order = fluid.fuel_value
+                    order = fluid.fuel_value,
                 },
                 color = {
                     value = funny_square(fluid.base_color),
                     order = floor(hue(fluid.base_color)) + brightness(fluid.base_color) / 10,
-                    tooltip = tooltipify_color(fluid.base_color)
+                    tooltip = tooltipify_color(fluid.base_color),
                 },
                 ["unlocked-at"] = unlocked_at,
-                search_key = name .. "|" .. unlocked_at.pack
+                search_key = name .. "|" .. unlocked_at.pack,
             })
         end
     end
@@ -335,7 +335,7 @@ local function generate_soild_fuel_spreadsheet_data(required_science)
         rows = {},
         name = "solid_fuel_spreadsheet_data",
         default_sort = {"localised-name", false},
-        prefered_sorts = {}
+        prefered_sorts = {},
     }
 
     for name, item in pairs(prototypes.item) do
@@ -353,23 +353,23 @@ local function generate_soild_fuel_spreadsheet_data(required_science)
                 ["localised-name"] = {
                     value = {"", "[item=" .. name .. "] ", item.localised_name},
                     order = name,
-                    elem_tooltip = {type = "item", name = name}
+                    elem_tooltip = {type = "item", name = name},
                 },
                 ["fuel-category"] = {
                     value = prototypes.fuel_category[item.fuel_categories[1]].localised_name,
-                    order = item.fuel_categories[1] or ""
+                    order = item.fuel_categories[1] or "",
                 },
                 ["fuel-value"] = {
                     value = py.format_energy(item.fuel_value, "J"),
-                    order = item.fuel_value
+                    order = item.fuel_value,
                 },
                 ["burnt-result"] = {
                     value = burnt_result,
                     order = burnt_result_order,
-                    elem_tooltip = burnt_result_tooltip
+                    elem_tooltip = burnt_result_tooltip,
                 },
                 ["unlocked-at"] = unlocked_at,
-                search_key = name .. "|" .. item.fuel_categories[1] .. "|" .. (burnt_result_order or "") .. "|" .. unlocked_at.pack
+                search_key = name .. "|" .. item.fuel_categories[1] .. "|" .. (burnt_result_order or "") .. "|" .. unlocked_at.pack,
             })
         end
     end
@@ -379,17 +379,17 @@ local function decay_result_builder(flow, item)
     if not item.valid then return end
 
     local decay_result = ""
-    local decay_chain = {}--[[@as LuaItemPrototype[] ]]
+    local decay_chain = {} --[[@as LuaItemPrototype[] ]]
     local already_seen = {}
     local total_decay_ticks = 0
     local total_decay_ticks_string
 
     if item.spoil_to_trigger_result then
-        flow.add {type = "label", caption = "[Trigger]"}
+        flow.add{type = "label", caption = "[Trigger]"}
         return "trigger", item.get_spoil_ticks(), {item}, {[item.name] = true}
     end
 
-    local spoilage_item = item--[[@as LuaItemPrototype?]]
+    local spoilage_item = item --[[@as LuaItemPrototype?]]
     while spoilage_item do
         table.insert(decay_chain, spoilage_item)
         if already_seen[spoilage_item.name] then
@@ -404,11 +404,11 @@ local function decay_result_builder(flow, item)
     local arrow_emoji = "[font=default-bold][color=255,200,200] → [/color][/font]"
     for i = 1, #decay_chain do
         local spoilage_item = decay_chain[i]
-        flow.add {type = "label", caption = "[item=" .. spoilage_item.name .. "]", elem_tooltip = {type = "item", name = spoilage_item.name}}
+        flow.add{type = "label", caption = "[item=" .. spoilage_item.name .. "]", elem_tooltip = {type = "item", name = spoilage_item.name}}
         decay_result = decay_result .. "[item=" .. spoilage_item.name .. "]"
         if i ~= #decay_chain then
             decay_result = decay_result .. arrow_emoji
-            flow.add {type = "label", caption = arrow_emoji}
+            flow.add{type = "label", caption = arrow_emoji}
         end
     end
 
@@ -429,7 +429,7 @@ local function generate_item_decay_spreadsheet_data(required_science)
         rows = {},
         name = "item_decay_spreadsheet_data",
         default_sort = {"localised-name", false},
-        prefered_sorts = {}
+        prefered_sorts = {},
     }
 
     for name, item in pairs(prototypes.item) do
@@ -449,22 +449,22 @@ local function generate_item_decay_spreadsheet_data(required_science)
             decay_time_string = decay_time_string .. " [font=default-small](" .. py.format_large_time(total_decay_ticks / 60) .. ")[/font]"
         end
 
-        storage.item_decay_spreadsheet_data.rows[#storage.item_decay_spreadsheet_data.rows+1] = {
+        storage.item_decay_spreadsheet_data.rows[#storage.item_decay_spreadsheet_data.rows + 1] = {
             ["localised-name"] = {
                 value = {"", "[item=" .. name .. "] ", item.localised_name},
                 order = name,
-                elem_tooltip = {type = "item", name = name}
+                elem_tooltip = {type = "item", name = name},
             },
             ["decay-time"] = {
                 value = decay_time_string,
-                order = decay_ticks
+                order = decay_ticks,
             },
             ["decay-result"] = {
                 value = {function_name = "decay_result_builder", args = {item}},
-                order = string.format("%06x", #decay_chain) .. string.format("%06x", table_size(already_seen)) .. decay_result
+                order = string.format("%06x", #decay_chain) .. string.format("%06x", table_size(already_seen)) .. decay_result,
             },
             ["unlocked-at"] = unlocked_at,
-            search_key = name .. "|" .. decay_ticks .. "|" .. decay_result .. "|" .. unlocked_at.pack
+            search_key = name .. "|" .. decay_ticks .. "|" .. decay_result .. "|" .. unlocked_at.pack,
         }
         ::continue::
     end
@@ -480,7 +480,7 @@ local function generate_recipe_decay_spreadsheet_data()
         rows = {},
         name = "recipe_decay_spreadsheet_data",
         default_sort = {"localised-name", false},
-        prefered_sorts = {}
+        prefered_sorts = {},
     }
 
     for name, recipe in pairs(prototypes.recipe) do
@@ -512,9 +512,9 @@ local function generate_recipe_decay_spreadsheet_data()
                 local weight = ingredient.spoil_weight or 1
                 if spoilables[ingredient.name] and weight ~= 0 then
                     if weight ~= 1 then
-                        ingredients_value = ingredients_value .. ("[%s=%s] ([color=red]%.1f%%[/color]) "):format(ingredient.type, ingredient.name, (ingredient.spoil_weight or 1)*100)
+                        ingredients_value = ingredients_value .. ("[%s=%s] ([color=red]%.1f%%[/color]) "):format(ingredient.type, ingredient.name, (ingredient.spoil_weight or 1) * 100)
                     else
-                        ingredients_value = ingredients_value .. ("[%s=%s] (%.1f%%) "):format(ingredient.type, ingredient.name, (ingredient.spoil_weight or 1)*100)
+                        ingredients_value = ingredients_value .. ("[%s=%s] (%.1f%%) "):format(ingredient.type, ingredient.name, (ingredient.spoil_weight or 1) * 100)
                     end
                 end
                 ingredients_order = ingredients_order .. "|" .. ingredient.name
@@ -524,10 +524,10 @@ local function generate_recipe_decay_spreadsheet_data()
         for _, product in pairs(products) do
             if spoilables[product.name] and product.always_fresh then
                 complex = complex or (product.percent_spoiled or 1) ~= 1
-                products_value = products_value .. ("[%s=%s] (%.1f%%) "):format(product.type, product.name, (product.percent_spoiled or 1)*100)
+                products_value = products_value .. ("[%s=%s] (%.1f%%) "):format(product.type, product.name, (product.percent_spoiled or 1) * 100)
             elseif spoilables[product.name] and (product.percent_spoiled or 1) ~= 1 then
                 complex = true
-                products_value = products_value .. ("[%s=%s] (x*%.1f%%) "):format(product.type, product.name, (product.percent_spoiled or 1)*100)
+                products_value = products_value .. ("[%s=%s] (x*%.1f%%) "):format(product.type, product.name, (product.percent_spoiled or 1) * 100)
             elseif spoilables[product.name] and (product.percent_spoiled or 1) == 1 then
                 products_value = products_value .. ("[%s=%s] (x%%) "):format(product.type, product.name)
             else
@@ -537,21 +537,21 @@ local function generate_recipe_decay_spreadsheet_data()
         end
 
         if not complex and not has_ingredients_that_spoil then goto continue end
-        storage.recipe_decay_spreadsheet_data.rows[#storage.recipe_decay_spreadsheet_data.rows+1] = {
+        storage.recipe_decay_spreadsheet_data.rows[#storage.recipe_decay_spreadsheet_data.rows + 1] = {
             ["localised-name"] = {
                 value = {"", "[recipe=" .. name .. "] ", recipe.localised_name},
                 order = name,
-                elem_tooltip = {type = "recipe", name = name}
+                elem_tooltip = {type = "recipe", name = name},
             },
             ["decay-ingredients"] = {
                 value = ingredients_value,
-                order = ingredients_order
+                order = ingredients_order,
             },
             ["decay-products"] = {
                 value = products_value,
-                order = products_order
+                order = products_order,
             },
-            search_key = name .. "|" .. ingredients_order .. "|" .. products_order
+            search_key = name .. "|" .. ingredients_order .. "|" .. products_order,
         }
         ::continue::
     end

@@ -1,17 +1,17 @@
-data:extend {{
+data:extend{{
     name = "light-armor-equipment-grid",
     type = "equipment-grid",
     height = 6,
     width = 4,
-    equipment_categories = {"armor"}
+    equipment_categories = {"armor"},
 }}
 
-data:extend {{
+data:extend{{
     name = "heavy-armor-equipment-grid",
     type = "equipment-grid",
     height = 8,
     width = 6,
-    equipment_categories = {"armor"}
+    equipment_categories = {"armor"},
 }}
 
 data.raw.armor["light-armor"].equipment_grid = "light-armor-equipment-grid"
@@ -41,12 +41,12 @@ if mods.pyhightech then -- TODO move to updates in pyhightech and remove duplica
     ITEM("battery-mk2-equipment"):hide().place_as_equipment_result = nil
 end
 
-data:extend {{
+data:extend{{
     name = "personal-fusion-cell",
-    type = "fuel-category"
+    type = "fuel-category",
 }}
 
-ITEM {
+ITEM{
     type = "item",
     name = "personal-fusion-cell",
     icon = "__pyindustrygraphics__/graphics/icons/fusion-cell.png",
@@ -56,10 +56,10 @@ ITEM {
     stack_size = 10,
     burnt_result = "personal-fusion-cell-used",
     fuel_value = "2GJ",
-    fuel_categories = {"personal-fusion-cell"}
+    fuel_categories = {"personal-fusion-cell"},
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "personal-fusion-cell",
     energy_required = 10,
@@ -67,14 +67,14 @@ RECIPE {
     enabled = false,
     ingredients = {
         {type = "item",  name = "barrel", amount = 1},
-        {type = "fluid", name = "water",  amount = 100}
+        {type = "fluid", name = "water",  amount = 100},
     },
     results = {
-        {type = "item", name = "personal-fusion-cell", amount = 1}
-    }
+        {type = "item", name = "personal-fusion-cell", amount = 1},
+    },
 }:add_unlock("fission-reactor-equipment")
 
-ITEM {
+ITEM{
     type = "item",
     name = "personal-fusion-cell-used",
     icon = "__pyindustrygraphics__/graphics/icons/empty-fusion-cell.png",
@@ -84,7 +84,7 @@ ITEM {
     stack_size = 10,
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "personal-fusion-cell-refuel",
     energy_required = 10,
@@ -92,11 +92,11 @@ RECIPE {
     enabled = false,
     ingredients = {
         {type = "item",  name = "personal-fusion-cell-used", amount = 1},
-        {type = "fluid", name = "water",                     amount = 100}
+        {type = "fluid", name = "water",                     amount = 100},
     },
     results = {
-        {type = "item", name = "personal-fusion-cell", amount = 1}
-    }
+        {type = "item", name = "personal-fusion-cell", amount = 1},
+    },
 }:add_unlock("fission-reactor-equipment")
 
 data.raw.item["solar-panel-equipment"].subgroup = "py-generator-equipment"
@@ -114,11 +114,11 @@ data.raw["generator-equipment"]["fission-reactor-equipment"].burner = {
     type = "burner",
     fuel_inventory_size = 4,
     burnt_inventory_size = 4,
-    fuel_categories = {"personal-fusion-cell"}
+    fuel_categories = {"personal-fusion-cell"},
 }
 data.raw["generator-equipment"]["fission-reactor-equipment"].sprite = {
     filename = "__pyindustrygraphics__/graphics/icons/fusion-reactor-equipment.png",
-    size = 256
+    size = 256,
 }
 data.raw["generator-equipment"]["fission-reactor-equipment"].shape = {
     type = "manual",
@@ -128,8 +128,8 @@ data.raw["generator-equipment"]["fission-reactor-equipment"].shape = {
         {1, 0}, {2, 0},
         {0, 1}, {1, 1}, {2, 1}, {3, 1},
         {0, 2}, {1, 2}, {2, 2}, {3, 2},
-        {0, 3}, {1, 3}, {2, 3}, {3, 3}
-    }
+        {0, 3}, {1, 3}, {2, 3}, {3, 3},
+    },
 }
 
 data.raw["solar-panel-equipment"]["solar-panel-equipment"].power = "90kW"

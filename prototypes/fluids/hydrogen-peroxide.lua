@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hydrogen-peroxide",
     categories = {"carbonfilter"},
@@ -6,18 +6,18 @@ RECIPE {
     energy_required = 2.7,
     ingredients = {
         {type = "fluid", name = "anthraquinone", amount = 100},
-        {type = "item",  name = "iron-plate",    amount = 5}
+        {type = "item",  name = "iron-plate",    amount = 5},
     },
     results = {
-        {type = "fluid", name = "hydrogen-peroxide", amount = 50}
-    }
+        {type = "fluid", name = "hydrogen-peroxide", amount = 50},
+    },
 }:add_unlock("sulfur-processing")
 
 if mods.pyrawores then
     RECIPE("hydrogen-peroxide"):replace_ingredient_unsafe("iron-plate", "nickel-plate")
 end
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "hydrogen-peroxide",
     icon = "__pycoalprocessinggraphics__/graphics/icons/hydrogen-peroxide.png",
@@ -28,5 +28,5 @@ FLUID {
     flow_color = {r = 1, g = 1, b = 1},
     max_temperature = 100,
     subgroup = "py-syngas",
-    order = "z-[hydrogen-peroxide]"
+    order = "z-[hydrogen-peroxide]",
 }

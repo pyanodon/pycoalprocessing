@@ -1,100 +1,100 @@
 --NIOBIUM POWDER
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "niobium-powder",
     categories = {"crusher"},
     enabled = false,
     energy_required = 3.5,
     ingredients = {
-        {type = "item", name = "niobium-ore", amount = 10}
+        {type = "item", name = "niobium-ore", amount = 10},
     },
     results = {
         {type = "item", name = "niobium-powder", amount = 5},
-        {type = "item", name = "stone",          amount = 2}
+        {type = "item", name = "stone",          amount = 2},
     },
     icon = "__pycoalprocessinggraphics__/graphics/icons/crush-niobium.png",
     icon_size = 32,
     main_product = "niobium-powder",
     subgroup = "py-crusher",
-    order = "a"
+    order = "a",
 }:add_unlock("niobium")
 
 --IRON
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "crushing-iron",
     categories = {"crusher"},
     enabled = false,
     energy_required = 1,
     ingredients = {
-        {type = "item", name = "iron-ore", amount = 5}
+        {type = "item", name = "iron-ore", amount = 5},
     },
     results = {
         {type = "item", name = "crushed-iron", amount = 5},
-        {type = "item", name = "stone",        amount = 1}
+        {type = "item", name = "stone",        amount = 1},
     },
     main_product = "crushed-iron",
     icon = "__pycoalprocessinggraphics__/graphics/icons/crush-iron.png",
     icon_size = 32,
     subgroup = "py-crusher",
-    order = "b"
+    order = "b",
 }:add_unlock("advanced-material-processing")
 
 --COPPER
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "crushing-copper",
     categories = {"crusher"},
     enabled = false,
     energy_required = 1,
     ingredients = {
-        {type = "item", name = "copper-ore", amount = 5}
+        {type = "item", name = "copper-ore", amount = 5},
     },
     results = {
         {type = "item", name = "crushed-copper", amount = 5},
-        {type = "item", name = "stone",          amount = 1}
+        {type = "item", name = "stone",          amount = 1},
     },
     main_product = "crushed-copper",
     icon = "__pycoalprocessinggraphics__/graphics/icons/crush-copper.png",
     icon_size = 32,
     subgroup = "py-crusher",
-    order = "c"
+    order = "c",
 }:add_unlock("advanced-material-processing")
 
 --STONE to GRAVEL
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "stone-to-gravel",
     categories = {"crusher"},
     enabled = false,
     energy_required = 1,
     ingredients = {
-        {type = "item", name = "stone", amount = 4}
+        {type = "item", name = "stone", amount = 4},
     },
     results = {
-        {type = "item", name = "gravel", amount = 3}
+        {type = "item", name = "gravel", amount = 3},
     },
     icon = "__pycoalprocessinggraphics__/graphics/icons/crush-stone.png",
     icon_size = 32,
     subgroup = "py-crusher",
-    order = "d"
+    order = "d",
 }:add_unlock("crusher")
 
 --GRAVEL to SAND
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gravel-to-sand",
     categories = {"crusher"},
     enabled = false,
     energy_required = 1,
     ingredients = {
-        {type = "item", name = "gravel", amount = 4}
+        {type = "item", name = "gravel", amount = 4},
     },
     results = {
-        {type = "item", name = "sand", amount = 3}
+        {type = "item", name = "sand", amount = 3},
     },
     icon = "__pycoalprocessinggraphics__/graphics/icons/crush-gravel.png",
     icon_size = 32,
     subgroup = "py-crusher",
-    order = "e"
+    order = "e",
 }:add_unlock("crusher")

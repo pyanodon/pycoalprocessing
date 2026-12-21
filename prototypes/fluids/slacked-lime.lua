@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "slacked-lime",
     icon = "__pycoalprocessinggraphics__/graphics/icons/slacked-lime.png",
@@ -9,5 +9,5 @@ FLUID {
     flow_color = {r = 1, g = 1, b = 1},
     max_temperature = 100,
     subgroup = "py-fluids",
-    order = "z-[slacked-lime]"
+    order = "z-[slacked-lime]",
 }

@@ -4,7 +4,7 @@ local MAX_BELT_STACK = data.raw.inserter["py-stack-inserter"].max_belt_stack_siz
 
 data.raw["utility-constants"].default.max_belt_stack_size = MAX_BELT_STACK
 
-for _, stackable_prototype in pairs {"loader-1x1", "loader", "inserter"} do
+for _, stackable_prototype in pairs{"loader-1x1", "loader", "inserter"} do
     for _, stackable in pairs(data.raw[stackable_prototype]) do
         stackable.max_belt_stack_size = stackable.max_belt_stack_size or 1
         if stackable.max_belt_stack_size ~= 1 then
@@ -45,27 +45,27 @@ for science, pack in pairs(science_packs_that_unlock_belt_stacking) do
         icons = util.technology_icon_constant_stack_size("__pycoalprocessinggraphics__/graphics/technology/transport-belt-capacity.png"),
         effects = {{
             type = "belt-stack-size-bonus",
-            modifier = 1
+            modifier = 1,
         }},
         prerequisites = prerequisites,
         unit = {
             count = 2000,
             ingredients = {
-                {pack, 1}
+                {pack, 1},
             },
-            time = 60
+            time = 60,
         },
-        upgrade = true
+        upgrade = true,
     }
 
     if i == 1 then
         table.insert(tech.effects, {
             type = "unlock-recipe",
-            recipe = "py-stack-inserter"
+            recipe = "py-stack-inserter",
         })
     end
 
-    data:extend {tech}
+    data:extend{tech}
     i = i + 1
 
     ::continue::

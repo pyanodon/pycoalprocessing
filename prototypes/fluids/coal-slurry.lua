@@ -1,20 +1,20 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "coal-slurry",
     categories = {"fluid-separator"},
     enabled = false,
     energy_required = 2,
     ingredients = {
-        {type = "fluid", name = "tailings", amount = 250}
+        {type = "fluid", name = "tailings", amount = 250},
     },
     results = {
         {type = "fluid", name = "water",       amount = 100},
-        {type = "fluid", name = "coal-slurry", amount = 150}
+        {type = "fluid", name = "coal-slurry", amount = 150},
     },
-    main_product = "coal-slurry"
+    main_product = "coal-slurry",
 }:add_unlock("fluid-separation")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "coal-slurry",
     icon = "__pycoalprocessinggraphics__/graphics/icons/coal-slurry.png",
@@ -26,5 +26,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-syngas",
-    order = "z-[coal-slurry]"
+    order = "z-[coal-slurry]",
 }

@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "coal-processing-2",
     icon = "__pycoalprocessinggraphics__/graphics/technology/coal-processing-2.png",
@@ -11,8 +11,8 @@ TECHNOLOGY {
         count = 50,
         ingredients = {
             {"automation-science-pack", 1},
-            {"logistic-science-pack",   1}
+            {"logistic-science-pack",   1},
         },
-        time = 35
-    }
+        time = 35,
+    },
 }

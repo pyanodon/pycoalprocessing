@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "biofilm",
     icon = "__pycoalprocessinggraphics__/graphics/technology/biofilm.png",
@@ -13,6 +13,6 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }

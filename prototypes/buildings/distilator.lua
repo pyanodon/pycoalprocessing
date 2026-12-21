@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "distilator",
     energy_required = 0.5,
@@ -8,11 +8,11 @@ RECIPE {
         {type = "item", name = "pipe",               amount = 10},
         {type = "item", name = "iron-plate",         amount = 10},
         {type = "item", name = "steam-engine",       amount = 2},
-        {type = "item", name = "electronic-circuit", amount = 3}
+        {type = "item", name = "electronic-circuit", amount = 3},
     },
     results = {
-        {type = "item", name = "distilator", amount = 1}
-    }
+        {type = "item", name = "distilator", amount = 1},
+    },
 }
 
 for i = 1, 4 do
@@ -22,7 +22,7 @@ for i = 1, 4 do
     local icon = "__pycoalprocessinggraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -31,10 +31,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "k",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -56,7 +56,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 1
+                pollution = 1,
             },
         },
         energy_usage = (500 * i) .. "kW",
@@ -72,7 +72,7 @@ for i = 1, 4 do
                         frame_count = 100,
                         animation_speed = 0.5,
                         shift = util.by_pixel(-80, -50),
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/distilator/distilator-b.png",
@@ -82,7 +82,7 @@ for i = 1, 4 do
                         frame_count = 100,
                         animation_speed = 0.5,
                         shift = util.by_pixel(16, -50),
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/distilator/distilator-c.png",
@@ -92,7 +92,7 @@ for i = 1, 4 do
                         frame_count = 100,
                         animation_speed = 0.5,
                         shift = util.by_pixel(112, -50),
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/distilator/distilator-a-mask.png",
@@ -103,7 +103,7 @@ for i = 1, 4 do
                         animation_speed = 0.5,
                         shift = util.by_pixel(-80, -50),
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/distilator/distilator-b-mask.png",
@@ -114,7 +114,7 @@ for i = 1, 4 do
                         animation_speed = 0.5,
                         shift = util.by_pixel(16, -50),
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/distilator/distilator-c-mask.png",
@@ -125,7 +125,7 @@ for i = 1, 4 do
                         animation_speed = 0.5,
                         shift = util.by_pixel(112, -50),
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                 },
             },
@@ -138,7 +138,7 @@ for i = 1, 4 do
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.00, -0.95}, nil, nil),
-                pipe_connections = {{flow_direction = "input", position = {-1.5, -3.5}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {-1.5, -3.5}, direction = defines.direction.north}},
             },
             --North, right
             {
@@ -146,7 +146,7 @@ for i = 1, 4 do
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.00, -0.95}, nil, nil), --.05
-                pipe_connections = {{flow_direction = "output", position = {1.5, -3.5}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "output", position = {1.5, -3.5}, direction = defines.direction.north}},
             },
             --South, left
             {
@@ -154,7 +154,7 @@ for i = 1, 4 do
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.00, -0.95}, nil, nil),
-                pipe_connections = {{flow_direction = "input", position = {-1.5, 3.5}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {-1.5, 3.5}, direction = defines.direction.south}},
             },
             --South, right
             {
@@ -162,7 +162,7 @@ for i = 1, 4 do
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.00, -0.95}, nil, nil), --.05
-                pipe_connections = {{flow_direction = "output", position = {1.5, 3.5}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {1.5, 3.5}, direction = defines.direction.south}},
             },
             --West, top
             {
@@ -170,7 +170,7 @@ for i = 1, 4 do
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.00, -0.95}, nil, nil), --.05
-                pipe_connections = {{flow_direction = "input", position = {-3.5, -1.5}, direction = defines.direction.west}}
+                pipe_connections = {{flow_direction = "input", position = {-3.5, -1.5}, direction = defines.direction.west}},
             },
             --West, bottom
             {
@@ -178,7 +178,7 @@ for i = 1, 4 do
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.00, -0.95}, nil, nil),
-                pipe_connections = {{flow_direction = "output", position = {-3.5, 1.5}, direction = defines.direction.west}}
+                pipe_connections = {{flow_direction = "output", position = {-3.5, 1.5}, direction = defines.direction.west}},
             },
             --East, top
             {
@@ -186,7 +186,7 @@ for i = 1, 4 do
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.00, -0.95}, nil, nil), --.05
-                pipe_connections = {{flow_direction = "input", position = {3.5, -1.5}, direction = defines.direction.east}}
+                pipe_connections = {{flow_direction = "input", position = {3.5, -1.5}, direction = defines.direction.east}},
             },
             --East, bottom
             {
@@ -194,14 +194,14 @@ for i = 1, 4 do
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.00, -0.95}, nil, nil),
-                pipe_connections = {{flow_direction = "output", position = {3.5, 1.5}, direction = defines.direction.east}}
+                pipe_connections = {{flow_direction = "output", position = {3.5, 1.5}, direction = defines.direction.east}},
             },
             {
                 production_type = "output",
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.00, -0.95}, nil, nil),
-                pipe_connections = {{flow_direction = "output", position = {3.5, 3.5}, direction = defines.direction.east}}
+                pipe_connections = {{flow_direction = "output", position = {3.5, 3.5}, direction = defines.direction.east}},
             },
         },
         impact_category = "metal",
@@ -209,12 +209,12 @@ for i = 1, 4 do
             sound = {filename = "__pycoalprocessinggraphics__/sounds/distilator.ogg", volume = 1.2},
             idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/distilator.ogg", volume = 0.3},
         },
-    circuit_connector = circuit_connector_definitions["distilator"],
-    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
+        circuit_connector = circuit_connector_definitions["distilator"],
+        circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "distilator-mk02",
     energy_required = 0.5,
@@ -230,11 +230,11 @@ RECIPE {
         {type = "item", name = "duralumin",        amount = 20},
     },
     results = {
-        {type = "item", name = "distilator-mk02", amount = 1}
-    }
+        {type = "item", name = "distilator-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "distilator-mk03",
     energy_required = 0.5,
@@ -249,18 +249,18 @@ RECIPE {
         {type = "item", name = "titanium-plate",       amount = 10},
         {type = "item", name = "super-steel",          amount = 30},
         {type = "item", name = "nbti-alloy",           amount = 15},
-        {type = "item", name = "sc-unit",              amount = 4}
+        {type = "item", name = "sc-unit",              amount = 4},
     },
     results = {
-        {type = "item", name = "distilator-mk03", amount = 1}
-    }
+        {type = "item", name = "distilator-mk03", amount = 1},
+    },
 }
 
 if mods.pyhightech then
-    RECIPE("distilator-mk03"):add_ingredient_unsafe {type = "item", name = "phosphate-glass", amount = 15}:add_ingredient_unsafe {type = "item", name = "biopolymer", amount = 10}:add_ingredient_unsafe {type = "item", name = "aerogel", amount = 10}
+    RECIPE("distilator-mk03"):add_ingredient_unsafe{type = "item", name = "phosphate-glass", amount = 15}:add_ingredient_unsafe{type = "item", name = "biopolymer", amount = 10}:add_ingredient_unsafe{type = "item", name = "aerogel", amount = 10}
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "distilator-mk04",
     energy_required = 0.5,
@@ -274,13 +274,13 @@ RECIPE {
         {type = "item", name = "nbti-alloy",      amount = 10},
         {type = "item", name = "agzn-alloy",      amount = 5},
         {type = "item", name = "science-coating", amount = 2},
-        {type = "item", name = "control-unit",    amount = 5}
+        {type = "item", name = "control-unit",    amount = 5},
     },
     results = {
-        {type = "item", name = "distilator-mk04", amount = 1}
-    }
+        {type = "item", name = "distilator-mk04", amount = 1},
+    },
 }
 
 if mods.pyhightech then
-    RECIPE("distilator-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe {type = "item", name = "superconductor-servomechanims", amount = 6}:add_ingredient_unsafe {type = "item", name = "var-josephson-junction", amount = 4}
+    RECIPE("distilator-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe{type = "item", name = "superconductor-servomechanims", amount = 6}:add_ingredient_unsafe{type = "item", name = "var-josephson-junction", amount = 4}
 end

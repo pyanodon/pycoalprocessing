@@ -1,4 +1,4 @@
-local ball_mill_1 = RECIPE {
+local ball_mill_1 = RECIPE{
     type = "recipe",
     name = "ball-mill-mk01",
     energy_required = 0.5,
@@ -11,16 +11,16 @@ local ball_mill_1 = RECIPE {
         {type = "item", name = "iron-plate",           amount = 50},
     },
     results = {
-        {type = "item", name = "ball-mill-mk01", amount = 1}
-    }
+        {type = "item", name = "ball-mill-mk01", amount = 1},
+    },
 }:add_unlock("crusher")
 
 if mods.pyrawores then
-    RECIPE("ball-mill-mk01"):add_ingredient_unsafe {type = "item", name = "py-asphalt", amount = 50}
+    RECIPE("ball-mill-mk01"):add_ingredient_unsafe{type = "item", name = "py-asphalt", amount = 50}
 end
 
 if mods.pyhightech then
-    RECIPE("ball-mill-mk01"):remove_ingredient("py-asphalt"):add_ingredient {type = "item", name = "electronic-circuit", amount = 10}
+    RECIPE("ball-mill-mk01"):remove_ingredient("py-asphalt"):add_ingredient{type = "item", name = "electronic-circuit", amount = 10}
 end
 
 for i = 1, 4 do
@@ -30,7 +30,7 @@ for i = 1, 4 do
     local icon = "__pycoalprocessinggraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -39,10 +39,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "d",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -63,7 +63,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 1
+                pollution = 1,
             },
         },
         energy_usage = i .. "MW",
@@ -78,7 +78,7 @@ for i = 1, 4 do
                         line_length = 8,
                         animation_speed = 0.8,
                         shift = {0.318, -0.12},
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/ball-mill/ball-mill-mask.png",
@@ -91,7 +91,7 @@ for i = 1, 4 do
                         allow_reducing_frames = true,
                         tint = py.tints[i],
                     },
-                }
+                },
             },
         },
         impact_category = "metal",
@@ -104,7 +104,7 @@ for i = 1, 4 do
     }
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ball-mill-mk02",
     energy_required = 0.5,
@@ -118,11 +118,11 @@ RECIPE {
         {type = "item", name = "stainless-steel",  amount = 25},
     },
     results = {
-        {type = "item", name = "ball-mill-mk02", amount = 1}
-    }
+        {type = "item", name = "ball-mill-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ball-mill-mk03",
     energy_required = 0.5,
@@ -138,15 +138,15 @@ RECIPE {
         {type = "item", name = "agitator-mk01",        amount = 1},
     },
     results = {
-        {type = "item", name = "ball-mill-mk03", amount = 1}
-    }
+        {type = "item", name = "ball-mill-mk03", amount = 1},
+    },
 }
 
 if mods.pyhightech then
-    RECIPE("ball-mill-mk03"):add_ingredient_unsafe {type = "item", name = "heavy-fermion", amount = 40}:add_ingredient_unsafe {type = "item", name = "re-magnet", amount = 30}:add_ingredient_unsafe {type = "item", name = "harmonic-absorber", amount = 10}
+    RECIPE("ball-mill-mk03"):add_ingredient_unsafe{type = "item", name = "heavy-fermion", amount = 40}:add_ingredient_unsafe{type = "item", name = "re-magnet", amount = 30}:add_ingredient_unsafe{type = "item", name = "harmonic-absorber", amount = 10}
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ball-mill-mk04",
     energy_required = 0.5,
@@ -162,10 +162,10 @@ RECIPE {
         {type = "item", name = "control-unit",    amount = 5},
     },
     results = {
-        {type = "item", name = "ball-mill-mk04", amount = 1}
-    }
+        {type = "item", name = "ball-mill-mk04", amount = 1},
+    },
 }
 
 if mods.pyhightech then
-    RECIPE("ball-mill-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe {type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient_unsafe {type = "item", name = "nv-center", amount = 2}
+    RECIPE("ball-mill-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe{type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient_unsafe{type = "item", name = "nv-center", amount = 2}
 end
