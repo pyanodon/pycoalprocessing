@@ -91,7 +91,8 @@ for i = 1, 4 do
                                 line_length = 10,
                                 width = 121,
                                 height = 55,
-                                animation_speed = 0.35
+                                animation_speed = 0.35,
+                                allow_reducing_frames = true
                             },
                             {
                                 filename = "__pycoalprocessinggraphics__/graphics/entity/rectisol/rec-tanks-anim-mask.png",
@@ -100,6 +101,7 @@ for i = 1, 4 do
                                 width = 121,
                                 height = 55,
                                 animation_speed = 0.35,
+                                allow_reducing_frames = true,
                                 tint = py.tints[i]
                             }
                         }
@@ -118,7 +120,8 @@ for i = 1, 4 do
                                 line_length = 40,
                                 width = 47,
                                 height = 77,
-                                animation_speed = 0.45
+                                animation_speed = 0.45,
+                                allow_reducing_frames = true
                             },
                             {
                                 filename = "__pycoalprocessinggraphics__/graphics/entity/rectisol/rec-lifter-anim-mask.png",
@@ -127,6 +130,7 @@ for i = 1, 4 do
                                 width = 47,
                                 height = 77,
                                 animation_speed = 0.45,
+                                allow_reducing_frames = true,
                                 tint = py.tints[i]
                             }
                         }

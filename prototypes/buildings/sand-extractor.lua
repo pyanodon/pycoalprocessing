@@ -71,7 +71,8 @@ for i = 1, 4 do
                         frame_count = 90,
                         line_length = 10,
                         animation_speed = 0.35,
-                        shift = {0.0, -0.312}
+                        shift = {0.0, -0.312},
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/sand-extractor/sand-extractor-mask.png",
@@ -81,6 +82,7 @@ for i = 1, 4 do
                         line_length = 10,
                         animation_speed = 0.35,
                         shift = {0.0, -0.312},
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     }
                 }

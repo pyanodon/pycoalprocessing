@@ -82,6 +82,7 @@ for i = 1, 4 do
                         height = 160,
                         draw_as_glow = true,
                         animation_speed = 0.5,
+                        allow_reducing_frames = true
                     }
                 },
                 {
@@ -99,6 +100,7 @@ for i = 1, 4 do
                         height = 192,
                         draw_as_glow = true,
                         animation_speed = 0.5,
+                        allow_reducing_frames = true
                     }
                 },
             },
@@ -158,7 +160,8 @@ for i = 1, 4 do
                         line_length = 20,
                         frame_count = 100,
                         shift = util.by_pixel(-96, -192),
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/fts-reactor/t2.png",
@@ -167,7 +170,8 @@ for i = 1, 4 do
                         line_length = 20,
                         frame_count = 100,
                         shift = util.by_pixel(0, -192),
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/fts-reactor/t3.png",
@@ -176,7 +180,8 @@ for i = 1, 4 do
                         line_length = 20,
                         frame_count = 100,
                         shift = util.by_pixel(96, -192),
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/fts-reactor/ao1.png",
@@ -185,7 +190,8 @@ for i = 1, 4 do
                         line_length = 20,
                         frame_count = 100,
                         shift = util.by_pixel(-96, -192),
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/fts-reactor/ao2.png",
@@ -194,7 +200,8 @@ for i = 1, 4 do
                         line_length = 20,
                         frame_count = 100,
                         shift = util.by_pixel(0, -192),
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/fts-reactor/ao3.png",
@@ -203,7 +210,8 @@ for i = 1, 4 do
                         line_length = 20,
                         frame_count = 100,
                         shift = util.by_pixel(96, -192),
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
+                        allow_reducing_frames = true
                     },
                 }
             },

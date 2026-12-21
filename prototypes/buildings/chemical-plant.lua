@@ -81,6 +81,7 @@ for i = 1, 4 do
                         width = 96,
                         height = 96,
                         animation_speed = 0.35,
+                        allow_reducing_frames = true
                     }
                 },
                 {
@@ -125,6 +126,7 @@ for i = 1, 4 do
                         width = 96,
                         height = 128,
                         animation_speed = 0.35,
+                        allow_reducing_frames = true
                     }
                 },
                 {
@@ -140,6 +142,7 @@ for i = 1, 4 do
                         width = 128,
                         height = 64,
                         animation_speed = 0.35,
+                        allow_reducing_frames = true
                     }
                 },
             },
@@ -172,6 +175,7 @@ for i = 1, 4 do
                         line_length = 20,
                         animation_speed = 0.35,
                         shift = util.by_pixel(-96, -64),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/chemical-plant/mid.png",
@@ -181,6 +185,7 @@ for i = 1, 4 do
                         line_length = 20,
                         animation_speed = 0.35,
                         shift = util.by_pixel(0, -64),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/chemical-plant/right.png",
@@ -190,6 +195,7 @@ for i = 1, 4 do
                         line_length = 20,
                         animation_speed = 0.35,
                         shift = util.by_pixel(96, -64),
+                        allow_reducing_frames = true
                     },
                     --MASKS
                     {
@@ -200,6 +206,7 @@ for i = 1, 4 do
                         line_length = 20,
                         animation_speed = 0.35,
                         shift = util.by_pixel(-96, -64),
+                        allow_reducing_frames = true,
                         tint = py.tints[i],
                     },
                     {
@@ -210,6 +217,7 @@ for i = 1, 4 do
                         line_length = 20,
                         animation_speed = 0.35,
                         shift = util.by_pixel(0, -64),
+                        allow_reducing_frames = true,
                         tint = py.tints[i],
                     },
                     {
@@ -220,6 +228,7 @@ for i = 1, 4 do
                         line_length = 20,
                         animation_speed = 0.35,
                         shift = util.by_pixel(96, -64),
+                        allow_reducing_frames = true,
                         tint = py.tints[i],
                     },
                 },

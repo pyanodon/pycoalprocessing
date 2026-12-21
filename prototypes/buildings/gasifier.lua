@@ -81,6 +81,7 @@ for i = 1, 4 do
                         line_length = 6,
                         animation_speed = 1,
                         shift = {0.15, 0.3},
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/gasifier/gasifier-anim-mask.png",
@@ -91,6 +92,7 @@ for i = 1, 4 do
                         line_length = 6,
                         animation_speed = 1,
                         shift = {0.15, 0.3},
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     },
                 }

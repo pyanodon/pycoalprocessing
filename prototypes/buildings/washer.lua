@@ -87,7 +87,8 @@ for i = 1, 4 do
                         frame_count = 80,
                         line_length = 10,
                         animation_speed = 0.9,
-                        shift = {0.17, -0.17}
+                        shift = {0.17, -0.17},
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/washer/washer-mask.png",
@@ -97,6 +98,7 @@ for i = 1, 4 do
                         line_length = 10,
                         animation_speed = 0.9,
                         shift = {0.17, -0.17},
+                        allow_reducing_frames = true,
                         tint = py.tints[i]
                     },
                 }

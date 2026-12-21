@@ -28,6 +28,7 @@ local graphics_set = {
                 line_length = 10,
                 animation_speed = 0.25,
                 shift = util.by_pixel(-0, -32),
+                allow_reducing_frames = true
             }
         },
         {
@@ -40,6 +41,7 @@ local graphics_set = {
                 line_length = 10,
                 animation_speed = 0.25,
                 shift = util.by_pixel(-0, -32),
+                allow_reducing_frames = true
             }
         },
         {
@@ -52,7 +54,8 @@ local graphics_set = {
                 line_length = 10,
                 animation_speed = 0.25,
                 draw_as_glow = true,
-                shift = util.by_pixel(-0, -32)
+                shift = util.by_pixel(-0, -32),
+                allow_reducing_frames = true
             },
             apply_tint = true
         },
@@ -66,6 +69,7 @@ local graphics_set = {
                 line_length = 10,
                 animation_speed = 0.25,
                 shift = util.by_pixel(-0, -224),
+                allow_reducing_frames = true
             }
         },
         {
@@ -78,6 +82,7 @@ local graphics_set = {
                 line_length = 10,
                 animation_speed = 0.25,
                 shift = util.by_pixel(-0, -224),
+                allow_reducing_frames = true
             }
         },
         {
@@ -90,7 +95,8 @@ local graphics_set = {
                 line_length = 10,
                 draw_as_glow = true,
                 animation_speed = 0.25,
-                shift = util.by_pixel(-0, -224)
+                shift = util.by_pixel(-0, -224),
+                allow_reducing_frames = true
             },
             apply_tint = true
         },
@@ -104,6 +110,7 @@ local graphics_set = {
                 line_length = 10,
                 animation_speed = 0.25,
                 shift = util.by_pixel(48, -32),
+                allow_reducing_frames = true,
                 draw_as_shadow = true
             }
         },
@@ -141,8 +148,11 @@ for i, setting in pairs(beacon_settings) do
     beacon.next_upgrade = nil
     beacon.fast_replaceable_group = "beacon-amfm"
     beacon.additional_pastable_entities = beacon_names
-    beacon.icon = "__pycoalprocessinggraphics__/graphics/icons/beacon.png"
-    beacon.icon_size = 64
+    beacon.icons = {
+        {icon = "__pycoalprocessinggraphics__/graphics/icons/beacon.png"},
+        {icon = "__pypostprocessing__/graphics/icons/" .. am .. ".png", scale = 0.25, shift = {-12, -9}, floating = true},
+        {icon = "__pypostprocessing__/graphics/icons/" .. fm .. ".png", scale = 0.25, shift = {0, -9}, floating = true}
+    }
     data:extend {beacon}
 end
 

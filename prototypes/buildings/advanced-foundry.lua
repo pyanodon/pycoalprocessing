@@ -73,7 +73,8 @@ for i = 1, 4 do
                         line_length = 9,
                         frame_count = 76,
                         shift = {0.3, -0.5},
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/advanced-foundry/advanced-foundry-base-mask.png",
@@ -83,6 +84,7 @@ for i = 1, 4 do
                         frame_count = 76,
                         shift = {0.3, -0.5},
                         animation_speed = 0.5,
+                        allow_reducing_frames = true,
                         tint = py.tints[i],
                     },
                     {
@@ -92,7 +94,8 @@ for i = 1, 4 do
                         line_length = 9,
                         frame_count = 76,
                         shift = {0.3, -4.63},
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
+                        allow_reducing_frames = true
                     }
                 }
             },

@@ -25,7 +25,7 @@ ITEM {
     icon_size = 64,
     flags = {},
     subgroup = "coal-processing",
-    order = "d",
+    order = "b",
     place_result = "mukmoux-pasture",
     stack_size = 10
 }
@@ -69,7 +69,8 @@ ENTITY {
                     line_length = 26,
                     width = 76,
                     height = 138,
-                    animation_speed = 0.5
+                    animation_speed = 0.5,
+                    allow_reducing_frames = true
                 }
             },
             {
@@ -84,7 +85,8 @@ ENTITY {
                     line_length = 14,
                     width = 142,
                     height = 128,
-                    animation_speed = 0.5
+                    animation_speed = 0.5,
+                    allow_reducing_frames = true
                 }
             },
             {
@@ -99,7 +101,8 @@ ENTITY {
                     line_length = 20,
                     width = 100,
                     height = 47,
-                    animation_speed = 0.5
+                    animation_speed = 0.5,
+                    allow_reducing_frames = true
                 }
             }
         },

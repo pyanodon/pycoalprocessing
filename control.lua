@@ -36,6 +36,20 @@ py.on_event(py.events.on_init(), function()
         debris_items["copper-plate"] = 50
         remote.call("freeplay", "set_debris_items", debris_items)
     end
+
+    game.set_win_ending_info({
+      image_path = "__base__/script/freeplay/victory.png",
+      title = {"gui-game-finished.victory"},
+      message = {"py-victory-message"},
+      bullet_points =
+      {
+        {"py-victory-bullet-point-1"},
+        {"py-victory-bullet-point-2"},
+        {"py-victory-bullet-point-3"},
+        {"py-victory-bullet-point-4"}
+      },
+      final_message = {"py-victory-final-message"},
+    })
 end)
 
 py.on_event(defines.events.on_research_finished, function(event)
