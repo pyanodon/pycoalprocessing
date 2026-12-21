@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wpu-mk01",
     energy_required = 0.5,
@@ -9,11 +9,11 @@ RECIPE {
         {type = "item", name = "steam-engine",        amount = 1},
         {type = "item", name = "iron-gear-wheel",     amount = 15},
         {type = "item", name = "burner-mining-drill", amount = 2},
-        {type = "item", name = "copper-cable",        amount = 50}
+        {type = "item", name = "copper-cable",        amount = 50},
     },
     results = {
-        {type = "item", name = "wpu-mk01", amount = 1}
-    }
+        {type = "item", name = "wpu-mk01", amount = 1},
+    },
 }:add_unlock("wood-processing")
 
 for i = 1, 4 do
@@ -23,7 +23,7 @@ for i = 1, 4 do
     local icon = "__pycoalprocessinggraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -32,10 +32,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "c",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -57,7 +57,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 1
+                pollution = 1,
             },
         },
         energy_usage = (500 * i) .. "kW",
@@ -72,7 +72,7 @@ for i = 1, 4 do
                         frame_count = 130,
                         shift = {-1.5, -1.328},
                         animation_speed = 0.42,
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/wpu/right.png",
@@ -82,7 +82,7 @@ for i = 1, 4 do
                         frame_count = 130,
                         shift = {1.5, -1.328},
                         animation_speed = 0.42,
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/wpu/left-mask.png",
@@ -93,7 +93,7 @@ for i = 1, 4 do
                         shift = {-1.5, -1.328},
                         animation_speed = 0.42,
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/wpu/right-mask.png",
@@ -104,17 +104,17 @@ for i = 1, 4 do
                         shift = {1.5, -1.328},
                         animation_speed = 0.42,
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
-                }
+                },
             },
         },
         impact_category = "metal",
         working_sound = {
             sound = {filename = "__pycoalprocessinggraphics__/sounds/wpu.ogg", volume = 1.0},
         },
-    circuit_connector = circuit_connector_definitions["wpu"],
-    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
+        circuit_connector = circuit_connector_definitions["wpu"],
+        circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 
     -- https://github.com/pyanodon/pycoalprocessing/commit/cf03a35fa5dec4c74a464d847b4e266394317726
@@ -124,17 +124,17 @@ for i = 1, 4 do
         legacy.name = name .. "-legacy"
         legacy.hidden = true
         legacy.localised_name = {"", {"entity-name." .. name}, " (Legacy)"}
-        data:extend {legacy}
+        data:extend{legacy}
     end
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wpu-mk02",
     energy_required = 0.5,
     enabled = false,
     ingredients = {
-        {type = "item", name = "wpu-mk01",              amount = 1},
+        {type = "item", name = "wpu-mk01",         amount = 1},
         {type = "item", name = "engine-unit",      amount = 2},
         {type = "item", name = "advanced-circuit", amount = 25},
         {type = "item", name = "plastic-bar",      amount = 50},
@@ -142,11 +142,11 @@ RECIPE {
         {type = "item", name = "fast-inserter",    amount = 4},
     },
     results = {
-        {type = "item", name = "wpu-mk02", amount = 1}
-    }
+        {type = "item", name = "wpu-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wpu-mk03",
     energy_required = 0.5,
@@ -156,14 +156,14 @@ RECIPE {
         {type = "item", name = "bulk-inserter",        amount = 4},
         {type = "item", name = "electric-engine-unit", amount = 4},
         {type = "item", name = "niobium-plate",        amount = 25},
-        {type = "item", name = "processing-unit",      amount = 10}
+        {type = "item", name = "processing-unit",      amount = 10},
     },
     results = {
-        {type = "item", name = "wpu-mk03", amount = 1}
-    }
+        {type = "item", name = "wpu-mk03", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wpu-mk04",
     energy_required = 0.5,
@@ -174,6 +174,6 @@ RECIPE {
         {type = "item", name = "nbfe-alloy",            amount = 10},
     },
     results = {
-        {type = "item", name = "wpu-mk04", amount = 1}
-    }
+        {type = "item", name = "wpu-mk04", amount = 1},
+    },
 }

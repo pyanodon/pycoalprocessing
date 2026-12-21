@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "niobium-mine",
     energy_required = 0.5,
@@ -8,14 +8,14 @@ RECIPE {
         {type = "item", name = "soil-extractor-mk01",   amount = 1},
         {type = "item", name = "electronic-circuit",    amount = 30},
         {type = "item", name = "steel-plate",           amount = 30},
-        {type = "item", name = "iron-gear-wheel",       amount = 15}
+        {type = "item", name = "iron-gear-wheel",       amount = 15},
     },
     results = {
-        {type = "item", name = "niobium-mine", amount = 1}
-    }
+        {type = "item", name = "niobium-mine", amount = 1},
+    },
 }:add_unlock("niobium")
 
-ITEM {
+ITEM{
     type = "item",
     name = "niobium-mine",
     icon = "__pycoalprocessinggraphics__/graphics/icons/niobium-mine.png",
@@ -24,7 +24,7 @@ ITEM {
     subgroup = "coal-processing",
     order = "a",
     place_result = "niobium-mine",
-    stack_size = 10
+    stack_size = 10,
 }
 
 -- Base graphics
@@ -38,7 +38,7 @@ local dry_graphics = {
             frame_count = 136,
             animation_speed = 0.2,
             shift = {-0.07, 1.765},
-            allow_reducing_frames = true
+            allow_reducing_frames = true,
         },
         {
             filename = "__pycoalprocessinggraphics__/graphics/entity/niobium-mine/niobium-top.png",
@@ -48,9 +48,9 @@ local dry_graphics = {
             frame_count = 136,
             animation_speed = 0.2,
             shift = {-0.07, -1.765},
-            allow_reducing_frames = true
-        }
-    }
+            allow_reducing_frames = true,
+        },
+    },
 }
 -- Start w/ empty table
 local wet_graphics = {}
@@ -59,10 +59,10 @@ local pixel_offsets = {
     N = util.by_pixel(3, 0),
     E = util.by_pixel(3, 3),
     S = util.by_pixel(3, 0),
-    W = util.by_pixel(4, 3)
+    W = util.by_pixel(4, 3),
 }
 -- Insert, and follow by adding in the appropriate pipe graphics
-for abbreviation, direction in pairs {N = "north", E = "east", S = "south", W = "west"} do
+for abbreviation, direction in pairs{N = "north", E = "east", S = "south", W = "west"} do
     wet_graphics[direction] = util.copy(dry_graphics)
     wet_graphics[direction].layers[3] = {
         priority = "extra-high",
@@ -72,11 +72,11 @@ for abbreviation, direction in pairs {N = "north", E = "east", S = "south", W = 
         height = 237,
         frame_count = 1,
         repeat_count = 136,
-        shift = pixel_offsets[abbreviation]
+        shift = pixel_offsets[abbreviation],
     }
 end
 
-ENTITY {
+ENTITY{
     type = "mining-drill",
     name = "niobium-mine",
     icon = "__pycoalprocessinggraphics__/graphics/icons/niobium-mine.png",
@@ -95,8 +95,8 @@ ENTITY {
         pipe_covers = _G.pipecoverspictures(),
         volume = 200,
         pipe_connections = {
-            {direction = defines.direction.south, position = {-3, 3}}
-        }
+            {direction = defines.direction.south, position = {-3, 3}},
+        },
     },
     module_slots = 4,
     allowed_effects = {"consumption", "speed", "productivity"},
@@ -107,15 +107,15 @@ ENTITY {
         effectivity = 4,
         fuel_inventory_size = 1,
         emissions_per_minute = {
-            pollution = 1
+            pollution = 1,
         },
         smoke = {
             {
                 name = "smoke",
                 deviation = {0.1, 0.1},
-                frequency = 3
-            }
-        }
+                frequency = 3,
+            },
+        },
     },
     energy_usage = "550kW",
     resource_searching_radius = 5.49,
@@ -123,19 +123,19 @@ ENTITY {
     radius_visualisation_picture = {
         filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
         width = 12,
-        height = 12
+        height = 12,
     },
     circuit_connector = circuit_connector_definitions["niobium-mine"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     graphics_set = {
-        animation = dry_graphics
+        animation = dry_graphics,
     },
     wet_mining_graphics_set = {
-        animation = wet_graphics
+        animation = wet_graphics,
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pycoalprocessinggraphics__/sounds/niobium-mine.ogg"},
         idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/niobium-mine.ogg", volume = 0.3},
-    }
+    },
 }

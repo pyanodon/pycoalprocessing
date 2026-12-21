@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ground-borer",
     energy_required = 0.5,
@@ -8,11 +8,11 @@ RECIPE {
         {type = "item", name = "soil-extractor-mk01",   amount = 2},
         {type = "item", name = "electronic-circuit",    amount = 30},
         {type = "item", name = "iron-plate",            amount = 150},
-        {type = "item", name = "iron-gear-wheel",       amount = 15}
+        {type = "item", name = "iron-gear-wheel",       amount = 15},
     },
     results = {
-        {type = "item", name = "ground-borer", amount = 1}
-    }
+        {type = "item", name = "ground-borer", amount = 1},
+    },
 }:add_unlock("excavation-1")
 
 for i = 1, 4 do
@@ -22,7 +22,7 @@ for i = 1, 4 do
     local icon = "__pycoalprocessinggraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -31,10 +31,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "c",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -56,7 +56,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 3 * i
+                pollution = 3 * i,
             },
         },
         vector_to_place_result = {4.8, 0},
@@ -72,7 +72,7 @@ for i = 1, 4 do
                         frame_count = 30,
                         animation_speed = 0.8,
                         shift = {0.2, -0.03},
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/ground-borer/ground-borer-mask.png",
@@ -83,7 +83,7 @@ for i = 1, 4 do
                         animation_speed = 0.8,
                         shift = {0.2, -0.03},
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                 },
             },
@@ -95,7 +95,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.00, -0.70}, nil, nil),
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {0.0, 4.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {0.0, 4.0}, direction = defines.direction.south}},
             },
             --2
             {
@@ -103,16 +103,16 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.00, -0.70}, nil, nil),
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {0.0, -4.0}, direction = defines.direction.north}}
-            }
+                pipe_connections = {{flow_direction = "input", position = {0.0, -4.0}, direction = defines.direction.north}},
+            },
         },
         impact_category = "metal",
         working_sound = {
             sound = {filename = "__pycoalprocessinggraphics__/sounds/ground-borer.ogg"},
             idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/ground-borer.ogg", volume = 0.3},
         },
-    circuit_connector = circuit_connector_definitions["ground-borer"],
-    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
+        circuit_connector = circuit_connector_definitions["ground-borer"],
+        circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 
     -- https://github.com/pyanodon/pycoalprocessing/commit/cf03a35fa5dec4c74a464d847b4e266394317726
@@ -122,11 +122,11 @@ for i = 1, 4 do
         legacy.name = name .. "-legacy"
         legacy.hidden = true
         legacy.localised_name = {"", {"entity-name." .. name}, " (Legacy)"}
-        data:extend {legacy}
+        data:extend{legacy}
     end
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ground-borer-mk02",
     energy_required = 0.5,
@@ -137,14 +137,14 @@ RECIPE {
         {type = "item", name = "concrete",         amount = 40},
         {type = "item", name = "plastic-bar",      amount = 10},
         {type = "item", name = "engine-unit",      amount = 4},
-        {type = "item", name = "advanced-circuit", amount = 10}
+        {type = "item", name = "advanced-circuit", amount = 10},
     },
     results = {
-        {type = "item", name = "ground-borer-mk02", amount = 1}
-    }
+        {type = "item", name = "ground-borer-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ground-borer-mk03",
     energy_required = 0.5,
@@ -157,11 +157,11 @@ RECIPE {
         {type = "item", name = "kevlar",               amount = 15},
     },
     results = {
-        {type = "item", name = "ground-borer-mk03", amount = 1}
-    }
+        {type = "item", name = "ground-borer-mk03", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ground-borer-mk04",
     energy_required = 0.5,
@@ -173,6 +173,6 @@ RECIPE {
         {type = "item", name = "low-density-structure", amount = 15},
     },
     results = {
-        {type = "item", name = "ground-borer-mk04", amount = 1}
-    }
+        {type = "item", name = "ground-borer-mk04", amount = 1},
+    },
 }

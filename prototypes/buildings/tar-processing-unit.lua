@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tar-processing-unit",
     energy_required = 0.5,
@@ -9,11 +9,11 @@ RECIPE {
         {type = "item", name = "iron-plate",         amount = 20},
         {type = "item", name = "pipe",               amount = 20},
         {type = "item", name = "stone-furnace",      amount = 3},
-        {type = "item", name = "electronic-circuit", amount = 7}
+        {type = "item", name = "electronic-circuit", amount = 7},
     },
     results = {
-        {type = "item", name = "tar-processing-unit", amount = 1}
-    }
+        {type = "item", name = "tar-processing-unit", amount = 1},
+    },
 }:add_unlock("tar-processing")
 
 for i = 1, 4 do
@@ -23,7 +23,7 @@ for i = 1, 4 do
     local icon = "__pycoalprocessinggraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -32,10 +32,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "z1",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -57,7 +57,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 1
+                pollution = 1,
             },
         },
         energy_usage = (500 * i) .. "kW",
@@ -80,7 +80,7 @@ for i = 1, 4 do
                         height = 384,
                         animation_speed = 0.25,
                         draw_as_glow = true,
-                    }
+                    },
                 },
                 --bubbles
                 {
@@ -99,7 +99,7 @@ for i = 1, 4 do
                         height = 96,
                         animation_speed = 0.25,
                         draw_as_glow = true,
-                    }
+                    },
                 },
             },
             animation = {
@@ -152,42 +152,42 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.96}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {0, 5.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {0, 5.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.96}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {2, 5.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {2, 5.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.96}, nil, nil),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-3, -5.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "output", position = {-3, -5.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "output",
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.96}, nil, nil),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {1, -5.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "output", position = {1, -5.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "output",
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.96}, nil, nil),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-1, -5.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "output", position = {-1, -5.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "output",
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.96}, nil, nil),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {3, -5.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "output", position = {3, -5.0}, direction = defines.direction.north}},
             },
         },
         impact_category = "metal",
@@ -195,12 +195,12 @@ for i = 1, 4 do
             sound = {filename = "__base__/sound/oil-refinery.ogg"},
             idle_sound = {filename = "__base__/sound/idle1.ogg", volume = 0.3},
         },
-    circuit_connector = circuit_connector_definitions["tar-processing-unit"],
-    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
+        circuit_connector = circuit_connector_definitions["tar-processing-unit"],
+        circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tar-processing-unit-mk02",
     energy_required = 0.5,
@@ -211,14 +211,14 @@ RECIPE {
         {type = "item", name = "nexelit-plate",       amount = 20},
         {type = "item", name = "concrete",            amount = 60},
         {type = "item", name = "plastic-bar",         amount = 10},
-        {type = "item", name = "advanced-circuit",    amount = 10}
+        {type = "item", name = "advanced-circuit",    amount = 10},
     },
     results = {
-        {type = "item", name = "tar-processing-unit-mk02", amount = 1}
-    }
+        {type = "item", name = "tar-processing-unit-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tar-processing-unit-mk03",
     energy_required = 0.5,
@@ -231,11 +231,11 @@ RECIPE {
         {type = "item", name = "pump",                     amount = 2},
     },
     results = {
-        {type = "item", name = "tar-processing-unit-mk03", amount = 1}
-    }
+        {type = "item", name = "tar-processing-unit-mk03", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tar-processing-unit-mk04",
     energy_required = 0.5,
@@ -247,6 +247,6 @@ RECIPE {
         {type = "item", name = "low-density-structure",    amount = 10},
     },
     results = {
-        {type = "item", name = "tar-processing-unit-mk04", amount = 1}
-    }
+        {type = "item", name = "tar-processing-unit-mk04", amount = 1},
+    },
 }

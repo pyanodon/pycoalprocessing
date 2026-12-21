@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cooling-tower-mk01",
     energy_required = 0.5,
@@ -7,14 +7,14 @@ RECIPE {
         {type = "item", name = "electronic-circuit", amount = 5},
         {type = "item", name = "pipe",               amount = 20}, --bob copper-pipe
         {type = "item", name = "iron-gear-wheel",    amount = 15}, --bob brass-gear-wheel
-        {type = "item", name = "iron-plate",         amount = 30}  --bob brass-plate
+        {type = "item", name = "iron-plate",         amount = 30}, --bob brass-plate
     },
     results = {
-        {type = "item", name = "cooling-tower-mk01", amount = 1}
-    }
+        {type = "item", name = "cooling-tower-mk01", amount = 1},
+    },
 }:add_unlock("cooling-tower-1")
 
-ITEM {
+ITEM{
     type = "item",
     name = "cooling-tower-mk01",
     icon = "__pycoalprocessinggraphics__/graphics/icons/cooling-tower-mk01.png",
@@ -23,10 +23,10 @@ ITEM {
     subgroup = "coal-processing",
     order = "h",
     place_result = "cooling-tower-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "cooling-tower-mk01",
     icon = "__pycoalprocessinggraphics__/graphics/icons/cooling-tower-mk01.png",
@@ -56,7 +56,7 @@ ENTITY {
             line_length = 10,
             animation_speed = 2,
             shift = {0.20, -0.4},
-            allow_reducing_frames = true
+            allow_reducing_frames = true,
         },
     },
     fluid_boxes = {
@@ -65,15 +65,15 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {-0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {1.0, 0.0}, direction = defines.direction.east}}
+            pipe_connections = {{flow_direction = "input", position = {1.0, 0.0}, direction = defines.direction.east}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {-0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {-1.0, 0.0}, direction = defines.direction.west}}
-        }
+            pipe_connections = {{flow_direction = "output", position = {-1.0, 0.0}, direction = defines.direction.west}},
+        },
     },
     impact_category = "metal-large",
     working_sound = {

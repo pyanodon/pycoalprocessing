@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "tar",
     icon = "__pycoalprocessinggraphics__/graphics/icons/tar.png",

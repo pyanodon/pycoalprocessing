@@ -9,11 +9,11 @@ local pipe_picture_override = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/quenching-tower/south-left.png",
         priority = "extra-high",
         width = 232,
-        height = 262
-    }
+        height = 262,
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "quenching-tower",
     energy_required = 0.5,
@@ -24,11 +24,11 @@ RECIPE {
         {type = "item", name = "steam-engine",       amount = 1},
         {type = "item", name = "pipe",               amount = 10},
         {type = "item", name = "pump",               amount = 2},
-        {type = "item", name = "electronic-circuit", amount = 15}
+        {type = "item", name = "electronic-circuit", amount = 15},
     },
     results = {
-        {type = "item", name = "quenching-tower", amount = 1}
-    }
+        {type = "item", name = "quenching-tower", amount = 1},
+    },
 }:add_unlock("separation")
 
 for i = 1, 4 do
@@ -38,7 +38,7 @@ for i = 1, 4 do
     local icon = "__pycoalprocessinggraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -47,10 +47,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "u",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -72,7 +72,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 1
+                pollution = 1,
             },
         },
         energy_usage = (500 * i) .. "kW",
@@ -87,7 +87,7 @@ for i = 1, 4 do
                         line_length = 8,
                         animation_speed = 0.7,
                         shift = {0.08, -0.5},
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/quenching-tower/quenching-tower-anim-mask.png",
@@ -99,8 +99,8 @@ for i = 1, 4 do
                         shift = {0.08, -0.5},
                         allow_reducing_frames = true,
                         tint = py.tints[i],
-                    }
-                }
+                    },
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = true,
@@ -111,7 +111,7 @@ for i = 1, 4 do
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
                 pipe_connections = {{flow_direction = "input", position = {3.0, -1.0}, direction = defines.direction.east}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
             {
                 production_type = "input",
@@ -119,7 +119,7 @@ for i = 1, 4 do
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
                 pipe_connections = {{flow_direction = "input", position = {3.0, 1.0}, direction = defines.direction.east}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
             {
                 production_type = "output",
@@ -127,7 +127,7 @@ for i = 1, 4 do
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
                 pipe_connections = {{flow_direction = "output", position = {-3.0, -1.0}, direction = defines.direction.west}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
             {
                 production_type = "output",
@@ -135,7 +135,7 @@ for i = 1, 4 do
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
                 pipe_connections = {{flow_direction = "output", position = {-3.0, 1.0}, direction = defines.direction.west}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
             {
                 production_type = "output",
@@ -143,7 +143,7 @@ for i = 1, 4 do
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
                 pipe_connections = {{flow_direction = "output", position = {-1.0, 3.0}, direction = defines.direction.south}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
         },
         impact_category = "metal",
@@ -153,12 +153,12 @@ for i = 1, 4 do
             fade_in_ticks = 15,
             fade_out_ticks = 4,
         },
-    circuit_connector = circuit_connector_definitions["quenching-tower"],
-    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
+        circuit_connector = circuit_connector_definitions["quenching-tower"],
+        circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "quenching-tower-mk02",
     energy_required = 0.5,
@@ -171,11 +171,11 @@ RECIPE {
         {type = "item", name = "engine-unit",      amount = 1},
     },
     results = {
-        {type = "item", name = "quenching-tower-mk02", amount = 1}
-    }
+        {type = "item", name = "quenching-tower-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "quenching-tower-mk03",
     energy_required = 0.5,
@@ -185,14 +185,14 @@ RECIPE {
         {type = "item", name = "electric-engine-unit", amount = 4},
         {type = "item", name = "niobium-plate",        amount = 20},
         {type = "item", name = "niobium-pipe",         amount = 20},
-        {type = "item", name = "processing-unit",      amount = 10}
+        {type = "item", name = "processing-unit",      amount = 10},
     },
     results = {
-        {type = "item", name = "quenching-tower-mk03", amount = 1}
-    }
+        {type = "item", name = "quenching-tower-mk03", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "quenching-tower-mk04",
     energy_required = 0.5,
@@ -204,6 +204,6 @@ RECIPE {
         {type = "item", name = "kevlar",                amount = 20},
     },
     results = {
-        {type = "item", name = "quenching-tower-mk04", amount = 1}
-    }
+        {type = "item", name = "quenching-tower-mk04", amount = 1},
+    },
 }

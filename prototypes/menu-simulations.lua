@@ -61,7 +61,7 @@ menu_simulations.cp_unload =
   ]],
     update =
     [[
-  ]]
+  ]],
 }
 
 menu_simulations.cp_forest =
@@ -97,7 +97,7 @@ menu_simulations.cp_forest =
   ]],
     update =
     [[
-  ]]
+  ]],
 }
 
 menu_simulations.cp_borax =
@@ -119,7 +119,7 @@ menu_simulations.cp_borax =
   ]],
     update =
     [[
-  ]]
+  ]],
 }
 
 menu_simulations.in_bots =
@@ -141,7 +141,7 @@ menu_simulations.in_bots =
   ]],
     update =
     [[
-  ]]
+  ]],
 }
 menu_simulations.in_bus =
 {
@@ -162,7 +162,7 @@ menu_simulations.in_bus =
   ]],
     update =
     [[
-  ]]
+  ]],
 }
 
 if mods["pyfusionenergy"] then
@@ -185,7 +185,7 @@ if mods["pyfusionenergy"] then
   ]],
         update =
         [[
-  ]]
+  ]],
     }
     local has_alternative_energy = mods["pyalternativeenergy"]
     menu_simulations.fe_reactors =
@@ -207,7 +207,7 @@ if mods["pyfusionenergy"] then
   ]],
         update =
         [[
-  ]]
+  ]],
     }
 end
 
@@ -231,7 +231,7 @@ if mods["pyhightech"] then
   ]],
         update =
         [[
-  ]]
+  ]],
     }
     if mods["pyrawores"] then
         menu_simulations.ht_pa =
@@ -263,7 +263,7 @@ if mods["pyhightech"] then
     ]],
             update =
             [[
-    ]]
+    ]],
         }
     end
     local does_not_work_due_to_batteries = mods["pyalienlife"] and not mods["pyalternativeenergy"]
@@ -287,7 +287,7 @@ if mods["pyhightech"] then
   ]],
             update =
             [[
-  ]]
+  ]],
         }
     end
 end
@@ -313,7 +313,7 @@ if mods["pyrawores"] then
   ]],
             update =
             [[
-  ]]
+  ]],
         }
     end
 
@@ -340,7 +340,7 @@ if mods["pyrawores"] then
   ]], has_fusion_energy and "acetylene" or "diesel"), -- PyFE makes the crystal mine take acetylene instead of diesel
         update =
         [[
-  ]]
+  ]],
     }
 
     local mold_exists = mods["pyalienlife"]
@@ -366,7 +366,7 @@ if mods["pyrawores"] then
   ]], mold_exists and "mold" or "sand-casting"),
         update =
         [[
-  ]]
+  ]],
     }
 end
 
@@ -390,7 +390,7 @@ if mods["pypetroleumhandling"] then
   ]],
         update =
         [[
-  ]]
+  ]],
     }
     menu_simulations.ph_seeps =
     {
@@ -417,7 +417,7 @@ if mods["pypetroleumhandling"] then
   ]],
         update =
         [[
-  ]]
+  ]],
     }
     menu_simulations.ph_drills =
     {
@@ -438,7 +438,7 @@ if mods["pypetroleumhandling"] then
   ]],
         update =
         [[
-  ]]
+  ]],
     }
 end
 
@@ -462,7 +462,7 @@ if mods["pyalienlife"] then
   ]],
         update =
         [[
-  ]]
+  ]],
     }
 
     if mods["pyhightech"] then -- no cardaveric arum without HT
@@ -485,7 +485,7 @@ if mods["pyalienlife"] then
   ]],
             update =
             [[
-  ]]
+  ]],
         }
     end
 
@@ -528,7 +528,7 @@ if mods["pyalienlife"] then
   ]],
             update =
             [[
-  ]]
+  ]],
         }
     end
 end
@@ -591,7 +591,7 @@ if mods["pyalternativeenergy"] then
   ]],
         update =
         [[
-  ]]
+  ]],
     }
 
     menu_simulations.ae_fossil_plants =
@@ -613,7 +613,7 @@ if mods["pyalternativeenergy"] then
   ]],
         update =
         [[
-  ]]
+  ]],
     }
 
     menu_simulations.ae_renewable =
@@ -635,7 +635,7 @@ if mods["pyalternativeenergy"] then
   ]],
         update =
         [[
-  ]]
+  ]],
     }
 
     menu_simulations.ae_nuclear =
@@ -657,6 +657,6 @@ if mods["pyalternativeenergy"] then
   ]],
         update =
         [[
-  ]]
+  ]],
     }
 end

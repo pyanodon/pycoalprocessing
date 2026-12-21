@@ -1,4 +1,4 @@
-data:extend {{
+data:extend{{
     type = "container",
     name = "py-logo-15tiles",
     icon = "__pycoalprocessinggraphics__/graphics/icons/py-logo-15tiles.png",
@@ -17,6 +17,6 @@ data:extend {{
         width = 1000,
         height = 298,
         shift = util.by_pixel(0, 0),
-        scale = 0.5
-    }
+        scale = 0.5,
+    },
 }}

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "acetylene",
     categories = {"chemistry"},
@@ -6,16 +6,16 @@ RECIPE {
     energy_required = 8,
     ingredients = {
         {type = "fluid", name = "water",           amount = 300},
-        {type = "item",  name = "calcium-carbide", amount = 10}
+        {type = "item",  name = "calcium-carbide", amount = 10},
     },
     results = {
         {type = "fluid", name = "acetylene",    amount = 100},
-        {type = "fluid", name = "slacked-lime", amount = 25}
+        {type = "fluid", name = "slacked-lime", amount = 25},
     },
-    main_product = "acetylene"
+    main_product = "acetylene",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "acetylene",
     icon = "__pycoalprocessinggraphics__/graphics/icons/acetylene.png",
@@ -26,5 +26,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-syngas",
-    order = "z-[acetylene]"
+    order = "z-[acetylene]",
 }

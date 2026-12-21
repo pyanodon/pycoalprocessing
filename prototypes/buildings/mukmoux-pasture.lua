@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mukmoux-pasture",
     energy_required = 0.5,
@@ -7,14 +7,14 @@ RECIPE {
         {type = "item", name = "soil",             amount = 500},
         {type = "item", name = "steel-plate",      amount = 100},
         {type = "item", name = "storage-tank",     amount = 5},
-        {type = "item", name = "advanced-circuit", amount = 10} --bob electronic-logic-board
+        {type = "item", name = "advanced-circuit", amount = 10}, --bob electronic-logic-board
     },
     results = {
-        {type = "item", name = "mukmoux-pasture", amount = 1}
-    }
+        {type = "item", name = "mukmoux-pasture", amount = 1},
+    },
 }:add_unlock("mukmoux")
 
-ITEM {
+ITEM{
     type = "item",
     name = "mukmoux-pasture",
     icon = "__pycoalprocessinggraphics__/graphics/icons/mukmoux-pasture.png",
@@ -23,10 +23,10 @@ ITEM {
     subgroup = "coal-processing",
     order = "b",
     place_result = "mukmoux-pasture",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "mukmoux-pasture",
     icon = "__pycoalprocessinggraphics__/graphics/icons/mukmoux-pasture.png",
@@ -47,7 +47,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = -5
+            pollution = -5,
         },
     },
     energy_usage = "50kW",
@@ -66,8 +66,8 @@ ENTITY {
                     width = 76,
                     height = 138,
                     animation_speed = 0.5,
-                    allow_reducing_frames = true
-                }
+                    allow_reducing_frames = true,
+                },
             },
             {
                 north_position = {1.78, 2.06},
@@ -82,8 +82,8 @@ ENTITY {
                     width = 142,
                     height = 128,
                     animation_speed = 0.5,
-                    allow_reducing_frames = true
-                }
+                    allow_reducing_frames = true,
+                },
             },
             {
                 north_position = {1.28, -2.28},
@@ -98,9 +98,9 @@ ENTITY {
                     width = 100,
                     height = 47,
                     animation_speed = 0.5,
-                    allow_reducing_frames = true
-                }
-            }
+                    allow_reducing_frames = true,
+                },
+            },
         },
         animation = {
             layers = {
@@ -110,7 +110,7 @@ ENTITY {
                     height = 363,
                     frame_count = 1,
                     line_length = 1,
-                    shift = {0.0, -0.5}
+                    shift = {0.0, -0.5},
                 },
                 {
                     filename = "__pycoalprocessinggraphics__/graphics/entity/mukmoux-pasture/mukmoux-mask.png",
@@ -119,7 +119,7 @@ ENTITY {
                     frame_count = 1,
                     line_length = 1,
                     shift = {0.0, -0.5},
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
             },
         },

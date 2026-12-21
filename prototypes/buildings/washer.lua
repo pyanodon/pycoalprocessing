@@ -3,19 +3,19 @@ local pipes = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/washer/pipe-north.png",
         priority = "low",
         width = 32,
-        height = 32
-    }
+        height = 32,
+    },
 }
 local pipes2 = {
     north = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/washer/north.png",
         priority = "low",
         width = 241,
-        height = 241
-    }
+        height = 241,
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "washer",
     energy_required = 0.5,
@@ -25,11 +25,11 @@ RECIPE {
         {type = "item", name = "steam-engine",       amount = 1},
         {type = "item", name = "pipe",               amount = 25},
         {type = "item", name = "stone-brick",        amount = 30},
-        {type = "item", name = "electronic-circuit", amount = 2}
+        {type = "item", name = "electronic-circuit", amount = 2},
     },
     results = {
-        {type = "item", name = "washer", amount = 1}
-    }
+        {type = "item", name = "washer", amount = 1},
+    },
 } --:add_unlock("energy-1")
 
 for i = 1, 4 do
@@ -39,7 +39,7 @@ for i = 1, 4 do
     local icon = "__pycoalprocessinggraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -48,10 +48,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "z2",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -73,7 +73,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 1
+                pollution = 1,
             },
         },
         energy_usage = (400 * i) .. "kW",
@@ -88,7 +88,7 @@ for i = 1, 4 do
                         line_length = 10,
                         animation_speed = 0.9,
                         shift = {0.17, -0.17},
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/washer/washer-mask.png",
@@ -99,9 +99,9 @@ for i = 1, 4 do
                         animation_speed = 0.9,
                         shift = {0.17, -0.17},
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
-                }
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = true,
@@ -111,14 +111,14 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-2", {1.17, 2.78}, {-0.05, -0.8}, nil, nil, pipes2),
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {0.5, 2.5}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {0.5, 2.5}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {-0.05, -0.8}, nil, nil, pipes),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {0.5, -2.5}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "output", position = {0.5, -2.5}, direction = defines.direction.north}},
             },
         },
         impact_category = "metal",
@@ -126,12 +126,12 @@ for i = 1, 4 do
             sound = {filename = "__pycoalprocessinggraphics__/sounds/washer.ogg", volume = 1.8},
             idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/washer.ogg", volume = 0.3},
         },
-    circuit_connector = circuit_connector_definitions["washer"],
-    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
+        circuit_connector = circuit_connector_definitions["washer"],
+        circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "washer-mk02",
     energy_required = 0.5,
@@ -140,14 +140,14 @@ RECIPE {
         {type = "item", name = "washer",           amount = 1},
         {type = "item", name = "engine-unit",      amount = 2},
         {type = "item", name = "advanced-circuit", amount = 5},
-        {type = "item", name = "nexelit-plate",    amount = 30}
+        {type = "item", name = "nexelit-plate",    amount = 30},
     },
     results = {
-        {type = "item", name = "washer-mk02", amount = 1}
-    }
+        {type = "item", name = "washer-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "washer-mk03",
     energy_required = 0.5,
@@ -159,11 +159,11 @@ RECIPE {
         {type = "item", name = "electric-engine-unit", amount = 6},
     },
     results = {
-        {type = "item", name = "washer-mk03", amount = 1}
-    }
+        {type = "item", name = "washer-mk03", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "washer-mk04",
     energy_required = 0.5,
@@ -174,6 +174,6 @@ RECIPE {
         {type = "item", name = "nbfe-alloy",            amount = 5},
     },
     results = {
-        {type = "item", name = "washer-mk04", amount = 1}
-    }
+        {type = "item", name = "washer-mk04", amount = 1},
+    },
 }

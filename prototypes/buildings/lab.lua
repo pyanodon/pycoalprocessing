@@ -1,4 +1,4 @@
-ENTITY {
+ENTITY{
     type = "lab",
     name = "lab",
     icon = "__pycoalprocessinggraphics__/graphics/icons/lab-mk01.png",
@@ -30,7 +30,7 @@ ENTITY {
                 shift = util.by_pixel(0, -112),
             },
             {
-                filename = "__pycoalprocessinggraphics__/graphics/entity/lab-mk01/l.png",  
+                filename = "__pycoalprocessinggraphics__/graphics/entity/lab-mk01/l.png",
                 draw_as_light = true,
                 width = 160,
                 height = 384,
@@ -72,8 +72,8 @@ ENTITY {
                 animation_speed = 1 / 5,
                 shift = util.by_pixel(32, 0),
                 draw_as_shadow = true,
-            }
-        }
+            },
+        },
     },
     off_animation =
     {
@@ -93,8 +93,8 @@ ENTITY {
                 frame_count = 1,
                 shift = util.by_pixel(32, 0),
                 draw_as_shadow = true,
-            }
-        }
+            },
+        },
     },
     working_sound =
     {
@@ -105,7 +105,7 @@ ENTITY {
             audible_distance_modifier = 0.7,
         },
         fade_in_ticks = 4,
-        fade_out_ticks = 20
+        fade_out_ticks = 20,
     },
     --impact_category = "default",
     --open_sound = sounds.machine_open,
@@ -113,14 +113,14 @@ ENTITY {
     energy_source =
     {
         type = "electric",
-        usage_priority = "secondary-input"
+        usage_priority = "secondary-input",
     },
     energy_usage = "60kW",
     researching_speed = 1,
     inputs =
     {
         "automation-science-pack", "logistic-science-pack", "chemical-science-pack", "military-science-pack", "production-science-pack", "utility-science-pack",
-        "space-science-pack"
+        "space-science-pack",
     },
     module_slots = 5,
     --TODO:find out what replaced module info icon shift
@@ -133,7 +133,7 @@ if mods["DiscoScience"] then
     -- Remove the 3 glow layers
     -- We can remove only the first layer and not use the second layer in the overlay below for a less obvious effect
     for I = 1, 3 do
-        table.remove(data.raw.lab.lab.on_animation--[[@cast -?]].layers--[[@cast -?]], 2)
+        table.remove(data.raw.lab.lab.on_animation --[[@cast -?]].layers --[[@cast -?]], 2)
     end
     ---@diagnostic disable-next-line: need-check-nil
     -- Overwrite on/off to the variant without blue lights embedded
@@ -170,8 +170,8 @@ if mods["DiscoScience"] then
                 --repeat_count = 30,
                 animation_speed = 1 / 4,
                 shift = util.by_pixel(32, -112),
-            }
-        }
+            },
+        },
     }
     -- Add the script placement trigger
     data.raw.lab.lab.created_effect = {
@@ -183,7 +183,7 @@ if mods["DiscoScience"] then
                     type = "script",
                     effect_id = "ds-create-lab",
                 },
-            }
-        }
+            },
+        },
     }
 end

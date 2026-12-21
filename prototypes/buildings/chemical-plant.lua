@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "chemical-plant-mk01",
     energy_required = 1,
@@ -9,11 +9,11 @@ RECIPE {
         {type = "item", name = "iron-gear-wheel",    amount = 15},
         {type = "item", name = "pipe",               amount = 20},
         {type = "item", name = "iron-plate",         amount = 20},
-        {type = "item", name = "electronic-circuit", amount = 5}
+        {type = "item", name = "electronic-circuit", amount = 5},
     },
     results = {
-        {type = "item", name = "chemical-plant-mk01", amount = 1}
-    }
+        {type = "item", name = "chemical-plant-mk01", amount = 1},
+    },
 }:add_unlock("filtration")
 
 for i = 1, 4 do
@@ -23,7 +23,7 @@ for i = 1, 4 do
     local icon = "__pycoalprocessinggraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -32,10 +32,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "d",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -57,7 +57,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = -1
+                pollution = -1,
             },
         },
         energy_usage = i .. "MW",
@@ -77,8 +77,8 @@ for i = 1, 4 do
                         width = 96,
                         height = 96,
                         animation_speed = 0.35,
-                        allow_reducing_frames = true
-                    }
+                        allow_reducing_frames = true,
+                    },
                 },
                 {
                     north_position = util.by_pixel(0, -48),
@@ -93,7 +93,7 @@ for i = 1, 4 do
                         width = 288,
                         height = 384,
                         animation_speed = 0.35,
-                    }
+                    },
                 },
                 {
                     north_position = util.by_pixel(0, -48),
@@ -108,7 +108,7 @@ for i = 1, 4 do
                         width = 288,
                         height = 384,
                         animation_speed = 0.35,
-                    }
+                    },
                 },
                 {
                     north_position = util.by_pixel(32, -80),
@@ -122,8 +122,8 @@ for i = 1, 4 do
                         width = 96,
                         height = 128,
                         animation_speed = 0.35,
-                        allow_reducing_frames = true
-                    }
+                        allow_reducing_frames = true,
+                    },
                 },
                 {
                     north_position = util.by_pixel(-48, 80),
@@ -138,8 +138,8 @@ for i = 1, 4 do
                         width = 128,
                         height = 64,
                         animation_speed = 0.35,
-                        allow_reducing_frames = true
-                    }
+                        allow_reducing_frames = true,
+                    },
                 },
             },
             animation = {
@@ -171,7 +171,7 @@ for i = 1, 4 do
                         line_length = 20,
                         animation_speed = 0.35,
                         shift = util.by_pixel(-96, -64),
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/chemical-plant/mid.png",
@@ -181,7 +181,7 @@ for i = 1, 4 do
                         line_length = 20,
                         animation_speed = 0.35,
                         shift = util.by_pixel(0, -64),
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/chemical-plant/right.png",
@@ -191,7 +191,7 @@ for i = 1, 4 do
                         line_length = 20,
                         animation_speed = 0.35,
                         shift = util.by_pixel(96, -64),
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     --MASKS
                     {
@@ -238,7 +238,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.00, -0.95}, nil, nil),
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {4.0, -4.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "output", position = {4.0, -4.0}, direction = defines.direction.north}},
             },
             --North2
             {
@@ -246,7 +246,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.00, -0.95}, nil, nil),
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {0.0, -4.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "output", position = {0.0, -4.0}, direction = defines.direction.north}},
             },
             --North3
             {
@@ -254,7 +254,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.00, -0.95}, nil, nil),
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {2.0, -4.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "output", position = {2.0, -4.0}, direction = defines.direction.north}},
             },
             --South3
             {
@@ -262,7 +262,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.00, -0.95}, nil, nil),
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {0.0, 4.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {0.0, 4.0}, direction = defines.direction.south}},
             },
             --South
             {
@@ -270,7 +270,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.00, -0.95}, nil, nil),
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {2.0, 4.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {2.0, 4.0}, direction = defines.direction.south}},
             },
             --South2
             {
@@ -278,7 +278,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.00, -0.95}, nil, nil),
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {4.0, 4.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {4.0, 4.0}, direction = defines.direction.south}},
             },
         },
         impact_category = "metal",
@@ -291,7 +291,7 @@ for i = 1, 4 do
     }
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "chemical-plant-mk02",
     energy_required = 1,
@@ -304,11 +304,11 @@ RECIPE {
         {type = "item", name = "engine-unit",         amount = 5},
     },
     results = {
-        {type = "item", name = "chemical-plant-mk02", amount = 1}
-    }
+        {type = "item", name = "chemical-plant-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "chemical-plant-mk03",
     energy_required = 1,
@@ -320,11 +320,11 @@ RECIPE {
         {type = "item", name = "glass",                amount = 50},
     },
     results = {
-        {type = "item", name = "chemical-plant-mk03", amount = 1}
-    }
+        {type = "item", name = "chemical-plant-mk03", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "chemical-plant-mk04",
     energy_required = 1,
@@ -334,6 +334,6 @@ RECIPE {
         {type = "item", name = "low-density-structure", amount = 30},
     },
     results = {
-        {type = "item", name = "chemical-plant-mk04", amount = 1}
-    }
+        {type = "item", name = "chemical-plant-mk04", amount = 1},
+    },
 }

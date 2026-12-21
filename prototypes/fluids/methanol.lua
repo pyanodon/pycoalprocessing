@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "methanol-from-syngas",
     categories = {"methanol"},
@@ -7,16 +7,16 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "syngas",       amount = 150},
         {type = "item",  name = "copper-plate", amount = 3},
-        {type = "item",  name = "iron-plate",   amount = 1} --bob zinc-plate
+        {type = "item",  name = "iron-plate",   amount = 1}, --bob zinc-plate
     },
     results = {
-        {type = "fluid", name = "methanol", amount = 150}
+        {type = "fluid", name = "methanol", amount = 150},
     },
     subgroup = "py-methanol",
-    order = "a"
+    order = "a",
 }:add_unlock("methanol-processing-1")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oleo-methanol",
     categories = {"methanol"},
@@ -24,22 +24,22 @@ RECIPE {
     energy_required = 3,
     ingredients = {
         {type = "fluid", name = "oleochemicals", amount = 100},
-        {type = "item",  name = "chromium",      amount = 5}
+        {type = "item",  name = "chromium",      amount = 5},
     },
     results = {
         {type = "fluid", name = "methanol", amount = 250},
-        {type = "fluid", name = "water",    amount = 150}
+        {type = "fluid", name = "water",    amount = 150},
     },
     main_product = "methanol",
     icon = "__pycoalprocessinggraphics__/graphics/icons/methanol-oleochemicals.png",
     icon_size = 32,
     subgroup = "py-methanol",
-    order = "c"
+    order = "c",
 }:add_unlock("methanol-processing-2")
 
 --bob-additions: methanol_from_hydrogen
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "methanol",
     icon = "__pycoalprocessinggraphics__/graphics/icons/methanol.png",

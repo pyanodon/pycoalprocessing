@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fts-reactor",
     energy_required = 0.5,
@@ -10,11 +10,11 @@ RECIPE {
         {type = "item", name = "steam-engine",       amount = 2},
         {type = "item", name = "iron-gear-wheel",    amount = 5},
         {type = "item", name = "iron-plate",         amount = 10},
-        {type = "item", name = "electronic-circuit", amount = 20}
+        {type = "item", name = "electronic-circuit", amount = 20},
     },
     results = {
-        {type = "item", name = "fts-reactor", amount = 1}
-    }
+        {type = "item", name = "fts-reactor", amount = 1},
+    },
 }:add_unlock("coal-processing-2")
 
 for i = 1, 4 do
@@ -24,7 +24,7 @@ for i = 1, 4 do
     local icon = "__pycoalprocessinggraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -33,10 +33,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "n",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -58,7 +58,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 1
+                pollution = 1,
             },
         },
         energy_usage = (1.5 * i) .. "MW",
@@ -78,8 +78,8 @@ for i = 1, 4 do
                         height = 160,
                         draw_as_glow = true,
                         animation_speed = 0.5,
-                        allow_reducing_frames = true
-                    }
+                        allow_reducing_frames = true,
+                    },
                 },
                 {
                     fadeout = true,
@@ -96,8 +96,8 @@ for i = 1, 4 do
                         height = 192,
                         draw_as_glow = true,
                         animation_speed = 0.5,
-                        allow_reducing_frames = true
-                    }
+                        allow_reducing_frames = true,
+                    },
                 },
             },
             animation = {
@@ -109,7 +109,7 @@ for i = 1, 4 do
                         line_length = 1,
                         repeat_count = 100,
                         shift = util.by_pixel(-0, 128),
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/fts-reactor/bot-still.png",
@@ -118,7 +118,7 @@ for i = 1, 4 do
                         line_length = 1,
                         repeat_count = 100,
                         shift = util.by_pixel(-0, 32),
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/fts-reactor/bot-still-mask.png",
@@ -128,7 +128,7 @@ for i = 1, 4 do
                         repeat_count = 100,
                         shift = util.by_pixel(-0, 32),
                         tint = py.tints[i],
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/fts-reactor/ao-bottom.png",
@@ -137,7 +137,7 @@ for i = 1, 4 do
                         line_length = 1,
                         repeat_count = 100,
                         shift = util.by_pixel(-0, -128),
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/fts-reactor/sh.png",
@@ -147,7 +147,7 @@ for i = 1, 4 do
                         repeat_count = 100,
                         draw_as_shadow = true,
                         shift = util.by_pixel(16, 16),
-                        animation_speed = 0.5
+                        animation_speed = 0.5,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/fts-reactor/t1.png",
@@ -157,7 +157,7 @@ for i = 1, 4 do
                         frame_count = 100,
                         shift = util.by_pixel(-96, -192),
                         animation_speed = 0.5,
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/fts-reactor/t2.png",
@@ -167,7 +167,7 @@ for i = 1, 4 do
                         frame_count = 100,
                         shift = util.by_pixel(0, -192),
                         animation_speed = 0.5,
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/fts-reactor/t3.png",
@@ -177,7 +177,7 @@ for i = 1, 4 do
                         frame_count = 100,
                         shift = util.by_pixel(96, -192),
                         animation_speed = 0.5,
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/fts-reactor/ao1.png",
@@ -187,7 +187,7 @@ for i = 1, 4 do
                         frame_count = 100,
                         shift = util.by_pixel(-96, -192),
                         animation_speed = 0.5,
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/fts-reactor/ao2.png",
@@ -197,7 +197,7 @@ for i = 1, 4 do
                         frame_count = 100,
                         shift = util.by_pixel(0, -192),
                         animation_speed = 0.5,
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/fts-reactor/ao3.png",
@@ -207,9 +207,9 @@ for i = 1, 4 do
                         frame_count = 100,
                         shift = util.by_pixel(96, -192),
                         animation_speed = 0.5,
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
-                }
+                },
             },
         },
 
@@ -219,55 +219,55 @@ for i = 1, 4 do
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0, -0.9}, nil, nil),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {4.0, 0.0}, direction = defines.direction.east}}
+                pipe_connections = {{flow_direction = "input", position = {4.0, 0.0}, direction = defines.direction.east}},
             },
             {
                 production_type = "input",
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0, -0.9}, nil, nil),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {4.0, 2.0}, direction = defines.direction.east}}
+                pipe_connections = {{flow_direction = "input", position = {4.0, 2.0}, direction = defines.direction.east}},
             },
             {
                 production_type = "input",
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0, -0.9}, nil, nil),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {4.0, -2.0}, direction = defines.direction.east}}
+                pipe_connections = {{flow_direction = "input", position = {4.0, -2.0}, direction = defines.direction.east}},
             },
             {
                 production_type = "output",
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0, -0.9}, nil, nil),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-4.0, 0.0}, direction = defines.direction.west}}
+                pipe_connections = {{flow_direction = "output", position = {-4.0, 0.0}, direction = defines.direction.west}},
             },
             {
                 production_type = "output",
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0, -0.9}, nil, nil),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-4.0, 2.0}, direction = defines.direction.west}}
+                pipe_connections = {{flow_direction = "output", position = {-4.0, 2.0}, direction = defines.direction.west}},
             },
             {
                 production_type = "output",
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0, -0.9}, nil, nil),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-4.0, -2.0}, direction = defines.direction.west}}
-            }
+                pipe_connections = {{flow_direction = "output", position = {-4.0, -2.0}, direction = defines.direction.west}},
+            },
         },
         impact_category = "metal",
         working_sound = {
             sound = {filename = "__pycoalprocessinggraphics__/sounds/evaporator.ogg"},
             idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/evaporator.ogg", volume = 0.3},
         },
-    circuit_connector = circuit_connector_definitions["fts-reactor"],
-    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
+        circuit_connector = circuit_connector_definitions["fts-reactor"],
+        circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fts-reactor-mk02",
     energy_required = 0.5,
@@ -277,14 +277,14 @@ RECIPE {
         {type = "item", name = "engine-unit",      amount = 6},
         {type = "item", name = "nexelit-plate",    amount = 10},
         {type = "item", name = "plastic-bar",      amount = 10},
-        {type = "item", name = "advanced-circuit", amount = 20}
+        {type = "item", name = "advanced-circuit", amount = 20},
     },
     results = {
-        {type = "item", name = "fts-reactor-mk02", amount = 1}
-    }
+        {type = "item", name = "fts-reactor-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fts-reactor-mk03",
     energy_required = 0.5,
@@ -296,11 +296,11 @@ RECIPE {
         {type = "item", name = "processing-unit",      amount = 10},
     },
     results = {
-        {type = "item", name = "fts-reactor-mk03", amount = 1}
-    }
+        {type = "item", name = "fts-reactor-mk03", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fts-reactor-mk04",
     energy_required = 0.5,
@@ -311,6 +311,6 @@ RECIPE {
         {type = "item", name = "nbfe-alloy",            amount = 5},
     },
     results = {
-        {type = "item", name = "fts-reactor-mk04", amount = 1}
-    }
+        {type = "item", name = "fts-reactor-mk04", amount = 1},
+    },
 }

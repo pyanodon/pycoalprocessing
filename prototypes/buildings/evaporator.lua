@@ -3,20 +3,20 @@ local pipes = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/methanol-reactor/pipe-ending-down.png",
         priority = "extra-high",
         width = 40,
-        height = 32
+        height = 32,
     },
     north = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/carbon-filter/top.png",
         priority = "low",
         width = 44,
-        height = 25
-    }
+        height = 25,
+    },
 }
 
 local pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.05, -0.75}, nil, nil, pipes)
 local pipe_covers = py.pipe_covers(true, true, true, true)
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "evaporator",
     energy_required = 0.5,
@@ -27,11 +27,11 @@ RECIPE {
         {type = "item", name = "electronic-circuit", amount = 10},
         {type = "item", name = "steel-plate",        amount = 40},
         {type = "item", name = "iron-plate",         amount = 40},
-        {type = "item", name = "iron-gear-wheel",    amount = 15}
+        {type = "item", name = "iron-gear-wheel",    amount = 15},
     },
     results = {
-        {type = "item", name = "evaporator", amount = 1}
-    }
+        {type = "item", name = "evaporator", amount = 1},
+    },
 }:add_unlock("fluid-processing-machines-1")
 
 for i = 1, 4 do
@@ -41,7 +41,7 @@ for i = 1, 4 do
     local icon = "__pycoalprocessinggraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -50,10 +50,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "l",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -75,7 +75,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 1
+                pollution = 1,
             },
         },
         energy_usage = i .. "MW",
@@ -98,7 +98,7 @@ for i = 1, 4 do
                                 height = 177,
                                 animation_speed = 0.25,
                                 shift = {0, -0.3},
-                                allow_reducing_frames = true
+                                allow_reducing_frames = true,
                             },
                             {
                                 filename = "__pycoalprocessinggraphics__/graphics/entity/evaporator/evaporator-anim-mask.png",
@@ -109,7 +109,7 @@ for i = 1, 4 do
                                 animation_speed = 0.25,
                                 tint = py.tints[i],
                                 shift = {0, -0.3},
-                                allow_reducing_frames = true
+                                allow_reducing_frames = true,
                             },
                             {
                                 filename = "__pycoalprocessinggraphics__/graphics/entity/evaporator/evaporator-anim-glow.png",
@@ -120,11 +120,11 @@ for i = 1, 4 do
                                 animation_speed = 0.25,
                                 draw_as_glow = true,
                                 shift = {0, -0.3},
-                                allow_reducing_frames = true
+                                allow_reducing_frames = true,
                             },
-                        }
-                    }
-                }
+                        },
+                    },
+                },
             },
             animation = {
                 layers = {
@@ -151,7 +151,7 @@ for i = 1, 4 do
                         shift = {0.1, -0.3},
                         draw_as_glow = true,
                     },
-                }
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = true,
@@ -161,28 +161,28 @@ for i = 1, 4 do
                 pipe_covers = pipe_covers,
                 pipe_picture = pipe_picture,
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {2.0, 1.0}, direction = defines.direction.east}}
+                pipe_connections = {{flow_direction = "input", position = {2.0, 1.0}, direction = defines.direction.east}},
             },
             {
                 production_type = "input",
                 pipe_covers = pipe_covers,
                 pipe_picture = pipe_picture,
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-2.0, -1.0}, direction = defines.direction.west}}
+                pipe_connections = {{flow_direction = "input", position = {-2.0, -1.0}, direction = defines.direction.west}},
             },
             {
                 production_type = "output",
                 pipe_covers = pipe_covers,
                 pipe_picture = pipe_picture,
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {2.0, -1.0}, direction = defines.direction.east}}
+                pipe_connections = {{flow_direction = "output", position = {2.0, -1.0}, direction = defines.direction.east}},
             },
             {
                 production_type = "output",
                 pipe_covers = pipe_covers,
                 pipe_picture = pipe_picture,
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-2.0, 1.0}, direction = defines.direction.west}}
+                pipe_connections = {{flow_direction = "output", position = {-2.0, 1.0}, direction = defines.direction.west}},
             },
         },
         impact_category = "metal",
@@ -190,8 +190,8 @@ for i = 1, 4 do
             sound = {filename = "__pycoalprocessinggraphics__/sounds/evaporator.ogg"},
             idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/evaporator.ogg", volume = 0.3},
         },
-    circuit_connector = circuit_connector_definitions["evaporator"],
-    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
+        circuit_connector = circuit_connector_definitions["evaporator"],
+        circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 
     -- https://github.com/pyanodon/pybugreports/issues/556
@@ -203,38 +203,38 @@ for i = 1, 4 do
                 pipe_covers = pipe_covers,
                 pipe_picture = pipe_picture,
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {2.0, 0.0}, direction = defines.direction.east}}
+                pipe_connections = {{flow_direction = "input", position = {2.0, 0.0}, direction = defines.direction.east}},
             },
             {
                 production_type = "input",
                 pipe_covers = pipe_covers,
                 pipe_picture = pipe_picture,
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {0.0, 2.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {0.0, 2.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_covers = pipe_covers,
                 pipe_picture = pipe_picture,
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-2.0, 0.0}, direction = defines.direction.west}}
+                pipe_connections = {{flow_direction = "output", position = {-2.0, 0.0}, direction = defines.direction.west}},
             },
             {
                 production_type = "output",
                 pipe_covers = pipe_covers,
                 pipe_picture = pipe_picture,
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {0.0, -2.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "output", position = {0.0, -2.0}, direction = defines.direction.north}},
             },
         }
         legacy.name = name .. "-legacy"
         legacy.hidden = true
         legacy.localised_name = {"", {"entity-name." .. name}, " (Legacy)"}
-        data:extend {legacy}
+        data:extend{legacy}
     end
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "evaporator-mk02",
     energy_required = 0.5,
@@ -246,11 +246,11 @@ RECIPE {
         {type = "item", name = "advanced-circuit", amount = 10},
     },
     results = {
-        {type = "item", name = "evaporator-mk02", amount = 1}
-    }
+        {type = "item", name = "evaporator-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "evaporator-mk03",
     energy_required = 0.5,
@@ -263,11 +263,11 @@ RECIPE {
         {type = "item", name = "niobium-plate",        amount = 12},
     },
     results = {
-        {type = "item", name = "evaporator-mk03", amount = 1}
-    }
+        {type = "item", name = "evaporator-mk03", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "evaporator-mk04",
     energy_required = 0.5,
@@ -278,6 +278,6 @@ RECIPE {
         {type = "item", name = "nbfe-alloy",            amount = 5},
     },
     results = {
-        {type = "item", name = "evaporator-mk04", amount = 1}
-    }
+        {type = "item", name = "evaporator-mk04", amount = 1},
+    },
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "glassworks-mk01",
     energy_required = 0.5,
@@ -9,11 +9,11 @@ RECIPE {
         {type = "item", name = "iron-gear-wheel",    amount = 15},
         {type = "item", name = "steam-engine",       amount = 3},
         {type = "item", name = "iron-plate",         amount = 20},
-        {type = "item", name = "electronic-circuit", amount = 5}
+        {type = "item", name = "electronic-circuit", amount = 5},
     },
     results = {
-        {type = "item", name = "glassworks-mk01", amount = 1}
-    }
+        {type = "item", name = "glassworks-mk01", amount = 1},
+    },
 }
 
 local function working_visualizations()
@@ -25,7 +25,7 @@ local function working_visualizations()
             width = 96,
             height = 224,
             animation_speed = 0.3,
-            shift = util.by_pixel(96, -32)
+            shift = util.by_pixel(96, -32),
         },
         {
             filename = "__pycoalprocessinggraphics__/graphics/entity/glassworks/a3.png",
@@ -56,7 +56,7 @@ for i = 1, 4 do
     local icon = "__pycoalprocessinggraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -65,10 +65,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "a",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    local graphics_set = py.finite_state_machine_working_visualisations {
+    local graphics_set = py.finite_state_machine_working_visualisations{
         states = {
             {
                 name = "idle",
@@ -91,14 +91,14 @@ for i = 1, 4 do
                     width = 256,
                     height = 32,
                     frame_count = 1,
-                    shift = util.by_pixel(16, 96)
+                    shift = util.by_pixel(16, 96),
                 },
                 {
                     filename = "__pycoalprocessinggraphics__/graphics/entity/glassworks/top.png",
                     width = 256,
                     height = 224,
                     frame_count = 1,
-                    shift = util.by_pixel(16, -32)
+                    shift = util.by_pixel(16, -32),
                 },
                 {
                     filename = "__pycoalprocessinggraphics__/graphics/entity/glassworks/top-mask.png",
@@ -106,13 +106,13 @@ for i = 1, 4 do
                     height = 224,
                     frame_count = 1,
                     shift = util.by_pixel(16, -32),
-                    tint = py.tints[i]
+                    tint = py.tints[i],
                 },
-            }
-        }
+            },
+        },
     }
 
-    table.insert(graphics_set.working_visualisations--[[@cast -?]], 1, {
+    table.insert(graphics_set.working_visualisations --[[@cast -?]], 1, {
         fadeout = true,
         animation = {
             filename = "__pycoalprocessinggraphics__/graphics/entity/glassworks/a1.png",
@@ -122,10 +122,10 @@ for i = 1, 4 do
             height = 224,
             animation_speed = 0.3,
             shift = util.by_pixel(-16, -32),
-        }
+        },
     })
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -146,14 +146,14 @@ for i = 1, 4 do
         energy_source = {
             type = "fluid",
             emissions_per_minute = {
-                pollution = 10
+                pollution = 10,
             },
             destroy_non_fuel_fluid = false,
             fluid_box = {
                 volume = 200,
                 pipe_connections = {
                     {flow_direction = "input-output", position = {3.0, 0},  direction = defines.direction.east},
-                    {flow_direction = "input-output", position = {-3.0, 0}, direction = defines.direction.west}
+                    {flow_direction = "input-output", position = {-3.0, 0}, direction = defines.direction.west},
                 },
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
@@ -178,7 +178,7 @@ for i = 1, 4 do
                     west_position = util.by_pixel(68, -64),
                     frequency = 8,
                     starting_vertical_speed = 0.04,
-                    starting_frame_deviation = 50
+                    starting_frame_deviation = 50,
                 },
                 {
                     name = "smoke",
@@ -188,9 +188,9 @@ for i = 1, 4 do
                     west_position = util.by_pixel(-12, -96),
                     frequency = 8,
                     starting_vertical_speed = 0.04,
-                    starting_frame_deviation = 50
+                    starting_frame_deviation = 50,
                 },
-            }
+            },
         },
         energy_usage = (10 * i) .. "MW",
         graphics_set = graphics_set,
@@ -202,28 +202,28 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {1.0, -3.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {1.0, -3.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-1.0, -3.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {-1.0, -3.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {2.0, 3.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {2.0, 3.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-2.0, 3.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {-2.0, 3.0}, direction = defines.direction.south}},
             },
         },
         impact_category = "metal",
@@ -231,12 +231,12 @@ for i = 1, 4 do
             sound = {filename = "__pycoalprocessinggraphics__/sounds/glassworks.ogg", volume = 0.7},
             idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/glassworks.ogg", volume = 0.3},
         },
-    circuit_connector = circuit_connector_definitions["glassworks"],
-    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
+        circuit_connector = circuit_connector_definitions["glassworks"],
+        circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "glassworks-mk02",
     energy_required = 0.5,
@@ -245,14 +245,14 @@ RECIPE {
         {type = "item", name = "glassworks-mk01",  amount = 1},
         {type = "item", name = "steel-plate",      amount = 35},
         {type = "item", name = "engine-unit",      amount = 5},
-        {type = "item", name = "advanced-circuit", amount = 10}
+        {type = "item", name = "advanced-circuit", amount = 10},
     },
     results = {
-        {type = "item", name = "glassworks-mk02", amount = 1}
-    }
+        {type = "item", name = "glassworks-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "glassworks-mk03",
     energy_required = 0.5,
@@ -265,11 +265,11 @@ RECIPE {
         {type = "item", name = "niobium-plate",        amount = 20},
     },
     results = {
-        {type = "item", name = "glassworks-mk03", amount = 1}
-    }
+        {type = "item", name = "glassworks-mk03", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "glassworks-mk04",
     energy_required = 0.5,
@@ -281,6 +281,6 @@ RECIPE {
         {type = "item", name = "low-density-structure", amount = 10},
     },
     results = {
-        {type = "item", name = "glassworks-mk04", amount = 1}
-    }
+        {type = "item", name = "glassworks-mk04", amount = 1},
+    },
 }

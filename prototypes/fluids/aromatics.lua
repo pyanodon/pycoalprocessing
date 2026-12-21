@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "aromatics2",
     categories = {"gasifier"},
@@ -7,14 +7,14 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "refsyngas", amount = 150},
         {type = "fluid", name = "water",     amount = 500}, --Added Bob hydrogen
-        {type = "item",  name = "organics",  amount = 10}
+        {type = "item",  name = "organics",  amount = 10},
     },
     results = {
-        {type = "fluid", name = "aromatics", amount = 300}
-    }
+        {type = "fluid", name = "aromatics", amount = 300},
+    },
 }:add_unlock("advanced-oil-processing")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "aromatics",
     icon = "__pycoalprocessinggraphics__/graphics/icons/aromatics.png",
@@ -25,5 +25,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-syngas",
-    order = "z-[aromatics]"
+    order = "z-[aromatics]",
 }

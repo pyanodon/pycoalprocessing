@@ -2,7 +2,7 @@ if not mods.pyalternativeenergy then
     for _, recipe in pairs(data.raw.recipe) do
         if not recipe.localised_name and RECIPE(recipe.name):has_category("combustion") and not recipe.name:find("%-biomass$") then
             local temp
-            for _, result in pairs(recipe.results--[[@cast -?]]) do
+            for _, result in pairs(recipe.results --[[@cast -?]]) do
                 if result.name == "combustion-mixture1" then
                     temp = result.temperature
                 end
@@ -45,7 +45,7 @@ if rpm_entity ~= 30 or rpm_items ~= 30 or overload ~= 0 then
             -- Otherwise, nope!
             rawset(self, index, false)
             return false
-        end
+        end,
     })
 
     for _, recipe in pairs(data.raw.recipe) do

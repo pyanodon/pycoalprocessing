@@ -2,7 +2,7 @@ if not feature_flags.space_travel then return end
 
 local MAX_BELT_STACK = 8
 
-data:extend {py.merge(data.raw.inserter["bulk-inserter"], {
+data:extend{py.merge(data.raw.inserter["bulk-inserter"], {
     name = "py-stack-inserter",
     wait_for_full_hand = true,
     enter_drop_mode_if_held_stack_spoiled = true,
@@ -25,7 +25,7 @@ data:extend {py.merge(data.raw.inserter["bulk-inserter"], {
     rotation_speed = data.raw.inserter.inserter.rotation_speed * 1.7,
     minable = {
         mining_time = 0.2,
-        result = "py-stack-inserter"
+        result = "py-stack-inserter",
     },
     platform_picture = {sheet = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/stack-inserter/stack-inserter-platform.png",
@@ -33,36 +33,36 @@ data:extend {py.merge(data.raw.inserter["bulk-inserter"], {
         priority = "extra-high",
         scale = 0.5,
         shift = {0.046875, 0.203125},
-        width = 105
+        width = 105,
     }},
     hand_open_picture = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/stack-inserter/stack-inserter-hand-open.png",
         height = 164,
         priority = "extra-high",
         scale = 0.5,
-        width = 72
+        width = 72,
     },
     hand_closed_picture = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/stack-inserter/stack-inserter-hand-closed.png",
         height = 164,
         priority = "extra-high",
         scale = 0.5,
-        width = 72
+        width = 72,
     },
     hand_base_picture = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/stack-inserter/stack-inserter-hand-base.png",
         height = 136,
         priority = "extra-high",
         scale = 0.5,
-        width = 32
+        width = 32,
     },
     fast_replaceable_group = "nil",
     next_upgrade = "nil",
     icon = "__pycoalprocessinggraphics__/graphics/icons/stack-inserter.png",
-    icon_size = 64
+    icon_size = 64,
 })}
 
-ITEM {
+ITEM{
     icon = "__pycoalprocessinggraphics__/graphics/icons/stack-inserter.png",
     icon_size = 64,
     name = "py-stack-inserter",
@@ -70,10 +70,10 @@ ITEM {
     order = "h[stack-inserter]",
     stack_size = 50,
     subgroup = "inserter",
-    type = "item"
+    type = "item",
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-stack-inserter",
     enabled = false,
@@ -83,4 +83,4 @@ RECIPE {
         {type = "item", name = "electronic-circuit", amount = 5},
     },
     energy_required = 2,
-}:add_ingredient {type = "item", name = "small-parts-01", amount = 10}:add_ingredient {type = "item", name = "belt", amount = 3}:add_ingredient {type = "item", name = "engine-unit", amount = 3}:add_ingredient {type = "fluid", name = "lubricant", amount = 200}:add_ingredient {type = "item", name = "nbfe-alloy", amount = 10}
+}:add_ingredient{type = "item", name = "small-parts-01", amount = 10}:add_ingredient{type = "item", name = "belt", amount = 3}:add_ingredient{type = "item", name = "engine-unit", amount = 3}:add_ingredient{type = "fluid", name = "lubricant", amount = 200}:add_ingredient{type = "item", name = "nbfe-alloy", amount = 10}

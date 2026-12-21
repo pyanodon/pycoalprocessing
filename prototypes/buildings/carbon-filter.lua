@@ -3,11 +3,11 @@ local pipes = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/carbon-filter/top.png",
         priority = "low",
         width = 44,
-        height = 25
-    }
+        height = 25,
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "carbon-filter",
     energy_required = 0.5,
@@ -17,11 +17,11 @@ RECIPE {
         {type = "item", name = "pipe",                 amount = 2},
         {type = "item", name = "steam-engine",         amount = 3},
         {type = "item", name = "iron-plate",           amount = 20},
-        {type = "item", name = "iron-gear-wheel",      amount = 30}
+        {type = "item", name = "iron-gear-wheel",      amount = 30},
     },
     results = {
-        {type = "item", name = "carbon-filter", amount = 1}
-    }
+        {type = "item", name = "carbon-filter", amount = 1},
+    },
 }:add_unlock("filtration")
 
 for i = 1, 4 do
@@ -31,7 +31,7 @@ for i = 1, 4 do
     local icon = "__pycoalprocessinggraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -40,10 +40,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "e",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -65,7 +65,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 1
+                pollution = 1,
             },
         },
         energy_usage = (500 * i) .. "kW",
@@ -80,7 +80,7 @@ for i = 1, 4 do
                         frame_count = 25,
                         line_length = 5,
                         shift = {0.1, -0.125},
-                        animation_speed = 1.5
+                        animation_speed = 1.5,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/carbon-filter/carbon-filter-mask.png",
@@ -91,9 +91,9 @@ for i = 1, 4 do
                         line_length = 5,
                         shift = {0.1, -0.125},
                         animation_speed = 1.5,
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
-                }
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = true,
@@ -103,28 +103,28 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-2", {0, 0.36}, {0, -0.95}, nil, nil, pipes),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {2.0, 0.0}, direction = defines.direction.east}}
+                pipe_connections = {{flow_direction = "input", position = {2.0, 0.0}, direction = defines.direction.east}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", {0, 0.36}, {0, -0.95}, nil, nil, pipes),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {0.0, 2.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {0.0, 2.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", {0, 0.36}, {0, -0.95}, nil, nil, pipes),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-2.0, 0.0}, direction = defines.direction.west}}
+                pipe_connections = {{flow_direction = "output", position = {-2.0, 0.0}, direction = defines.direction.west}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", {0, 0.36}, {0, -0.95}, nil, nil, pipes),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {0.0, -2.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "output", position = {0.0, -2.0}, direction = defines.direction.north}},
             },
         },
         impact_category = "metal",
@@ -137,7 +137,7 @@ for i = 1, 4 do
     }
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "carbon-filter-mk02",
     energy_required = 0.5,
@@ -150,11 +150,11 @@ RECIPE {
         {type = "item", name = "advanced-circuit", amount = 5},
     },
     results = {
-        {type = "item", name = "carbon-filter-mk02", amount = 1}
-    }
+        {type = "item", name = "carbon-filter-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "carbon-filter-mk03",
     energy_required = 0.5,
@@ -165,14 +165,14 @@ RECIPE {
         {type = "item", name = "niobium-plate",        amount = 20},
         {type = "item", name = "niobium-pipe",         amount = 10},
         {type = "item", name = "electric-engine-unit", amount = 1},
-        {type = "item", name = "kevlar",               amount = 10}
+        {type = "item", name = "kevlar",               amount = 10},
     },
     results = {
-        {type = "item", name = "carbon-filter-mk03", amount = 1}
-    }
+        {type = "item", name = "carbon-filter-mk03", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "carbon-filter-mk04",
     energy_required = 0.5,
@@ -183,6 +183,6 @@ RECIPE {
         {type = "item", name = "nbfe-alloy",            amount = 5},
     },
     results = {
-        {type = "item", name = "carbon-filter-mk04", amount = 1}
-    }
+        {type = "item", name = "carbon-filter-mk04", amount = 1},
+    },
 }

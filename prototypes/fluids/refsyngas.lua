@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "refsyngas-from-filtered-syngas",
     categories = {"carbonfilter"},
@@ -6,14 +6,14 @@ RECIPE {
     energy_required = 4,
     ingredients = {
         {type = "fluid", name = "syngas",        amount = 100},
-        {type = "item",  name = "active-carbon", amount = 1}
+        {type = "item",  name = "active-carbon", amount = 1},
     },
     results = {
-        {type = "fluid", name = "refsyngas", amount = 70}
+        {type = "fluid", name = "refsyngas", amount = 70},
     },
 }:add_unlock("filtration")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "refsyngas-from-meth",
     categories = {"rectisol"},
@@ -21,18 +21,18 @@ RECIPE {
     energy_required = 2,
     ingredients = {
         {type = "fluid", name = "syngas",   amount = 100},
-        {type = "fluid", name = "methanol", amount = 100}
+        {type = "fluid", name = "methanol", amount = 100},
     },
     results = {
         {type = "fluid", name = "refsyngas",      amount = 100},
         {type = "fluid", name = "water",          amount = 30}, --bob hydrogen
         {type = "fluid", name = "carbon-dioxide", amount = 30},
-        {type = "fluid", name = "acidgas",        amount = 65}
+        {type = "fluid", name = "acidgas",        amount = 65},
     },
-    main_product = "refsyngas"
+    main_product = "refsyngas",
 }:add_unlock("methanol-processing-2")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "refsyngas-from-meth-canister",
     categories = {"rectisol"},
@@ -40,19 +40,19 @@ RECIPE {
     energy_required = 2,
     ingredients = {
         {type = "fluid", name = "syngas",                amount = 100},
-        {type = "item",  name = "methanol-gas-canister", amount = 1}
+        {type = "item",  name = "methanol-gas-canister", amount = 1},
     },
     results = {
         {type = "fluid", name = "refsyngas",          amount = 100, autotech_is_not_primary_source = true},
         {type = "fluid", name = "water",              amount = 30}, --bob hydrogen
         {type = "fluid", name = "carbon-dioxide",     amount = 20},
         {type = "fluid", name = "acidgas",            amount = 60},
-        {type = "item",  name = "empty-gas-canister", amount = 1,  ignored_by_productivity = 1}
+        {type = "item",  name = "empty-gas-canister", amount = 1,   ignored_by_productivity = 1},
     },
-    main_product = "refsyngas"
+    main_product = "refsyngas",
 }:add_unlock("methanol-processing-1")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "refsyngas",
     icon = "__pycoalprocessinggraphics__/graphics/icons/refsyngas.png",

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ball-mill-mk01",
     energy_required = 0.5,
@@ -11,8 +11,8 @@ RECIPE {
         {type = "item", name = "iron-plate",           amount = 50},
     },
     results = {
-        {type = "item", name = "ball-mill-mk01", amount = 1}
-    }
+        {type = "item", name = "ball-mill-mk01", amount = 1},
+    },
 }:add_unlock("crusher")
 
 for i = 1, 4 do
@@ -22,7 +22,7 @@ for i = 1, 4 do
     local icon = "__pycoalprocessinggraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -31,10 +31,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "d",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -55,7 +55,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 1
+                pollution = 1,
             },
         },
         energy_usage = i .. "MW",
@@ -70,7 +70,7 @@ for i = 1, 4 do
                         line_length = 8,
                         animation_speed = 0.8,
                         shift = {0.318, -0.12},
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/ball-mill/ball-mill-mask.png",
@@ -83,7 +83,7 @@ for i = 1, 4 do
                         allow_reducing_frames = true,
                         tint = py.tints[i],
                     },
-                }
+                },
             },
         },
         impact_category = "metal",
@@ -96,7 +96,7 @@ for i = 1, 4 do
     }
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ball-mill-mk02",
     energy_required = 0.5,
@@ -108,11 +108,11 @@ RECIPE {
         {type = "item", name = "advanced-circuit", amount = 5},
     },
     results = {
-        {type = "item", name = "ball-mill-mk02", amount = 1}
-    }
+        {type = "item", name = "ball-mill-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ball-mill-mk03",
     energy_required = 0.5,
@@ -124,11 +124,11 @@ RECIPE {
         {type = "item", name = "processing-unit",      amount = 10},
     },
     results = {
-        {type = "item", name = "ball-mill-mk03", amount = 1}
-    }
+        {type = "item", name = "ball-mill-mk03", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ball-mill-mk04",
     energy_required = 0.5,
@@ -139,6 +139,6 @@ RECIPE {
         {type = "item", name = "nbfe-alloy",     amount = 10},
     },
     results = {
-        {type = "item", name = "ball-mill-mk04", amount = 1}
-    }
+        {type = "item", name = "ball-mill-mk04", amount = 1},
+    },
 }

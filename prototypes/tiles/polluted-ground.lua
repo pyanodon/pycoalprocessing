@@ -8,14 +8,14 @@ local variants = {
         {
             picture = "__pycoalprocessinggraphics__/graphics/tiles/polluted-ground/polluted-ground1.png",
             count = 16,
-            size = 1
+            size = 1,
         },
         {
             picture = "__pycoalprocessinggraphics__/graphics/tiles/polluted-ground/polluted-ground2.png",
             count = 16,
             size = 2,
             probability = 0.39,
-            weights = {0.025, 0.010, 0.013, 0.025, 0.025, 0.100, 0.100, 0.005, 0.010, 0.010, 0.005, 0.005, 0.001, 0.015, 0.020, 0.020}
+            weights = {0.025, 0.010, 0.013, 0.025, 0.025, 0.100, 0.100, 0.005, 0.010, 0.010, 0.005, 0.005, 0.001, 0.015, 0.020, 0.020},
         },
         {
             picture = "__pycoalprocessinggraphics__/graphics/tiles/polluted-ground/polluted-ground4.png",
@@ -23,40 +23,40 @@ local variants = {
             line_length = 11,
             size = 4,
             probability = 1,
-            weights = {0.090, 0.025, 0.125, 0.005, 0.010, 0.100, 0.100, 0.010, 0.020, 0.020, 0.010, 0.100, 0.025, 0.100, 0.100, 0.100}
-        }
+            weights = {0.090, 0.025, 0.125, 0.005, 0.010, 0.100, 0.100, 0.010, 0.020, 0.020, 0.010, 0.100, 0.025, 0.100, 0.100, 0.100},
+        },
     },
     transition = {
         mask_layout = {
             inner_corner = {
                 spritesheet = "__pycoalprocessinggraphics__/graphics/tiles/polluted-ground/polluted-ground-inner-corner.png",
-                count = 8
+                count = 8,
             },
             outer_corner = {
                 spritesheet = "__pycoalprocessinggraphics__/graphics/tiles/polluted-ground/polluted-ground-outer-corner.png",
-                count = 8
+                count = 8,
             },
             side = {
                 spritesheet = "__pycoalprocessinggraphics__/graphics/tiles/polluted-ground/polluted-ground-side.png",
-                count = 8
+                count = 8,
             },
             o_transition = {
                 spritesheet = "__pycoalprocessinggraphics__/graphics/tiles/polluted-ground/polluted-ground-o.png",
-                count = 4
+                count = 4,
             },
             u_transition = {
                 spritesheet = "__pycoalprocessinggraphics__/graphics/tiles/polluted-ground/polluted-ground-u.png",
-                count = 8
+                count = 8,
             },
-        }
-    }
+        },
+    },
 }
 
-data:extend {{
+data:extend{{
     type = "tile",
     name = "polluted-ground",
     collision_mask = {layers = {
-        ground_tile = true
+        ground_tile = true,
     }},
     walking_speed_modifier = .50,
     autoplace = nil,
@@ -70,14 +70,14 @@ data:extend {{
     transitions = data.raw.tile["dirt-4"].transitions,
     transitions_between_transitions = data.raw.tile["dirt-4"].transitions_between_transitions,
     subgroup = "special-tiles",
-    order = "a"
+    order = "a",
 }}
 
-data:extend {{
+data:extend{{
     type = "tile",
     name = "polluted-ground-burnt",
     collision_mask = {layers = {
-        ground_tile = true
+        ground_tile = true,
     }},
     walking_speed_modifier = .50,
     autoplace = nil,
@@ -92,10 +92,10 @@ data:extend {{
     transitions = data.raw.tile["dirt-4"].transitions,
     transitions_between_transitions = data.raw.tile["dirt-4"].transitions_between_transitions,
     subgroup = "special-tiles",
-    order = "b"
+    order = "b",
 }}
 
-data:extend {{
+data:extend{{
     type = "tree",
     name = "ninja-tree",
     hidden = true,
@@ -117,6 +117,6 @@ data:extend {{
             filename = "__pycoalprocessinggraphics__/graphics/empty.png",
             width = 1,
             height = 1,
-        }
-    }
+        },
+    },
 }}

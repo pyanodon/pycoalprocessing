@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "syngas",
     icon = "__pycoalprocessinggraphics__/graphics/technology/syngas.png",
@@ -11,6 +11,6 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }

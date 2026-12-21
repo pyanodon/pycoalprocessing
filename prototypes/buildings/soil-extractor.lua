@@ -3,17 +3,17 @@ local pipes = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/soil-extractor/long-pipe-north.png",
         priority = "low",
         width = 30,
-        height = 44
+        height = 44,
     },
     south = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/soil-extractor/pipe-south.png",
         priority = "extra-high",
         width = 40,
-        height = 45
-    }
+        height = 45,
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "soil-extractor-mk01",
     energy_required = 0.5,
@@ -23,11 +23,11 @@ RECIPE {
         {type = "item", name = "electronic-circuit",  amount = 10},
         {type = "item", name = "iron-plate",          amount = 30},
         {type = "item", name = "copper-cable",        amount = 5},
-        {type = "item", name = "iron-gear-wheel",     amount = 15}
+        {type = "item", name = "iron-gear-wheel",     amount = 15},
     },
     results = {
-        {type = "item", name = "soil-extractor-mk01", amount = 1}
-    }
+        {type = "item", name = "soil-extractor-mk01", amount = 1},
+    },
 }
 
 for i = 1, 4 do
@@ -37,7 +37,7 @@ for i = 1, 4 do
     local icon = "__pycoalprocessinggraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -46,10 +46,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "g",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -72,7 +72,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 2 * i
+                pollution = 2 * i,
             },
         },
         energy_usage = (400 * i) .. "kW",
@@ -91,7 +91,7 @@ for i = 1, 4 do
                                 line_length = 6,
                                 animation_speed = 0.8,
                                 shift = {0.16, -0.609},
-                                allow_reducing_frames = true
+                                allow_reducing_frames = true,
                             },
                             {
                                 filename = "__pycoalprocessinggraphics__/graphics/entity/soil-extractor/soil-extractor-mask.png",
@@ -103,8 +103,8 @@ for i = 1, 4 do
                                 shift = {0.16, -0.609},
                                 allow_reducing_frames = true,
                                 tint = py.tints[i],
-                            }
-                        }
+                            },
+                        },
                     },
                 },
             },
@@ -116,7 +116,7 @@ for i = 1, 4 do
                         height = 266,
                         frame_count = 1,
                         line_length = 1,
-                        shift = {0.16, -0.609}
+                        shift = {0.16, -0.609},
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/soil-extractor/soil-extractor-mask.png",
@@ -126,8 +126,8 @@ for i = 1, 4 do
                         line_length = 1,
                         shift = {0.16, -0.609},
                         tint = py.tints[i],
-                    }
-                }
+                    },
+                },
             },
         },
         fluid_boxes = {
@@ -137,16 +137,16 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", {0, 1}, {0, -1}, nil, nil, pipes),
                 volume = 100,
                 filter = "water",
-                pipe_connections = {{flow_direction = "input-output", position = {3.0, 0.0}, direction = defines.direction.east}, {flow_direction = "input-output", position = {-3.0, 0.0}, direction = defines.direction.west}}
-            }
+                pipe_connections = {{flow_direction = "input-output", position = {3.0, 0.0}, direction = defines.direction.east}, {flow_direction = "input-output", position = {-3.0, 0.0}, direction = defines.direction.west}},
+            },
         },
         impact_category = "metal",
         working_sound = {
             sound = {filename = "__pycoalprocessinggraphics__/sounds/soil-extractor.ogg"},
             idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/soil-extractor.ogg", volume = 0.3},
         },
-    circuit_connector = circuit_connector_definitions["soil-extractor"],
-    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
+        circuit_connector = circuit_connector_definitions["soil-extractor"],
+        circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 
     -- https://github.com/pyanodon/pycoalprocessing/commit/cf03a35fa5dec4c74a464d847b4e266394317726
@@ -156,11 +156,11 @@ for i = 1, 4 do
         legacy.name = name .. "-legacy"
         legacy.hidden = true
         legacy.localised_name = {"", {"entity-name." .. name}, " (Legacy)"}
-        data:extend {legacy}
+        data:extend{legacy}
     end
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "soil-extractor-mk02",
     energy_required = 0.5,
@@ -174,11 +174,11 @@ RECIPE {
         {type = "item", name = "copper-cable",        amount = 50},
     },
     results = {
-        {type = "item", name = "soil-extractor-mk02", amount = 1}
-    }
+        {type = "item", name = "soil-extractor-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "soil-extractor-mk03",
     energy_required = 0.5,
@@ -190,11 +190,11 @@ RECIPE {
         {type = "item", name = "electric-engine-unit", amount = 6},
     },
     results = {
-        {type = "item", name = "soil-extractor-mk03", amount = 1}
-    }
+        {type = "item", name = "soil-extractor-mk03", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "soil-extractor-mk04",
     energy_required = 0.5,
@@ -205,6 +205,6 @@ RECIPE {
         {type = "item", name = "nbfe-alloy",          amount = 35},
     },
     results = {
-        {type = "item", name = "soil-extractor-mk04", amount = 1}
-    }
+        {type = "item", name = "soil-extractor-mk04", amount = 1},
+    },
 }

@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "excavation-1",
     icon = "__pycoalprocessinggraphics__/graphics/technology/excavation-1.png",
@@ -13,6 +13,6 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             --{"chemical-science-pack", 1}
         },
-        time = 35
-    }
+        time = 35,
+    },
 }

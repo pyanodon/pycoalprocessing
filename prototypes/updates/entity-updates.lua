@@ -58,7 +58,7 @@ local burner = {
     fuel_inventory_size = 1,
     burnt_inventory_size = 1,
     emissions_per_minute = {
-        pollution = 12
+        pollution = 12,
     },
 }
 
@@ -89,7 +89,7 @@ data.raw["mining-drill"]["burner-mining-drill"].resource_searching_radius = 1.99
 data.raw["mining-drill"]["burner-mining-drill"].radius_visualisation_picture = {
     filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
     width = 12,
-    height = 12
+    height = 12,
 }
 
 data.raw["mining-drill"]["electric-mining-drill"].mining_speed = 2

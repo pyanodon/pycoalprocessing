@@ -1,4 +1,4 @@
-data:extend {
+data:extend{
     {
         type = "int-setting",
         name = "rpm_entity", -- requester paste multiplier for entities
@@ -6,7 +6,7 @@ data:extend {
         setting_type = "startup",
         minimum_value = 1,
         maximum_value = 100,
-        default_value = 30
+        default_value = 30,
     },
     {
         type = "int-setting",
@@ -15,7 +15,7 @@ data:extend {
         setting_type = "startup",
         minimum_value = 1,
         maximum_value = 100,
-        default_value = 30
+        default_value = 30,
     },
     {
         type = "int-setting",
@@ -24,7 +24,7 @@ data:extend {
         setting_type = "startup",
         minimum_value = 0,
         maximum_value = 100,
-        default_value = 0
+        default_value = 0,
     },
     {
         type = "bool-setting",
@@ -38,6 +38,6 @@ data:extend {
         name = "py-generator-equipment-manager",
         order = "ae",
         setting_type = "startup",
-        default_value = true
-    }
+        default_value = true,
+    },
 }

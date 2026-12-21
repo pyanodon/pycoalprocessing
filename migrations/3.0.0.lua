@@ -7,9 +7,9 @@ for _, surface in pairs(game.surfaces) do
         if not prototypes.entity[target] then
             break
         end
-        for _, plantation in pairs(surface.find_entities_filtered {name = target}) do
+        for _, plantation in pairs(surface.find_entities_filtered{name = target}) do
             if plantation.valid then
-                local result = plantation.rotate {reverse = true}
+                local result = plantation.rotate{reverse = true}
                 log("Rotating " .. plantation.unit_number .. " was " .. (result and "successful" or "unsuccessful"))
             end
         end

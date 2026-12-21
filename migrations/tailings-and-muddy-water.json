@@ -1,48 +1,48 @@
 {
-    "fluid": [
-        [
-            "dirty-water-heavy",
-            "tailings"
-        ],
-        [
-            "dirty-water-light",
-            "muddy-sludge"
-        ]
+  "fluid": [
+    [
+      "dirty-water-heavy",
+      "tailings"
     ],
-    "item": [
-        [
-            "dirty-water-heavy-barrel",
-            "tailings-barrel"
-        ],
-        [
-            "dirty-water-light-barrel",
-            "muddy-sludge-barrel"
-        ]
-    ],
-    "recipe": [
-        [
-            "empty-dirty-water-heavy-barrel",
-            "empty-tailings-barrel"
-        ],
-        [
-            "empty-dirty-water-light-barrel",
-            "empty-muddy-sludge-barrel"
-        ],
-        [
-            "dirty-water-heavy-barrel",
-            "tailings-barrel"
-        ],
-        [
-            "dirty-water-light-barrel",
-            "muddy-sludge-barrel"
-        ],
-        [
-            "dirty-water-heavy-barrel-recycling",
-            "tailings-barrel-recycling"
-        ],
-        [
-            "dirty-water-light-barrel-recycling",
-            "muddy-sludge-barrel-recycling"
-        ]
+    [
+      "dirty-water-light",
+      "muddy-sludge"
     ]
+  ],
+  "item": [
+    [
+      "dirty-water-heavy-barrel",
+      "tailings-barrel"
+    ],
+    [
+      "dirty-water-light-barrel",
+      "muddy-sludge-barrel"
+    ]
+  ],
+  "recipe": [
+    [
+      "empty-dirty-water-heavy-barrel",
+      "empty-tailings-barrel"
+    ],
+    [
+      "empty-dirty-water-light-barrel",
+      "empty-muddy-sludge-barrel"
+    ],
+    [
+      "dirty-water-heavy-barrel",
+      "tailings-barrel"
+    ],
+    [
+      "dirty-water-light-barrel",
+      "muddy-sludge-barrel"
+    ],
+    [
+      "dirty-water-heavy-barrel-recycling",
+      "tailings-barrel-recycling"
+    ],
+    [
+      "dirty-water-light-barrel-recycling",
+      "muddy-sludge-barrel-recycling"
+    ]
+  ]
 }

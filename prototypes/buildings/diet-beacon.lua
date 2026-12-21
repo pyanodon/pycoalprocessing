@@ -1,6 +1,6 @@
 -- create A.M and F.M beacons
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "diet-beacon",
     icon = "__base__/graphics/technology/module.png",
@@ -12,14 +12,14 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 6},
             {"logistic-science-pack",   2},
-            {"chemical-science-pack",   1}
+            {"chemical-science-pack",   1},
         },
         time = 90,
     },
-    localised_description = {"technology-description.effect-transmission"}
+    localised_description = {"technology-description.effect-transmission"},
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "beacon-mk01",
     enabled = false,
@@ -29,14 +29,14 @@ RECIPE {
         {type = "item", name = "steel-plate",          amount = 10},
         {type = "item", name = "electric-engine-unit", amount = 1},
         {type = "item", name = "iron-gear-wheel",      amount = 50},
-        {type = "item", name = "advanced-circuit",     amount = 5}
+        {type = "item", name = "advanced-circuit",     amount = 5},
     },
     results = {
-        {type = "item", name = "beacon-mk01", amount = 1}
-    }
+        {type = "item", name = "beacon-mk01", amount = 1},
+    },
 }:add_unlock("diet-beacon")
 
-ITEM {
+ITEM{
     type = "item",
     name = "beacon-mk01",
     icon = "__pycoalprocessinggraphics__/graphics/icons/beacon-01.png",
@@ -44,7 +44,7 @@ ITEM {
     subgroup = "module",
     order = "a[beacon]",
     place_result = "diet-beacon-AM1-FM1",
-    stack_size = 20
+    stack_size = 20,
 }
 
 local function graphics_set(AM, FM)
@@ -63,8 +63,8 @@ local function graphics_set(AM, FM)
                     frame_count = 1,
                     line_length = 1,
                     shift = util.by_pixel(-0, -0),
-                    scale = 0.6
-                }
+                    scale = 0.6,
+                },
             },
             {
                 animation = {
@@ -76,8 +76,8 @@ local function graphics_set(AM, FM)
                     line_length = 10,
                     animation_speed = 0.25,
                     shift = util.by_pixel(-0, -96),
-                    allow_reducing_frames = true
-                }
+                    allow_reducing_frames = true,
+                },
             },
             {
                 animation = {
@@ -89,8 +89,8 @@ local function graphics_set(AM, FM)
                     line_length = 10,
                     animation_speed = 0.25,
                     shift = util.by_pixel(-0, -96),
-                    allow_reducing_frames = true
-                }
+                    allow_reducing_frames = true,
+                },
             },
             {
                 animation = {
@@ -103,9 +103,9 @@ local function graphics_set(AM, FM)
                     animation_speed = 0.25,
                     draw_as_glow = true,
                     shift = util.by_pixel(-0, -112),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
-                apply_tint = true
+                apply_tint = true,
             },
             {
                 animation = {
@@ -118,8 +118,8 @@ local function graphics_set(AM, FM)
                     line_length = 10,
                     animation_speed = 0.25,
                     shift = util.by_pixel(48, 0),
-                    allow_reducing_frames = true
-                }
+                    allow_reducing_frames = true,
+                },
             },
             {
                 render_layer = "floor-mechanics-under-corpse",
@@ -132,8 +132,8 @@ local function graphics_set(AM, FM)
                     frame_count = 1,
                     line_length = 1,
                     shift = util.by_pixel(-0, -4),
-                    scale = 0.25
-                }
+                    scale = 0.25,
+                },
             },
             {
                 render_layer = "lower-object-above-shadow",
@@ -147,9 +147,9 @@ local function graphics_set(AM, FM)
                     line_length = 1,
                     draw_as_glow = true,
                     shift = util.by_pixel(-0, -4),
-                    scale = 0.25
+                    scale = 0.25,
                 },
-                apply_tint = true
+                apply_tint = true,
             },
             {
                 animation = {
@@ -162,11 +162,11 @@ local function graphics_set(AM, FM)
                     line_length = 1,
                     draw_as_glow = true,
                     shift = util.by_pixel(-0, -96),
-                    scale = 0.5
+                    scale = 0.5,
                 },
-                apply_tint = true
+                apply_tint = true,
             },
-        }
+        },
     }
 end
 
@@ -191,8 +191,8 @@ for am = 5, 1, -1 do
         beacon.minable = {mining_time = 0.2, result = "beacon-mk01"}
         beacon.icons = {
             {icon = "__pycoalprocessinggraphics__/graphics/icons/beacon-01.png"},
-            {icon = "__pypostprocessing__/graphics/icons/" .. am .. ".png", scale = 0.25, shift = {-12, -9}, floating = true},
-            {icon = "__pypostprocessing__/graphics/icons/" .. fm .. ".png", scale = 0.25, shift = {0, -9}, floating = true}
+            {icon = "__pypostprocessing__/graphics/icons/" .. am .. ".png",     scale = 0.25, shift = {-12, -9}, floating = true},
+            {icon = "__pypostprocessing__/graphics/icons/" .. fm .. ".png",     scale = 0.25, shift = {0, -9},   floating = true},
         }
         beacon.icons_positioning = {{
             inventory_index = defines.inventory.beacon_modules,
@@ -200,13 +200,13 @@ for am = 5, 1, -1 do
             max_icon_rows = 1,
             scale = 1,
             shift = {0, 1},
-            separation_multiplier = 1.3
+            separation_multiplier = 1.3,
         }}
         beacon.profile = nil
-        data:extend {beacon}
+        data:extend{beacon}
     end
 end
 
-data.raw.module["speed-module"].beacon_tint--[[@cast -?]].primary = {0, 0.65, 1}
-data.raw.module["speed-module-2"].beacon_tint--[[@cast -?]].primary = {0, 0.65, 1}
-data.raw.module["speed-module-3"].beacon_tint--[[@cast -?]].primary = {0, 0.65, 1}
+data.raw.module["speed-module"].beacon_tint --[[@cast -?]].primary = {0, 0.65, 1}
+data.raw.module["speed-module-2"].beacon_tint --[[@cast -?]].primary = {0, 0.65, 1}
+data.raw.module["speed-module-3"].beacon_tint --[[@cast -?]].primary = {0, 0.65, 1}

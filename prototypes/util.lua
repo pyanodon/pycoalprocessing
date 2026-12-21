@@ -17,11 +17,11 @@ data:extend{
             "not-deconstructable",
             "not-blueprintable",
             "hide-alt-info",
-            "not-upgradable"
+            "not-upgradable",
         },
         allow_copy_paste = false,
         selectable_in_game = false,
         hidden = true,
-        hidden_in_factoriopedia = true
-    }
+        hidden_in_factoriopedia = true,
+    },
 }

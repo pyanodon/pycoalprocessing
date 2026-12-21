@@ -3,8 +3,8 @@ local pipe_left = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/desulfurizator-unit/dessulfurizator-north1.png",
         priority = "low",
         width = 64,
-        height = 64
-    }
+        height = 64,
+    },
 }
 
 local pipe_right = {
@@ -12,11 +12,11 @@ local pipe_right = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/desulfurizator-unit/dessulfurizator-north2.png",
         priority = "low",
         width = 64,
-        height = 64
-    }
+        height = 64,
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "desulfurizator-unit",
     energy_required = 0.5,
@@ -26,11 +26,11 @@ RECIPE {
         {type = "item", name = "chemical-plant-mk01", amount = 1},
         {type = "item", name = "electronic-circuit",  amount = 40},
         {type = "item", name = "steel-plate",         amount = 20},
-        {type = "item", name = "iron-plate",          amount = 50}
+        {type = "item", name = "iron-plate",          amount = 50},
     },
     results = {
-        {type = "item", name = "desulfurizator-unit", amount = 1}
-    }
+        {type = "item", name = "desulfurizator-unit", amount = 1},
+    },
 }:add_unlock("desulfurization")
 
 for i = 1, 4 do
@@ -40,7 +40,7 @@ for i = 1, 4 do
     local icon = "__pycoalprocessinggraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -49,10 +49,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "j",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -74,7 +74,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 1
+                pollution = 1,
             },
         },
         energy_usage = (i * 2) .. "MW",
@@ -88,7 +88,7 @@ for i = 1, 4 do
                         frame_count = 15,
                         line_length = 5,
                         animation_speed = 0.75,
-                        shift = {0.06, -0.1}
+                        shift = {0.06, -0.1},
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/desulfurizator-unit/dessulfurizator-anim-mask.png",
@@ -98,9 +98,9 @@ for i = 1, 4 do
                         line_length = 5,
                         animation_speed = 0.75,
                         shift = {0.06, -0.1},
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
-                }
+                },
             },
         },
         fluid_boxes = {
@@ -109,27 +109,27 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", {-0.05, 1.25}, {-0.00, -0.95}, {0.65, 0.10}, {-0.65, 0.10}, pipe_right),
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {2.5, -1.5}, direction = defines.direction.east}}
+                pipe_connections = {{flow_direction = "output", position = {2.5, -1.5}, direction = defines.direction.east}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-3", {0.25, 1.25}, {-0.00, -0.95}, {0.65, 0.10}, {-0.65, 0.10}, pipe_left),
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {2.5, 1.5}, direction = defines.direction.east}}
-            }
+                pipe_connections = {{flow_direction = "input", position = {2.5, 1.5}, direction = defines.direction.east}},
+            },
         },
         impact_category = "metal",
         working_sound = {
             sound = {filename = "__base__/sound/chemical-plant.ogg"},
             --idle_sound = {filename = "__base__/sound/chemical-plant.ogg", volume = 0.3},
         },
-    circuit_connector = circuit_connector_definitions["desulfurizator-unit"],
-    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
+        circuit_connector = circuit_connector_definitions["desulfurizator-unit"],
+        circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "desulfurizator-unit-mk02",
     energy_required = 0.5,
@@ -138,14 +138,14 @@ RECIPE {
         {type = "item", name = "desulfurizator-unit", amount = 1},
         {type = "item", name = "engine-unit",         amount = 2},
         {type = "item", name = "advanced-circuit",    amount = 10},
-        {type = "item", name = "nexelit-plate",       amount = 10}
+        {type = "item", name = "nexelit-plate",       amount = 10},
     },
     results = {
-        {type = "item", name = "desulfurizator-unit-mk02", amount = 1}
-    }
+        {type = "item", name = "desulfurizator-unit-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "desulfurizator-unit-mk03",
     energy_required = 0.5,
@@ -155,14 +155,14 @@ RECIPE {
         {type = "item", name = "processing-unit",          amount = 5},
         {type = "item", name = "niobium-plate",            amount = 10},
         {type = "item", name = "electric-engine-unit",     amount = 4},
-        {type = "item", name = "kevlar",                   amount = 30}
+        {type = "item", name = "kevlar",                   amount = 30},
     },
     results = {
-        {type = "item", name = "desulfurizator-unit-mk03", amount = 1}
-    }
+        {type = "item", name = "desulfurizator-unit-mk03", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "desulfurizator-unit-mk04",
     energy_required = 0.5,
@@ -174,6 +174,6 @@ RECIPE {
         {type = "item", name = "low-density-structure",    amount = 10},
     },
     results = {
-        {type = "item", name = "desulfurizator-unit-mk04", amount = 1}
-    }
+        {type = "item", name = "desulfurizator-unit-mk04", amount = 1},
+    },
 }

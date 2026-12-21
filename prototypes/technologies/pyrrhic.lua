@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "pyrrhic",
     icon = "__pycoalprocessinggraphics__/graphics/technology/pyrrhic.png",
@@ -17,6 +17,6 @@ TECHNOLOGY {
             {"utility-science-pack",    1},
             {"space-science-pack",      1},
         },
-        time = 600
-    }
+        time = 600,
+    },
 }

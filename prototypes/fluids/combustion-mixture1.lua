@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "combustion-mixture1",
     icon = "__pycoalprocessinggraphics__/graphics/icons/combustion-mixture1.png",
@@ -11,5 +11,5 @@ FLUID {
     gas_temperature = 15,
     subgroup = "py-combustion",
     order = "z-[combustion-mixture1]",
-    auto_barrel = false
+    auto_barrel = false,
 }

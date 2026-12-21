@@ -16,7 +16,7 @@ TECHNOLOGY("kovarex-enrichment-process"):add_pack("military-science-pack")
 TECHNOLOGY("worker-robots-speed-3"):remove_pack("utility-science-pack"):add_pack("production-science-pack")
 TECHNOLOGY("worker-robots-speed-4"):remove_pack("utility-science-pack"):add_pack("production-science-pack")
 TECHNOLOGY("landfill"):remove_pack("logistic-science-pack"):remove_prereq("logistic-science-pack")
-TECHNOLOGY("fluid-handling"):remove_pack("logistic-science-pack"):set_fields {prerequisites = {}}
+TECHNOLOGY("fluid-handling"):remove_pack("logistic-science-pack"):set_fields{prerequisites = {}}
 TECHNOLOGY("physical-projectile-damage-6"):add_pack("production-science-pack")
 TECHNOLOGY("physical-projectile-damage-7"):add_pack("production-science-pack")
 TECHNOLOGY("stronger-explosives-4"):add_pack("production-science-pack")
@@ -36,12 +36,14 @@ TECHNOLOGY('weapon-shooting-speed-6'):add_pack('production-science-pack')
 TECHNOLOGY('laser-shooting-speed-5'):add_pack('production-science-pack')
 TECHNOLOGY('laser-shooting-speed-6'):add_pack('production-science-pack')
 TECHNOLOGY('laser-shooting-speed-7'):add_pack('production-science-pack')
-]] --
+]]
+--
 --TODO: REVIEW FOLLER ROBOT TECHS
 --[[
 TECHNOLOGY('follower-robot-count-5'):add_pack('production-science-pack')
 TECHNOLOGY('follower-robot-count-6'):add_pack('production-science-pack')
-]] --
+]]
+--
 TECHNOLOGY("inserter-capacity-bonus-7"):add_pack("military-science-pack")
 --TECHNOLOGY('space-science-pack'):add_pack('military-science-pack')
 TECHNOLOGY("military-4"):add_pack("production-science-pack")
@@ -53,73 +55,73 @@ TECHNOLOGY("rocket-silo"):add_pack("military-science-pack")
 TECHNOLOGY("research-speed-6"):add_pack("military-science-pack")
 TECHNOLOGY("logistic-system"):add_pack("military-science-pack"):add_pack("production-science-pack")
 TECHNOLOGY("worker-robots-speed-5"):add_pack("military-science-pack")
-TECHNOLOGY("worker-robots-speed-6"):add_pack("military-science-pack").unit--[[@as data.TechnologyUnit]].count_formula = "1.5^(L-6)*1000"
+TECHNOLOGY("worker-robots-speed-6"):add_pack("military-science-pack").unit --[[@as data.TechnologyUnit]].count_formula = "1.5^(L-6)*1000"
 TECHNOLOGY("worker-robots-storage-3"):add_pack("military-science-pack")
 TECHNOLOGY("personal-roboport-mk2-equipment"):add_pack("military-science-pack"):add_pack("production-science-pack")
 TECHNOLOGY("mining-productivity-3"):add_pack("military-science-pack")
 
-data.raw.technology["artillery-shell-range-1"].unit--[[@cast -?]].count_formula = nil
+data.raw.technology["artillery-shell-range-1"].unit --[[@cast -?]].count_formula = nil
 
-data.raw.technology.artillery.unit--[[@cast -?]].ingredients = {
+data.raw.technology.artillery.unit --[[@cast -?]].ingredients = {
     {"automation-science-pack", 1},
     {"logistic-science-pack",   1},
     {"chemical-science-pack",   1},
-    {"military-science-pack",   1}
+    {"military-science-pack",   1},
 }
 data.raw.technology.artillery.prerequisites = {"military"}
 
-data.raw.technology["artillery-shell-speed-1"].unit--[[@cast -?]].ingredients = {
+data.raw.technology["artillery-shell-speed-1"].unit --[[@cast -?]].ingredients = {
     {"automation-science-pack", 1},
     {"logistic-science-pack",   1},
     {"chemical-science-pack",   1},
-    {"military-science-pack",   1}
+    {"military-science-pack",   1},
 }
 data.raw.technology["artillery-shell-speed-1"].prerequisites = {"artillery"}
 
-data.raw.technology.tank.unit--[[@cast -?]].ingredients = {
+data.raw.technology.tank.unit --[[@cast -?]].ingredients = {
     {"automation-science-pack", 1},
     {"logistic-science-pack",   1},
     {"chemical-science-pack",   1},
-    {"military-science-pack",   1}
+    {"military-science-pack",   1},
 }
 data.raw.technology.tank.prerequisites = {}
 
-data.raw.technology["uranium-ammo"].unit--[[@cast -?]].ingredients = {
+data.raw.technology["uranium-ammo"].unit --[[@cast -?]].ingredients = {
     {"automation-science-pack", 1},
     {"logistic-science-pack",   1},
     {"military-science-pack",   1},
-    {"chemical-science-pack",   1}
+    {"chemical-science-pack",   1},
 }
 data.raw.technology["uranium-ammo"].prerequisites = {"military-2", "uranium-processing"}
 
 TECHNOLOGY("concrete"):remove_prereq("automation-2"):remove_prereq("advanced-material-processing")
 -- Remove empty vanilla techs
-TECHNOLOGY("automation-2"):set_fields {prerequisites = {}}
-TECHNOLOGY("laser"):set_fields {enabled = false, hidden = true}
-TECHNOLOGY("distractor"):set_fields {prerequisites = {}}
-TECHNOLOGY("modules"):set_fields {enabled = false, hidden = true}
-TECHNOLOGY("speed-module"):set_fields {prerequisites = {}}
-TECHNOLOGY("productivity-module"):set_fields {prerequisites = {}}
-TECHNOLOGY("efficiency-module"):set_fields {prerequisites = {}}
+TECHNOLOGY("automation-2"):set_fields{prerequisites = {}}
+TECHNOLOGY("laser"):set_fields{enabled = false, hidden = true}
+TECHNOLOGY("distractor"):set_fields{prerequisites = {}}
+TECHNOLOGY("modules"):set_fields{enabled = false, hidden = true}
+TECHNOLOGY("speed-module"):set_fields{prerequisites = {}}
+TECHNOLOGY("productivity-module"):set_fields{prerequisites = {}}
+TECHNOLOGY("efficiency-module"):set_fields{prerequisites = {}}
 
 -- (( TECHNOLOGY DEPENDENCIES ))--
 --TECHNOLOGY('steel-axe'):set_fields{prerequisites = {'steel-processing'}}
-TECHNOLOGY("fast-inserter"):set_fields {prerequisites = {"automation"}}:set_fields {prerequisites = {}}
-TECHNOLOGY("military-2"):set_fields {prerequisites = {"military"}}
-TECHNOLOGY("gate"):set_fields {prerequisites = {"stone-wall"}}:remove_pack("logistic-science-pack")
-TECHNOLOGY("automobilism"):remove_pack("logistic-science-pack"):set_fields {prerequisites = {}}
-TECHNOLOGY("engine"):remove_pack("logistic-science-pack"):set_fields {prerequisites = {}}
-TECHNOLOGY("heavy-armor"):set_fields {prerequisites = {"military"}}
-TECHNOLOGY("modular-armor"):set_fields {prerequisites = {"heavy-armor"}}
-TECHNOLOGY("power-armor"):set_fields {prerequisites = {"modular-armor"}}
-TECHNOLOGY("power-armor-mk2"):set_fields {prerequisites = {"power-armor"}}
-TECHNOLOGY("electric-energy-accumulators"):set_fields {prerequisites = {"electric-energy-distribution-1"}}
+TECHNOLOGY("fast-inserter"):set_fields{prerequisites = {"automation"}}:set_fields{prerequisites = {}}
+TECHNOLOGY("military-2"):set_fields{prerequisites = {"military"}}
+TECHNOLOGY("gate"):set_fields{prerequisites = {"stone-wall"}}:remove_pack("logistic-science-pack")
+TECHNOLOGY("automobilism"):remove_pack("logistic-science-pack"):set_fields{prerequisites = {}}
+TECHNOLOGY("engine"):remove_pack("logistic-science-pack"):set_fields{prerequisites = {}}
+TECHNOLOGY("heavy-armor"):set_fields{prerequisites = {"military"}}
+TECHNOLOGY("modular-armor"):set_fields{prerequisites = {"heavy-armor"}}
+TECHNOLOGY("power-armor"):set_fields{prerequisites = {"modular-armor"}}
+TECHNOLOGY("power-armor-mk2"):set_fields{prerequisites = {"power-armor"}}
+TECHNOLOGY("electric-energy-accumulators"):set_fields{prerequisites = {"electric-energy-distribution-1"}}
 
-TECHNOLOGY("logistic-science-pack"):set_fields {prerequisites = {}}
-TECHNOLOGY("chemical-science-pack"):set_fields {prerequisites = {}}
-TECHNOLOGY("military-science-pack"):set_fields {prerequisites = {}}
-TECHNOLOGY("production-science-pack"):set_fields {prerequisites = {}}
-TECHNOLOGY("utility-science-pack"):set_fields {prerequisites = {}}
+TECHNOLOGY("logistic-science-pack"):set_fields{prerequisites = {}}
+TECHNOLOGY("chemical-science-pack"):set_fields{prerequisites = {}}
+TECHNOLOGY("military-science-pack"):set_fields{prerequisites = {}}
+TECHNOLOGY("production-science-pack"):set_fields{prerequisites = {}}
+TECHNOLOGY("utility-science-pack"):set_fields{prerequisites = {}}
 --TECHNOLOGY('space-science-pack'):set_fields{ prerequisites = { 'rocket-silo' } }
 
 -- Technology icons
@@ -129,21 +131,21 @@ for i = 1, 6 do
         icon = "__core__/graphics/icons/technology/constants/constant-speed.png",
         icon_size = 128,
         scale = 0.5,
-        shift = {50, 50}
+        shift = {50, 50},
     }
     tech:create_icons("__pycoalprocessinggraphics__/graphics/technology/lab.png", speed_icon)
 end
 
 -- Recipe unlocks
 RECIPE("lubricant"):remove_unlock("lubricant")
-RECIPE("explosives"):remove_unlock("explosives"):set_fields {hidden = true}
-RECIPE("battery"):remove_unlock("battery"):set_fields {hidden = true}
+RECIPE("explosives"):remove_unlock("explosives"):set_fields{hidden = true}
+RECIPE("battery"):remove_unlock("battery"):set_fields{hidden = true}
 
 -- Recipe updates
-RECIPE("flying-robot-frame"):remove_ingredient("electronic-circuit"):add_ingredient {type = "item", name = "advanced-circuit", amount = 1}
+RECIPE("flying-robot-frame"):remove_ingredient("electronic-circuit"):add_ingredient{type = "item", name = "advanced-circuit", amount = 1}
 RECIPE("flamethrower-ammo"):replace_ingredient("crude-oil", "light-oil")
-RECIPE("rail"):clear_ingredients():add_ingredient {type = "item", name = "stone", amount = 1}:add_ingredient {type = "item", name = "iron-stick", amount = 2}:add_ingredient {type = "item", name = "treated-wood", amount = 2}:add_ingredient {type = "item", name = "steel-plate", amount = 1}
-RECIPE("landfill"):replace_ingredient("stone", {type = "item", name = "stone", amount = 30}):add_ingredient {type = "item", name = "gravel", amount = 30}:add_ingredient {type = "item", name = "soil", amount = 30}
+RECIPE("rail"):clear_ingredients():add_ingredient{type = "item", name = "stone", amount = 1}:add_ingredient{type = "item", name = "iron-stick", amount = 2}:add_ingredient{type = "item", name = "treated-wood", amount = 2}:add_ingredient{type = "item", name = "steel-plate", amount = 1}
+RECIPE("landfill"):replace_ingredient("stone", {type = "item", name = "stone", amount = 30}):add_ingredient{type = "item", name = "gravel", amount = 30}:add_ingredient{type = "item", name = "soil", amount = 30}
 RECIPE("burner-inserter"):replace_ingredient("iron-plate", {type = "item", name = "iron-plate", amount = 5})
 RECIPE("burner-inserter"):replace_ingredient("iron-gear-wheel", {type = "item", name = "iron-gear-wheel", amount = 2})
 ITEM("rocket-fuel").fuel_categories = {"jerry"}
@@ -174,9 +176,9 @@ RECIPE("artillery-targeting-remote"):remove_unlock("artillery"):add_unlock("arti
 data.raw["gun"]["artillery-wagon-cannon"].attack_parameters.range = 2 * 32
 
 --update cannon and artillery shells to have gunpowder
-RECIPE("cannon-shell"):remove_ingredient("explosives"):add_ingredient {type = "item", name = "gunpowder", amount = 10}
+RECIPE("cannon-shell"):remove_ingredient("explosives"):add_ingredient{type = "item", name = "gunpowder", amount = 10}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "explosive-cannon-shell",
     categories = {"crafting"},
@@ -186,40 +188,40 @@ RECIPE {
         {type = "item", name = "cannon-shell", amount = 1},
         {type = "item", name = "explosives",   amount = 5},
     },
-    results = {{type = "item", name = "explosive-cannon-shell", amount = 1}}
+    results = {{type = "item", name = "explosive-cannon-shell", amount = 1}},
 }
 
 ITEM("productivity-module").effect = {
     productivity = 0.1,
     consumption = 1,
-    speed = -0.25
+    speed = -0.25,
 }
 
 ITEM("productivity-module-2").effect = {
     productivity = 0.2,
     consumption = 2,
-    speed = -0.5
+    speed = -0.5,
 }
 
 ITEM("productivity-module-3").effect = {
     productivity = 0.3,
     consumption = 3,
-    speed = -0.75
+    speed = -0.75,
 }
 
 ITEM("speed-module").effect = {
     speed = 0.4,
-    consumption = 1
+    consumption = 1,
 }
 
 ITEM("speed-module-2").effect = {
     speed = 0.6,
-    consumption = 1.5
+    consumption = 1.5,
 }
 
 ITEM("speed-module-3").effect = {
     speed = 1,
-    consumption = 2
+    consumption = 2,
 }
 
 --[[
@@ -239,19 +241,20 @@ for _, ore in pairs({'iron-ore', 'copper-ore', 'coal', 'stone', 'uranium-ore'}) 
         end)
     end
 end
-]] --
+]]
+--
 
 local rail_ramp = RECIPE("rail-ramp")
 if rail_ramp then
-    rail_ramp:add_ingredient {type = "item", name = "solder", amount = 10}
-    rail_ramp:add_ingredient {type = "item", name = "bolts", amount = 10}
-    rail_ramp:add_ingredient {type = "item", name = "intermetallics", amount = 10}
+    rail_ramp:add_ingredient{type = "item", name = "solder", amount = 10}
+    rail_ramp:add_ingredient{type = "item", name = "bolts", amount = 10}
+    rail_ramp:add_ingredient{type = "item", name = "intermetallics", amount = 10}
 end
 local rail_support = RECIPE("rail-support")
 if rail_support then
-    rail_support:add_ingredient {type = "item", name = "solder", amount = 10}
-    rail_support:add_ingredient {type = "item", name = "bolts", amount = 10}
-    rail_support:add_ingredient {type = "item", name = "intermetallics", amount = 10}
+    rail_support:add_ingredient{type = "item", name = "solder", amount = 10}
+    rail_support:add_ingredient{type = "item", name = "bolts", amount = 10}
+    rail_support:add_ingredient{type = "item", name = "intermetallics", amount = 10}
 end
 
 if data.raw.technology["elevated-rail"] then
@@ -267,12 +270,12 @@ TECHNOLOGY("automated-rail-transportation"):remove_pack("logistic-science-pack")
 
 data.raw.pump.pump.pumping_speed = data.raw.pump.pump.pumping_speed * 10
 
-table.insert(data.raw["technology"]["steam-power"].effects--[[@cast -?]], table.remove(data.raw.technology["circuit-network"].effects--[[@cast -?]], 1))
+table.insert(data.raw["technology"]["steam-power"].effects --[[@cast -?]], table.remove(data.raw.technology["circuit-network"].effects --[[@cast -?]], 1))
 
 RECIPE("engine-unit"):replace_category("advanced-crafting", "crafting")
 
-RECIPE("selector-combinator"):remove_ingredient("advanced-circuit"):add_ingredient {type = "item", name = "electronic-circuit", amount = 5}
-TECHNOLOGY("advanced-combinators").unit--[[@as data.TechnologyUnit]].ingredients = mods.pyalienlife and {
+RECIPE("selector-combinator"):remove_ingredient("advanced-circuit"):add_ingredient{type = "item", name = "electronic-circuit", amount = 5}
+TECHNOLOGY("advanced-combinators").unit --[[@as data.TechnologyUnit]].ingredients = mods.pyalienlife and {
     {"automation-science-pack", 1},
     {"py-science-pack-1",       1},
 } or {
@@ -281,7 +284,7 @@ TECHNOLOGY("advanced-combinators").unit--[[@as data.TechnologyUnit]].ingredients
 }
 TECHNOLOGY("advanced-combinators").prerequisites = {"circuit-network"}
 if mods.pyrawores then
-    RECIPE("selector-combinator"):add_ingredient {type = "item", name = "solder", amount = 5}
+    RECIPE("selector-combinator"):add_ingredient{type = "item", name = "solder", amount = 5}
 end
 
 data.raw.recipe["iron-stick"].enabled = true
@@ -331,17 +334,17 @@ data.raw.technology["electronics"].research_trigger = nil
 data.raw.technology["electronics"].unit = {
     count = 10,
     ingredients = {
-        {"automation-science-pack", 1}
+        {"automation-science-pack", 1},
     },
-    time = 30
+    time = 30,
 }
 
-local cargo_landing_pad = RECIPE("cargo-landing-pad"):remove_ingredient("processing-unit"):add_ingredient {type = "item", name = "advanced-circuit", amount = 100}:remove_ingredient("steel-plate"):add_ingredient {type = "item", name = "steel-plate", amount = 500}
+local cargo_landing_pad = RECIPE("cargo-landing-pad"):remove_ingredient("processing-unit"):add_ingredient{type = "item", name = "advanced-circuit", amount = 100}:remove_ingredient("steel-plate"):add_ingredient{type = "item", name = "steel-plate", amount = 500}
 if mods.pyalienlife then
-    cargo_landing_pad:add_ingredient {type = "item", name = "py-warehouse-buffer", amount = 1}:add_ingredient {type = "item", name = "titanium-plate", amount = 500}
+    cargo_landing_pad:add_ingredient{type = "item", name = "py-warehouse-buffer", amount = 1}:add_ingredient{type = "item", name = "titanium-plate", amount = 500}
 end
 if mods.pyalternativeenergy then
-    cargo_landing_pad:add_ingredient {type = "item", name = "mechanical-parts-02", amount = 2}
+    cargo_landing_pad:add_ingredient{type = "item", name = "mechanical-parts-02", amount = 2}
 end
 
 data.raw.generator["steam-engine"].effectivity = 0.5

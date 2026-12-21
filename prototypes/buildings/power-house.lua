@@ -3,8 +3,8 @@ local pipe_left = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/power-house/north-left.png",
         priority = "low",
         width = 64,
-        height = 64
-    }
+        height = 64,
+    },
 }
 
 local pipe_mid = {
@@ -12,8 +12,8 @@ local pipe_mid = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/power-house/north-mid.png",
         priority = "low",
         width = 64,
-        height = 64
-    }
+        height = 64,
+    },
 }
 
 local pipe_right = {
@@ -21,11 +21,11 @@ local pipe_right = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/power-house/north-right.png",
         priority = "low",
         width = 64,
-        height = 64
-    }
+        height = 64,
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "power-house",
     energy_required = 0.5,
@@ -35,11 +35,11 @@ RECIPE {
         {type = "item", name = "electronic-circuit", amount = 25},
         {type = "item", name = "steel-plate",        amount = 20},
         {type = "item", name = "iron-gear-wheel",    amount = 15},
-        {type = "item", name = "iron-plate",         amount = 30}
+        {type = "item", name = "iron-plate",         amount = 30},
     },
     results = {
-        {type = "item", name = "power-house", amount = 1}
-    }
+        {type = "item", name = "power-house", amount = 1},
+    },
 }:add_unlock("energy-1")
 
 for i = 1, 4 do
@@ -49,7 +49,7 @@ for i = 1, 4 do
     local icon = "__pycoalprocessinggraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -58,10 +58,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "t",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -85,7 +85,7 @@ for i = 1, 4 do
             fuel_inventory_size = 1,
             burnt_inventory_size = 1,
             emissions_per_minute = {
-                pollution = 1
+                pollution = 1,
             },
             smoke =
             {
@@ -98,7 +98,7 @@ for i = 1, 4 do
                     frequency = 90,
                     starting_vertical_speed = 0.03,
                     vertical_speed_slowdown = 1,
-                    starting_frame_deviation = 60
+                    starting_frame_deviation = 60,
                 },
                 {
                     name = "turbine-smoke",
@@ -109,7 +109,7 @@ for i = 1, 4 do
                     frequency = 90,
                     starting_vertical_speed = 0.02,
                     vertical_speed_slowdown = 1,
-                    starting_frame_deviation = 60
+                    starting_frame_deviation = 60,
                 },
             },
         },
@@ -125,7 +125,7 @@ for i = 1, 4 do
                         line_length = 6,
                         animation_speed = 0.7,
                         shift = {0.156, -0.165},
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/power-house/powerhouse-anim-mask.png",
@@ -136,9 +136,9 @@ for i = 1, 4 do
                         animation_speed = 0.7,
                         shift = {0.156, -0.165},
                         allow_reducing_frames = true,
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
-                }
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = true,
@@ -148,35 +148,35 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-2", {-0.1, 1.1}, {-0.00, -0.89}, {0.55, 0.15}, {-0.5, 0.15}, pipe_left),
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-1.0, -3.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {-1.0, -3.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", {0.1, 1.1}, {-0.00, -0.89}, {0.55, 0.15}, {-0.5, 0.15}, pipe_mid),
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {0.0, -3.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {0.0, -3.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
                 pipe_picture = py.pipe_pictures("assembling-machine-2", {-0, 1.1}, {-0.00, -0.89}, {0.55, 0.15}, {-0.5, 0.15}, pipe_right),
-                pipe_connections = {{flow_direction = "input", position = {1.0, -3.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {1.0, -3.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "output",
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
                 pipe_picture = py.pipe_pictures("assembling-machine-2", {-0.1, 1.1}, {-0.00, -0.89}, {0.55, 0.15}, {-0.5, 0.15}, pipe_left),
-                pipe_connections = {{flow_direction = "output", position = {-1.0, 3.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {-1.0, 3.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", {0.1, 1.1}, {-0.00, -0.89}, {0.55, 0.15}, {-0.5, 0.15}, pipe_mid),
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {1.0, 3.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {1.0, 3.0}, direction = defines.direction.south}},
             },
         },
         impact_category = "metal",
@@ -184,12 +184,12 @@ for i = 1, 4 do
             sound = {filename = "__pycoalprocessinggraphics__/sounds/power-house.ogg"},
             idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/power-house.ogg", volume = 0.3},
         },
-    circuit_connector = circuit_connector_definitions["power-house"],
-    circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
+        circuit_connector = circuit_connector_definitions["power-house"],
+        circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     }
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "power-house-mk02",
     energy_required = 0.5,
@@ -203,11 +203,11 @@ RECIPE {
         {type = "item", name = "engine-unit",         amount = 1},
     },
     results = {
-        {type = "item", name = "power-house-mk02", amount = 1}
-    }
+        {type = "item", name = "power-house-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "power-house-mk03",
     energy_required = 0.5,
@@ -220,11 +220,11 @@ RECIPE {
         {type = "item", name = "niobium-plate",        amount = 10},
     },
     results = {
-        {type = "item", name = "power-house-mk03", amount = 1}
-    }
+        {type = "item", name = "power-house-mk03", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "power-house-mk04",
     energy_required = 0.5,
@@ -235,6 +235,6 @@ RECIPE {
         {type = "item", name = "nbfe-alloy",            amount = 10},
     },
     results = {
-        {type = "item", name = "power-house-mk04", amount = 1}
-    }
+        {type = "item", name = "power-house-mk04", amount = 1},
+    },
 }

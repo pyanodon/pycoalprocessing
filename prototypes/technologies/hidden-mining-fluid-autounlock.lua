@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "hidden-mining-fluid-autounlock",
     icon = "__pycoalprocessinggraphics__/graphics/technology/kevlar.png",
@@ -7,11 +7,11 @@ TECHNOLOGY {
     prerequisites = {},
     effects = {{
         type = "mining-with-fluid",
-        modifier = true
+        modifier = true,
     }},
     unit = {
         count = 50,
         ingredients = {},
-        time = 30
-    }
+        time = 30,
+    },
 }

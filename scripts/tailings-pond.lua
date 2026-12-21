@@ -93,15 +93,15 @@ local function set_fluid_level_image(pond)
     end
     local color
     if pond.entity.get_fluid(1) then
-        color = prototypes.fluid[pond.entity.get_fluid(1)--[[@cast -?]].name].base_color
+        color = prototypes.fluid[pond.entity.get_fluid(1) --[[@cast -?]].name].base_color
     end
-    pond.sprite = rendering.draw_sprite {
+    pond.sprite = rendering.draw_sprite{
         sprite = "tailings-pond-sprite-" .. fill_level,
         render_layer = "object",
         target = pond.entity,
         target_offset = {0, -0.5},
         surface = pond.entity.surface,
-        tint = color or nil
+        tint = color or nil,
     }.id
     pond.fill_level = fill_level
 end
@@ -125,7 +125,7 @@ local function scorch_earth(pond)
 
     local surface = entity.surface
     --Vent Gasses
-    fluid = empty_pond_gas(fluid--[[@cast -?]], surface, entity.position)
+    fluid = empty_pond_gas(fluid --[[@cast -?]], surface, entity.position)
     if not fluid or fluid.amount == 0 then -- totally drained
         pond.fluid_per = 0
         entity.clear_fluid(1)
@@ -149,11 +149,11 @@ local function scorch_earth(pond)
             if not is_water then
                 pond.lifetime_pollution_tiles_created = (pond.lifetime_pollution_tiles_created or 0) + 1
                 local x, y = spiral(pond.lifetime_pollution_tiles_created)
-                x = math.floor(x + entity.position.x--[[@as number]]) - 1
-                y = math.floor(y + entity.position.y--[[@as number]]) - 1
+                x = math.floor(x + entity.position.x --[[@as number]]) - 1
+                y = math.floor(y + entity.position.y --[[@as number]]) - 1
                 local next_tile = surface.get_tile(x, y)
                 if not next_tile.valid then
-                    surface.request_to_generate_chunks({x, y})
+                    surface.request_to_generate_chunks{x, y}
                     surface.force_generate_chunk_requests()
                 end
                 if next_tile.name ~= "polluted-ground" then
@@ -162,7 +162,7 @@ local function scorch_earth(pond)
             end
         until amount < threshold_in_units
         -- add fluid consumed to production stats graph
-        entity.force--[[@as LuaForce]].get_fluid_production_statistics(surface).on_flow(fluid.name, amount - fluid.amount)
+        entity.force --[[@as LuaForce]].get_fluid_production_statistics(surface).on_flow(fluid.name, amount - fluid.amount)
         fluid.amount = amount
     end
 
@@ -170,7 +170,7 @@ local function scorch_earth(pond)
     --push the updated fluidbox to the entity.
     if fluid.amount <= 0 then
         entity.clear_fluid(1)
-    elseif fluid.amount ~= entity.get_fluid(1)--[[@cast -?]].amount then
+    elseif fluid.amount ~= entity.get_fluid(1) --[[@cast -?]].amount then
         fluid.amount = fluid.amount * segment_size / tanksize
         entity.set_fluid(1, fluid)
     end
@@ -183,9 +183,9 @@ Pond.events.on_built = function(event)
     entity.direction = defines.direction.north
     local pond = {
         entity = entity,
-        fluid_per = 0
+        fluid_per = 0,
     }
-    set_fluid_level_image(pond--[[@as TailingsPond]])
+    set_fluid_level_image(pond --[[@as TailingsPond]])
     storage.tailings_ponds[entity.unit_number] = pond
 end
 
@@ -207,11 +207,11 @@ Pond.events[154] = function()
         local surface = game.surfaces[surface_index]
         for _, tile in pairs(tiles) do
             if tile.position.x % 4 == 0 and tile.position.y % 4 == 0 then
-                surface.create_entity {
+                surface.create_entity{
                     name = "ninja-tree",
                     position = tile.position,
                     force = "neutral",
-                    create_build_effect_smoke = false
+                    create_build_effect_smoke = false,
                 }
             end
         end
@@ -229,12 +229,12 @@ Pond.events.on_entity_died = function(event)
         local position = entity.position
         local radius = 4
         -- Find any nearby ninja trees and burn them
-        local _, fire = next(surface.find_entities_filtered {position = position, type = {"fire"}})
+        local _, fire = next(surface.find_entities_filtered{position = position, type = {"fire"}})
         if fire and fire.valid then
-            for i, tree in pairs(surface.find_entities_filtered {position = position, name = "ninja-tree", radius = radius}) do
+            for i, tree in pairs(surface.find_entities_filtered{position = position, name = "ninja-tree", radius = radius}) do
                 -- 80% chance
                 if tree ~= entity and math.random(1, 100) < 80 then
-                    surface.create_entity {name = fire.name, position = tree.position}
+                    surface.create_entity{name = fire.name, position = tree.position}
                 end
             end
         end

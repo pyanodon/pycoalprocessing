@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "co2-absorber",
     energy_required = 0.5,
@@ -8,14 +8,14 @@ RECIPE {
         {type = "item", name = "advanced-circuit", amount = 30},
         {type = "item", name = "steel-plate",      amount = 50},
         {type = "item", name = "carbon-filter",    amount = 2},
-        {type = "item", name = "nexelit-plate",    amount = 50}
+        {type = "item", name = "nexelit-plate",    amount = 50},
     },
     results = {
-        {type = "item", name = "co2-absorber", amount = 1}
-    }
+        {type = "item", name = "co2-absorber", amount = 1},
+    },
 }:add_unlock("filtration-mk02")
 
-ITEM {
+ITEM{
     type = "item",
     name = "co2-absorber",
     icon = "__pycoalprocessinggraphics__/graphics/icons/co2-absorber.png",
@@ -24,10 +24,10 @@ ITEM {
     subgroup = "coal-processing",
     order = "d",
     place_result = "co2-absorber",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "furnace",
     name = "co2-absorber",
     icon = "__pycoalprocessinggraphics__/graphics/icons/co2-absorber.png",
@@ -50,7 +50,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = -30
+            pollution = -30,
         },
     },
     energy_usage = "200kW",
@@ -62,7 +62,7 @@ ENTITY {
             frame_count = 31,
             line_length = 7,
             animation_speed = 0.5,
-            shift = {0.83, -0.869}
+            shift = {0.83, -0.869},
         },
     },
     impact_category = "metal",

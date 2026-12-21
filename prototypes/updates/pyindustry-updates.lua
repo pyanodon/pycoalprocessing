@@ -1,4 +1,4 @@
-ITEM {
+ITEM{
     name = "py-logo-15tiles",
     type = "item",
     stack_size = 10,
@@ -7,10 +7,10 @@ ITEM {
     place_result = "py-logo-15tiles",
     flags = {},
     subgroup = "py-walls",
-    order = "zz"
+    order = "zz",
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-logo-15tiles",
     energy_required = 0.5,
@@ -21,10 +21,10 @@ RECIPE {
     },
     categories = {"crafting-with-fluid"},
     results = {
-        {type = "item", name = "py-logo-15tiles", amount = 1}
-    }
-}:add_unlock("py-asphalt-mk03"):add_ingredient {type = "fluid", name = "flue-gas", amount = 200}:add_ingredient {type = "item", name = "small-parts-01", amount = 10}
+        {type = "item", name = "py-logo-15tiles", amount = 1},
+    },
+}:add_unlock("py-asphalt-mk03"):add_ingredient{type = "fluid", name = "flue-gas", amount = 200}:add_ingredient{type = "item", name = "small-parts-01", amount = 10}
 
-data.raw["container"]["py-logo-15tiles"].minable--[[@cast -?]].result = "py-logo-15tiles"
+data.raw["container"]["py-logo-15tiles"].minable --[[@cast -?]].result = "py-logo-15tiles"
 RECIPE("niobium-pipe"):remove_unlock("py-storage-tanks"):add_unlock("niobium")
 RECIPE("niobium-pipe-to-ground"):remove_unlock("py-storage-tanks"):add_unlock("niobium")

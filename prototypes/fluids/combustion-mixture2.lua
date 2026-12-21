@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "combustion-mixture2",
     categories = {"combustion"},
@@ -8,16 +8,16 @@ RECIPE {
         {type = "fluid", name = "refsyngas", amount = 100},
         {type = "fluid", name = "water",     amount = 500},
         {type = "fluid", name = "light-oil", amount = 50},
-        {type = "item",  name = "nichrome",  amount = 10}
+        {type = "item",  name = "nichrome",  amount = 10},
     },
     results = {
         {type = "fluid", name = "combustion-mixture2", amount = 200},
-        {type = "fluid", name = "water",               amount = 500, temperature = 100}
+        {type = "fluid", name = "water",               amount = 500, temperature = 100},
     },
-    main_product = "combustion-mixture2"
+    main_product = "combustion-mixture2",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "combustion-mixture2",
     icon = "__pycoalprocessinggraphics__/graphics/icons/combustion-mixture2.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-syngas",
-    order = "z-[combustion-mixture2]"
+    order = "z-[combustion-mixture2]",
 }

@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "artillery-2",
     icon_size = 256,
@@ -12,10 +12,10 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
-            {"military-science-pack",   1}
+            {"military-science-pack",   1},
         },
         time = 30,
-        count = 2000
+        count = 2000,
     },
-    order = "d-e-f"
+    order = "d-e-f",
 }

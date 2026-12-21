@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tpa",
     categories = {"rectisol"},
@@ -7,14 +7,14 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "aromatics", amount = 100},
         {type = "fluid", name = "steam",     amount = 600},
-        {type = "item",  name = "nichrome",  amount = 2}
+        {type = "item",  name = "nichrome",  amount = 2},
     },
     results = {
-        {type = "fluid", name = "tpa", amount = 50}
-    }
+        {type = "fluid", name = "tpa", amount = 50},
+    },
 }:add_unlock("kevlar")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "tpa",
     icon = "__pycoalprocessinggraphics__/graphics/icons/tpa.png",
@@ -25,5 +25,5 @@ FLUID {
     flow_color = {r = 1, g = 1, b = 1},
     max_temperature = 100,
     subgroup = "py-syngas",
-    order = "z-[tpa]"
+    order = "z-[tpa]",
 }

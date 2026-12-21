@@ -7,7 +7,7 @@ local pipe_pictures =
                 priority = "low",
                 width = 30,
                 height = 44,
-                shift = shift_north
+                shift = shift_north,
             }
         else
             north = py.empty_image()
@@ -18,7 +18,7 @@ local pipe_pictures =
                 priority = "extra-high",
                 width = 44,
                 height = 31,
-                shift = shift_south
+                shift = shift_south,
             }
         else
             south = py.empty_image()
@@ -29,7 +29,7 @@ local pipe_pictures =
                 priority = "extra-high",
                 width = 19,
                 height = 37,
-                shift = shift_west
+                shift = shift_west,
             }
         else
             west = py.empty_image()
@@ -40,7 +40,7 @@ local pipe_pictures =
                 priority = "extra-high",
                 width = 20,
                 height = 38,
-                shift = shift_east
+                shift = shift_east,
             }
         else
             east = py.empty_image()
@@ -48,7 +48,7 @@ local pipe_pictures =
         return {north = north, south = south, west = west, east = east}
     end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gasturbinemk03",
     energy_required = 0.5,
@@ -58,14 +58,14 @@ RECIPE {
         {type = "item", name = "pipe",            amount = 20},
         {type = "item", name = "nexelit-plate",   amount = 50},
         {type = "item", name = "iron-plate",      amount = 70},
-        {type = "item", name = "gasturbinemk02",  amount = 2}
+        {type = "item", name = "gasturbinemk02",  amount = 2},
     },
     results = {
-        {type = "item", name = "gasturbinemk03", amount = 1}
-    }
+        {type = "item", name = "gasturbinemk03", amount = 1},
+    },
 }:add_unlock("energy-3")
 
-ITEM {
+ITEM{
     type = "item",
     name = "gasturbinemk03",
     icon = "__pycoalprocessinggraphics__/graphics/icons/gas-turbinemk03.png",
@@ -74,10 +74,10 @@ ITEM {
     subgroup = "py-power",
     order = "a-d[gasturbinemk03]",
     place_result = "gasturbinemk03",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "generator",
     name = "gasturbinemk03",
     icon = "__pycoalprocessinggraphics__/graphics/icons/gas-turbinemk03.png",
@@ -94,8 +94,8 @@ ENTITY {
     resistances = {
         {
             type = "fire",
-            percent = 70
-        }
+            percent = 70,
+        },
     },
     collision_box = {{-4.4, -4.4}, {4.4, 4.4}},
     selection_box = {{-4.5, -4.5}, {4.5, 4.5}},
@@ -107,14 +107,14 @@ ENTITY {
         production_type = "input-output",
         pipe_connections = {
             {flow_direction = "input-output", position = {4.0, 0.0},  direction = defines.direction.east},
-            {flow_direction = "input-output", position = {-4.0, 0.0}, direction = defines.direction.west}
-        }
+            {flow_direction = "input-output", position = {-4.0, 0.0}, direction = defines.direction.west},
+        },
     },
     energy_source = {
         type = "electric",
         usage_priority = "secondary-output",
         emissions_per_minute = {
-            pollution = 1
+            pollution = 1,
         },
     },
     two_direction_only = true,
@@ -128,8 +128,8 @@ ENTITY {
                 frame_count = 31,
                 animation_speed = 1 / 3,
                 line_length = 7,
-                shift = {0.0, -0.82}
-            }
+                shift = {0.0, -0.82},
+            },
         },
         east = {
             animation = {
@@ -139,9 +139,9 @@ ENTITY {
                 frame_count = 31,
                 animation_speed = 1 / 3,
                 line_length = 7,
-                shift = {-0.05, -0.84}
-            }
-        }
+                shift = {-0.05, -0.84},
+            },
+        },
     },
     smoke = {
         {
@@ -151,14 +151,14 @@ ENTITY {
             frequency = 5 / 16,
             starting_vertical_speed = 0.08,
             vertical_speed_slowdown = 1,
-            starting_frame_deviation = 60
-        }
+            starting_frame_deviation = 60,
+        },
     },
     perceived_performance = {minimum = 0.1},
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pycoalprocessinggraphics__/sounds/gasturbinemk03.ogg"},
         idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/gasturbinemk03.ogg", volume = 0.3},
-        activity_to_speed_modifiers = {multiplier = 0.3}
-    }
+        activity_to_speed_modifiers = {multiplier = 0.3},
+    },
 }

@@ -10,7 +10,7 @@ local mod_gui = require "mod-gui"
 function Wiki.create_pywiki_button(player)
     local flow = mod_gui.get_button_flow(player)
     if flow.py_open_wiki then return end
-    local button = flow.add {type = "sprite-button", name = "py_open_wiki", sprite = "pywiki"}
+    local button = flow.add{type = "sprite-button", name = "py_open_wiki", sprite = "pywiki"}
     button.tooltip = {"", "[font=default-bold][color=255, 230, 192]", {"pywiki.button-tooltip"}, "[/color][/font]"}
     if script.active_mods.pyalienlife then
         button.tooltip = {"", button.tooltip, "\n", {"pywiki.button-tooltip-alienlife-shortcuts"}}
@@ -47,7 +47,7 @@ function Wiki.open_wiki(player)
     local empty_widgets = {}
 
     player.opened = nil
-    local pywiki = player.gui.screen.add {type = "frame", name = "pywiki", direction = "vertical", style = "invisible_frame"}
+    local pywiki = player.gui.screen.add{type = "frame", name = "pywiki", direction = "vertical", style = "invisible_frame"}
     player.opened = pywiki
     if not pywiki.valid then
         game.print("ERROR: The pY codex failed to open."); return
@@ -60,30 +60,30 @@ function Wiki.open_wiki(player)
     pywiki.style.natural_width = 65535
     pywiki.style.natural_height = 65535
 
-    local main_frame = pywiki.add {type = "frame", name = "pywiki", direction = "vertical"}
+    local main_frame = pywiki.add{type = "frame", name = "pywiki", direction = "vertical"}
 
     for _, widget in pairs(empty_widgets) do
         widget.style.size = 24
         widget.ignored_by_interaction = true
     end
 
-    local caption_flow = main_frame.add {type = "flow", direction = "horizontal", name = "caption_flow"}
+    local caption_flow = main_frame.add{type = "flow", direction = "horizontal", name = "caption_flow"}
     caption_flow.style.vertical_align = "center"
     caption_flow.style.horizontal_spacing = 10
-    caption_flow.add {type = "sprite", sprite = "pywiki-alt", resize_to_sprite = false}.style.size = {32, 32}
-    caption_flow.add {name = "title", type = "label", caption = {"pywiki-sections.title"}, style = "frame_title", ignored_by_interaction = true}
-    local caption_spacing = caption_flow.add {type = "empty-widget", style = "draggable_space_header", ignored_by_interaction = true}
+    caption_flow.add{type = "sprite", sprite = "pywiki-alt", resize_to_sprite = false}.style.size = {32, 32}
+    caption_flow.add{name = "title", type = "label", caption = {"pywiki-sections.title"}, style = "frame_title", ignored_by_interaction = true}
+    local caption_spacing = caption_flow.add{type = "empty-widget", style = "draggable_space_header", ignored_by_interaction = true}
     caption_spacing.style.height = 24
     caption_spacing.style.right_margin = 4
     caption_spacing.style.horizontally_stretchable = true
-    local py_wiki_search = caption_flow.add {name = "py_wiki_search", type = "textfield", style = "titlebar_search_textfield", clear_and_focus_on_right_click = true}
+    local py_wiki_search = caption_flow.add{name = "py_wiki_search", type = "textfield", style = "titlebar_search_textfield", clear_and_focus_on_right_click = true}
     py_wiki_search.style.right_margin = -5
     py_wiki_search.style.width = 200
     py_wiki_search.visible = false
-    caption_flow.add {name = "py_wiki_search_button", type = "sprite-button", style = "frame_action_button_always_on", sprite = "utility/search_icon"}.visible = false
-    caption_flow.add {name = "py_close_wiki", type = "sprite-button", style = "frame_action_button", sprite = "utility/close", hovered_sprite = "utility/close_black", clicked_sprite = "utility/close_black"}
+    caption_flow.add{name = "py_wiki_search_button", type = "sprite-button", style = "frame_action_button_always_on", sprite = "utility/search_icon"}.visible = false
+    caption_flow.add{name = "py_close_wiki", type = "sprite-button", style = "frame_action_button", sprite = "utility/close", hovered_sprite = "utility/close_black", clicked_sprite = "utility/close_black"}
 
-    local content_flow = main_frame.add {type = "flow", name = "content_flow", direction = "horizontal"}
+    local content_flow = main_frame.add{type = "flow", name = "content_flow", direction = "horizontal"}
     content_flow.style.horizontal_spacing = 8
 
     local items = {}
@@ -101,13 +101,13 @@ function Wiki.open_wiki(player)
             contents[#contents + 1] = page
         end
     end
-    local pages = content_flow.add {type = "list-box", items = items, name = "py_pages_list"}
+    local pages = content_flow.add{type = "list-box", items = items, name = "py_pages_list"}
     pages.style.vertically_stretchable = true
     pages.style.width = 240
     pages.tags = {contents = contents}
 
-    local page_frame = content_flow.add {type = "frame", name = "page_frame", direction = "vertical", style = "inside_deep_frame"}
-    local scroll_pane = page_frame.add {type = "scroll-pane", name = "scroll_pane", horizontal_scroll_policy = "never", vertical_scroll_policy = "auto-and-reserve-space", style = "text_holding_scroll_pane"}
+    local page_frame = content_flow.add{type = "frame", name = "page_frame", direction = "vertical", style = "inside_deep_frame"}
+    local scroll_pane = page_frame.add{type = "scroll-pane", name = "scroll_pane", horizontal_scroll_policy = "never", vertical_scroll_policy = "auto-and-reserve-space", style = "text_holding_scroll_pane"}
     scroll_pane.style.horizontally_stretchable = true
     scroll_pane.style.vertically_stretchable = true
 
@@ -120,9 +120,9 @@ function Wiki.close_wiki(player)
 
     local pages = Wiki.get_pages(player)
     if pages then
-        local page_data = pages.tags.contents[pages.selected_index]--[[@as table]]
+        local page_data = pages.tags.contents[pages.selected_index] --[[@as table]]
         if page_data and page_data.on_closed then
-            local on_closed = page_data.on_closed--[[@as table]]
+            local on_closed = page_data.on_closed --[[@as table]]
             ---@diagnostic disable-next-line: param-type-mismatch
             remote.call(on_closed[1], on_closed[2], nil, player)
         end
@@ -180,10 +180,10 @@ function Wiki.add_page(args)
 end
 
 function Wiki.add_section(name)
-    Wiki.add_page {
+    Wiki.add_page{
         pages = {},
         name = name,
-        is_section = true
+        is_section = true,
     }
 end
 
@@ -231,7 +231,7 @@ function Wiki.open_page(player, index)
     main_frame.caption_flow.py_wiki_search_button.visible = visible
 
     if page_data.text_only then
-        local label = contents.add {type = "label", caption = {"pywiki-descriptions." .. page_data.name}, style = "label_with_left_padding", ignored_by_interaction = false}
+        local label = contents.add{type = "label", caption = {"pywiki-descriptions." .. page_data.name}, style = "label_with_left_padding", ignored_by_interaction = false}
         label.style.single_line = false
         label.style.rich_text_setting = page_data.rich_text_setting or defines.rich_text_setting.highlight
     elseif page_data.remote then
@@ -271,5 +271,5 @@ remote.add_interface("pywiki", {
     get_pages = Wiki.get_pages,
     get_page_contents = Wiki.get_page_contents,
     get_page_title = Wiki.get_page_title,
-    get_page_searchbar = Wiki.get_page_searchbar
+    get_page_searchbar = Wiki.get_page_searchbar,
 })

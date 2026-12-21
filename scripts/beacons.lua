@@ -57,14 +57,14 @@ local blacklist = {
 remote.add_interface("py_beacons", {
     ---Adds the entity to the blacklist of buildings ignored by beacon overloading. Blacklist checking ignores '-mk0x'
     ---@param entity data.EntityID
-    add_to_blacklist = function (entity)
+    add_to_blacklist = function(entity)
         blacklist[entity] = true
     end,
     ---Removes the entity from the blacklist of buildings ignored by beacon overloading. Blacklist checking ignores '-mk0x'
     ---@param entity data.EntityID
-    remove_from_blacklist = function (entity)
+    remove_from_blacklist = function(entity)
         blacklist[entity] = nil
-    end
+    end,
 })
 
 local our_beacons = {}
@@ -96,16 +96,16 @@ local function disable_entity(entity)
     entity.disabled_by_script = true
     entity.custom_status = {
         diode = defines.entity_status_diode.red,
-        label = {"entity-status.beacon-interference"}
+        label = {"entity-status.beacon-interference"},
     }
     local unit_number = entity.unit_number
     if storage.beacon_interference_alerts[unit_number] then return end
     storage.beacon_interference_alerts[unit_number] = py.generate_alert(
-      entity,
-      {type = "virtual", name = "beacon-interference"},
-      "beacon-interference",
-      {"entity-status.beacon-interference"},
-      true
+        entity,
+        {type = "virtual", name = "beacon-interference"},
+        "beacon-interference",
+        {"entity-status.beacon-interference"},
+        true
     )
 end
 
@@ -156,7 +156,7 @@ local function change_frequency(entity, new_beacon_name, player_index)
     if entity.type == "entity-ghost" then
         if entity.ghost_name == new_beacon_name then return entity end
         -- Replace entity
-        local new_entity = entity.surface.create_entity {
+        local new_entity = entity.surface.create_entity{
             name = entity.type,
             inner_name = new_beacon_name,
             position = entity.position,
@@ -176,7 +176,7 @@ local function change_frequency(entity, new_beacon_name, player_index)
         local player = player_index and game.get_player(player_index)
         -- local index, action = py.find_latest_undo_action(player_index, entity, "built-entity")
         -- Replace entity
-        local new_entity = entity.surface.create_entity {
+        local new_entity = entity.surface.create_entity{
             name = new_beacon_name,
             position = entity.position,
             quality = entity.quality,
@@ -185,7 +185,7 @@ local function change_frequency(entity, new_beacon_name, player_index)
             -- undo_index = index,
             fast_replace = true,
             spill = false,
-            create_build_effect_smoke = false
+            create_build_effect_smoke = false,
         }
         -- entity.destroy()
         -- if action then
@@ -193,7 +193,7 @@ local function change_frequency(entity, new_beacon_name, player_index)
         --     player.undo_redo_stack.remove_undo_action(index, action) -- remove old action from queue
         -- end
         -- Get new effect receivers
-        for _, receiver in pairs(new_entity--[[@cast -?]].get_beacon_effect_receivers()) do
+        for _, receiver in pairs(new_entity --[[@cast -?]].get_beacon_effect_receivers()) do
             receivers[receiver.unit_number] = receiver
         end
         -- Check all receivers
@@ -203,7 +203,7 @@ local function change_frequency(entity, new_beacon_name, player_index)
             alert = alert or result
         end
         if player and alert then
-            player.play_sound{path="utility/alert_destroyed"}
+            player.play_sound{path = "utility/alert_destroyed"}
         end
         if remote.interfaces["cryogenic-distillation"] then
             remote.call("cryogenic-distillation", "am_fm_beacon_settings_changed", new_entity)
@@ -218,7 +218,7 @@ local beacon_ghosts = {}
 -- If a pipette is placed on top of a ghost, the AM/FM setting is lost without script intervention
 Beacons.events.on_pre_build = function(event)
     if event.build_mode ~= defines.build_mode.normal then return end
-    local surface = game.get_player(event.player_index)--[[@cast -?]].surface
+    local surface = game.get_player(event.player_index) --[[@cast -?]].surface
     local colliding_ghost = surface.find_entity("entity-ghost", event.position)
     beacon_ghosts[event.player_index] = colliding_ghost and our_beacons[colliding_ghost.ghost_name] and colliding_ghost.ghost_name or nil
 end
@@ -230,7 +230,7 @@ Beacons.events.on_built = function(event)
     if not entity.valid then return end
     local alert
     if entity.type == "beacon" then
-      if not our_beacons[entity.name] then return end
+        if not our_beacons[entity.name] then return end
         -- If the ghost doesn't match the placed entity, then fix it
         if ghost_name and entity.name ~= ghost_name then
             change_frequency(entity, ghost_name, event.player_index)
@@ -244,7 +244,7 @@ Beacons.events.on_built = function(event)
         alert = beacon_check(entity)
     end
     if event.player_index and alert then
-        game.get_player(event.player_index)--[[@cast -?]].play_sound{path="utility/alert_destroyed"}
+        game.get_player(event.player_index) --[[@cast -?]].play_sound{path = "utility/alert_destroyed"}
     end
 end
 
@@ -290,28 +290,28 @@ Beacons.events.on_gui_opened = function(event)
     end
 
     if not our_beacons[name] then return end
-    local dial = player.gui.relative.add {
+    local dial = player.gui.relative.add{
         type = "frame",
         name = "Dials",
         anchor = {
             gui = defines.relative_gui_type.beacon_gui,
-            position = defines.relative_gui_position.right
+            position = defines.relative_gui_position.right,
         },
         direction = "vertical",
-        caption = "Beacon Dials"
+        caption = "Beacon Dials",
     }
-    local AM = dial.add {type = "flow", name = "AM_flow"}
+    local AM = dial.add{type = "flow", name = "AM_flow"}
     AM.style.vertical_align = "center"
-    AM.add {type = "label", name = "AM_label", caption = { "beacon-modifier.am" }}
-    AM.add {
+    AM.add{type = "label", name = "AM_label", caption = {"beacon-modifier.am"}}
+    AM.add{
         type = "slider",
         name = "AM",
         minimum_value = 1,
         maximum_value = 5,
         value = name:match("%d+"),
-        discrete_slider = true
+        discrete_slider = true,
     }
-    AM.add {
+    AM.add{
         type = "textfield",
         name = "AM_slider_num",
         text = name:match("%d+"),
@@ -319,25 +319,25 @@ Beacons.events.on_gui_opened = function(event)
         lose_focus_on_confirm = true,
     }.style.maximal_width = 50
 
-    local FM = dial.add {type = "flow", name = "FM_flow"}
+    local FM = dial.add{type = "flow", name = "FM_flow"}
     FM.style.vertical_align = "center"
-    FM.add {type = "label", name = "FM_label", caption = { "beacon-modifier.fm" }}
-    FM.add {
+    FM.add{type = "label", name = "FM_label", caption = {"beacon-modifier.fm"}}
+    FM.add{
         type = "slider",
         name = "FM",
         minimum_value = 1,
         maximum_value = 5,
         value = name:match("%d+$"),
-        discrete_slider = true
+        discrete_slider = true,
     }
-    FM.add {
+    FM.add{
         type = "textfield",
         name = "FM_slider_num",
         text = name:match("%d+$"),
         numeric = true,
         lose_focus_on_confirm = true,
     }.style.maximal_width = 50
-    dial.add {type = "button", name = "py_beacon_confirm", caption = "CONFIRM"}
+    dial.add{type = "button", name = "py_beacon_confirm", caption = "CONFIRM"}
 end
 
 gui_events[defines.events.on_gui_value_changed]["AM"] = function(event)

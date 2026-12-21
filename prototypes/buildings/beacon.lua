@@ -16,7 +16,7 @@ local graphics_set = {
                 line_length = 1,
                 shift = util.by_pixel(-0, -0),
                 --scale = 1.25
-            }
+            },
         },
         {
             animation = {
@@ -28,8 +28,8 @@ local graphics_set = {
                 line_length = 10,
                 animation_speed = 0.25,
                 shift = util.by_pixel(-0, -32),
-                allow_reducing_frames = true
-            }
+                allow_reducing_frames = true,
+            },
         },
         {
             animation = {
@@ -41,8 +41,8 @@ local graphics_set = {
                 line_length = 10,
                 animation_speed = 0.25,
                 shift = util.by_pixel(-0, -32),
-                allow_reducing_frames = true
-            }
+                allow_reducing_frames = true,
+            },
         },
         {
             animation = {
@@ -55,9 +55,9 @@ local graphics_set = {
                 animation_speed = 0.25,
                 draw_as_glow = true,
                 shift = util.by_pixel(-0, -32),
-                allow_reducing_frames = true
+                allow_reducing_frames = true,
             },
-            apply_tint = true
+            apply_tint = true,
         },
         {
             animation = {
@@ -69,8 +69,8 @@ local graphics_set = {
                 line_length = 10,
                 animation_speed = 0.25,
                 shift = util.by_pixel(-0, -224),
-                allow_reducing_frames = true
-            }
+                allow_reducing_frames = true,
+            },
         },
         {
             animation = {
@@ -82,8 +82,8 @@ local graphics_set = {
                 line_length = 10,
                 animation_speed = 0.25,
                 shift = util.by_pixel(-0, -224),
-                allow_reducing_frames = true
-            }
+                allow_reducing_frames = true,
+            },
         },
         {
             animation = {
@@ -96,9 +96,9 @@ local graphics_set = {
                 draw_as_glow = true,
                 animation_speed = 0.25,
                 shift = util.by_pixel(-0, -224),
-                allow_reducing_frames = true
+                allow_reducing_frames = true,
             },
-            apply_tint = true
+            apply_tint = true,
         },
         {
             animation = {
@@ -111,10 +111,10 @@ local graphics_set = {
                 animation_speed = 0.25,
                 shift = util.by_pixel(48, -32),
                 allow_reducing_frames = true,
-                draw_as_shadow = true
-            }
+                draw_as_shadow = true,
+            },
         },
-    }
+    },
 }
 
 -- List the names before-hand so we have the list for additional_pastable_entities
@@ -122,8 +122,8 @@ local beacon_names = {}
 local beacon_settings = {}
 for am = 5, 1, -1 do
     for fm = 5, 1, -1 do
-        beacon_names[#beacon_names+1] = "beacon-AM" .. am .. "-FM" .. fm
-        beacon_settings[#beacon_settings+1] = {am = am, fm = fm}
+        beacon_names[#beacon_names + 1] = "beacon-AM" .. am .. "-FM" .. fm
+        beacon_settings[#beacon_settings + 1] = {am = am, fm = fm}
     end
 end
 
@@ -133,7 +133,7 @@ for i, setting in pairs(beacon_settings) do
     beacon.name = beacon_names[i]
     beacon.distribution_effectivity = settings.startup["future-beacons"].value and (0.2 * am * fm) or (0.5 * am * fm)
     beacon.energy_usage = 1000 * am * (fm ^ 3) .. "kW"
-    beacon.supply_area_distance = 64 - 16 * (am - 1)--[[@as int]]
+    beacon.supply_area_distance = 64 - 16 * (am - 1) --[[@as int]]
     if beacon.supply_area_distance < 2 then beacon.supply_area_distance = 2 end
     beacon.placeable_by = {item = "beacon", count = 1}
     beacon.localised_name = {"entity-name.new-beacon", tostring(am), tostring(fm)}
@@ -150,10 +150,10 @@ for i, setting in pairs(beacon_settings) do
     beacon.additional_pastable_entities = beacon_names
     beacon.icons = {
         {icon = "__pycoalprocessinggraphics__/graphics/icons/beacon.png"},
-        {icon = "__pypostprocessing__/graphics/icons/" .. am .. ".png", scale = 0.25, shift = {-12, -9}, floating = true},
-        {icon = "__pypostprocessing__/graphics/icons/" .. fm .. ".png", scale = 0.25, shift = {0, -9}, floating = true}
+        {icon = "__pypostprocessing__/graphics/icons/" .. am .. ".png",  scale = 0.25, shift = {-12, -9}, floating = true},
+        {icon = "__pypostprocessing__/graphics/icons/" .. fm .. ".png",  scale = 0.25, shift = {0, -9},   floating = true},
     }
-    data:extend {beacon}
+    data:extend{beacon}
 end
 
 data.raw.item.beacon.place_result = "beacon-AM1-FM1"
@@ -162,8 +162,8 @@ data.raw.item.beacon.icon_size = 64
 data.raw.item.beacon.stack_size = 20
 data.raw.beacon.beacon.subgroup = data.raw.item.beacon.subgroup
 
-data.raw.module["speed-module"].beacon_tint--[[@cast -?]].primary = {0, 0.65, 1}
-data.raw.module["speed-module-2"].beacon_tint--[[@cast -?]].primary = {0, 0.65, 1}
-data.raw.module["speed-module-3"].beacon_tint--[[@cast -?]].primary = {0, 0.65, 1}
+data.raw.module["speed-module"].beacon_tint --[[@cast -?]].primary = {0, 0.65, 1}
+data.raw.module["speed-module-2"].beacon_tint --[[@cast -?]].primary = {0, 0.65, 1}
+data.raw.module["speed-module-3"].beacon_tint --[[@cast -?]].primary = {0, 0.65, 1}
 
 TECHNOLOGY("effect-transmission"):add_prereq("diet-beacon")

@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "cooling-tower-2",
     icon = "__pycoalprocessinggraphics__/graphics/technology/cooling-towermk02.png",
@@ -11,8 +11,8 @@ TECHNOLOGY {
         count = 20,
         ingredients = {
             {"automation-science-pack", 2},
-            {"logistic-science-pack",   1}
+            {"logistic-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

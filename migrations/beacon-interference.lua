@@ -12,11 +12,11 @@ for _, surface in pairs(game.surfaces) do
             local rendering_object = rendering.get_object_by_id(id)
             rendering_object.destroy()
             storage.beacon_interference_alerts[entity.unit_number] = py.generate_alert(
-              entity,
-              {type = "virtual", name = "beacon-interference"},
-              "beacon-interference",
-              {"entity-status.beacon-interference"},
-              true
+                entity,
+                {type = "virtual", name = "beacon-interference"},
+                "beacon-interference",
+                {"entity-status.beacon-interference"},
+                true
             )
         end
     end

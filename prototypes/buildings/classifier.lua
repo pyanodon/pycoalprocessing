@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "classifier",
     energy_required = 0.5,
@@ -8,11 +8,11 @@ RECIPE {
         {type = "item", name = "electronic-circuit", amount = 10},
         {type = "item", name = "transport-belt",     amount = 30},
         {type = "item", name = "iron-plate",         amount = 20},
-        {type = "item", name = "iron-gear-wheel",    amount = 50}
+        {type = "item", name = "iron-gear-wheel",    amount = 50},
     },
     results = {
-        {type = "item", name = "classifier", amount = 1}
-    }
+        {type = "item", name = "classifier", amount = 1},
+    },
 }:add_unlock("separation")
 
 for i = 1, 4 do
@@ -22,7 +22,7 @@ for i = 1, 4 do
     local icon = "__pycoalprocessinggraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -31,10 +31,10 @@ for i = 1, 4 do
         subgroup = "py-cp-buildings-mk0" .. i,
         order = "f",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -56,7 +56,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 1
+                pollution = 1,
             },
         },
         energy_usage = (i * 750) .. "kW",
@@ -72,7 +72,7 @@ for i = 1, 4 do
                         line_length = 8,
                         animation_speed = 0.6,
                         shift = {0.495, -0.48},
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pycoalprocessinggraphics__/graphics/entity/classifier/classifier-mask.png",
@@ -85,7 +85,7 @@ for i = 1, 4 do
                         allow_reducing_frames = true,
                         tint = py.tints[i],
                     },
-                }
+                },
             },
         },
         impact_category = "metal",
@@ -104,11 +104,11 @@ for i = 1, 4 do
         legacy.name = name .. "-legacy"
         legacy.hidden = true
         legacy.localised_name = {"", {"entity-name." .. name}, " (Legacy)"}
-        data:extend {legacy}
+        data:extend{legacy}
     end
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "classifier-mk02",
     energy_required = 0.5,
@@ -122,11 +122,11 @@ RECIPE {
         {type = "item", name = "steel-plate",         amount = 15},
     },
     results = {
-        {type = "item", name = "classifier-mk02", amount = 1}
-    }
+        {type = "item", name = "classifier-mk02", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "classifier-mk03",
     energy_required = 0.5,
@@ -140,11 +140,11 @@ RECIPE {
         {type = "item", name = "niobium-plate",          amount = 10},
     },
     results = {
-        {type = "item", name = "classifier-mk03", amount = 1}
-    }
+        {type = "item", name = "classifier-mk03", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "classifier-mk04",
     energy_required = 0.5,
@@ -155,6 +155,6 @@ RECIPE {
         {type = "item", name = "nbfe-alloy",            amount = 10},
     },
     results = {
-        {type = "item", name = "classifier-mk04", amount = 1}
-    }
+        {type = "item", name = "classifier-mk04", amount = 1},
+    },
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "niobium-complex",
     categories = {"chemistry"},
@@ -7,16 +7,16 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "organic-solvent",     amount = 50},
         {type = "fluid", name = "water",               amount = 100},
-        {type = "item",  name = "niobium-concentrate", amount = 10}
+        {type = "item",  name = "niobium-concentrate", amount = 10},
     },
     results = {
-        {type = "fluid", name = "niobium-complex", amount = 100}
+        {type = "fluid", name = "niobium-complex", amount = 100},
     },
     subgroup = "py-fluids",
-    order = "c"
+    order = "c",
 }:add_unlock("niobium")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "niobium-complex",
     icon = "__pycoalprocessinggraphics__/graphics/icons/niobium-complex.png",
@@ -28,5 +28,5 @@ FLUID {
     flow_color = {r = 1, g = 1, b = 1},
     max_temperature = 100,
     subgroup = "py-fluids",
-    order = "z-[niobium-complex]"
+    order = "z-[niobium-complex]",
 }

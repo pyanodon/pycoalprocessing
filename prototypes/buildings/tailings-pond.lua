@@ -1,18 +1,18 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tailings-pond",
     enabled = true,
     ingredients = {
         {type = "item", name = "pipe",        amount = 10},
         {type = "item", name = "iron-plate",  amount = 10},
-        {type = "item", name = "stone-brick", amount = 100}
+        {type = "item", name = "stone-brick", amount = 100},
     },
     results = {
-        {type = "item", name = "tailings-pond", amount = 1}
-    }
+        {type = "item", name = "tailings-pond", amount = 1},
+    },
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "tailings-pond",
     icon = "__pycoalprocessinggraphics__/graphics/icons/tailings-pond.png",
@@ -21,7 +21,7 @@ ITEM {
     subgroup = "coal-processing",
     order = "z",
     place_result = "tailings-pond",
-    stack_size = 10
+    stack_size = 10,
 }
 
 -- Make tailings pond sprites
@@ -39,14 +39,14 @@ for y = 0, 2112 - 352, 352 do
             shift = {0, -0.5},
             x = x,
             y = y,
-            draw_as_glow = true
+            draw_as_glow = true,
         }
         i = i + 1
     end
 end
 data:extend(pictures)
 
-ENTITY {
+ENTITY{
     type = "storage-tank",
     name = "tailings-pond",
     icon = "__pycoalprocessinggraphics__/graphics/icons/tailings-pond.png",
@@ -79,9 +79,9 @@ ENTITY {
                         scale = 0.5,
                         shift = {0, -0.09},
                         priority = "extra-high",
-                        draw_as_shadow = true
-                    }
-                }
+                        draw_as_shadow = true,
+                    },
+                },
             },
             east = {
                 filename = "__pycoalprocessinggraphics__/graphics/entity/tailings-pond/east-pipe.png",
@@ -107,11 +107,11 @@ ENTITY {
                         scale = 0.5,
                         shift = {0, -0.9},
                         priority = "extra-high",
-                        draw_as_shadow = true
-                    }
-                }
+                        draw_as_shadow = true,
+                    },
+                },
             },
-            west = py.empty_image()
+            west = py.empty_image(),
         },
         pipe_covers = {
             north = py.empty_image(),
@@ -131,9 +131,9 @@ ENTITY {
                         width = 128,
                         scale = 0.5,
                         priority = "extra-high",
-                        draw_as_shadow = true
-                    }
-                }
+                        draw_as_shadow = true,
+                    },
+                },
             },
             west = {
                 layers = {
@@ -150,10 +150,10 @@ ENTITY {
                         width = 128,
                         scale = 0.5,
                         priority = "extra-high",
-                        draw_as_shadow = true
-                    }
-                }
-            }
+                        draw_as_shadow = true,
+                    },
+                },
+            },
         },
         pipe_connections =
         {
@@ -171,7 +171,7 @@ ENTITY {
             {direction = defines.direction.west,  position = {-8.5, -1.5}},
             {direction = defines.direction.west,  position = {-8.5, -2.5}},
         },
-        hide_connection_info = false
+        hide_connection_info = false,
     },
     window_bounding_box = {{-9, -9}, {9, 9}},
     pictures = {
@@ -182,8 +182,8 @@ ENTITY {
                 frames = 1,
                 width = 640,
                 height = 704,
-                shift = util.by_pixel(0, -32)
-            }
+                shift = util.by_pixel(0, -32),
+            },
         },
         fluid_background = py.empty_image(),
         window_background = {
@@ -195,10 +195,10 @@ ENTITY {
             --x = 448,
             --y = 352,
             shift = util.by_pixel(0, -32),
-            draw_as_shadow = false
+            draw_as_shadow = false,
         },
         flow_sprite = py.empty_image(),
-        gas_flow = py.empty_image()
+        gas_flow = py.empty_image(),
     },
     flow_length_in_ticks = 360,
     impact_category = "metal-large",
@@ -211,7 +211,7 @@ ENTITY {
             audible_distance_modifier = 0.5,
         },
         match_volume_to_activity = true,
-        max_sounds_per_prototype = 3
+        max_sounds_per_prototype = 3,
     },
     circuit_connector = circuit_connector_definitions["tailings-pond"],
     circuit_wire_max_distance = 9,

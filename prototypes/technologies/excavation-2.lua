@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "excavation-2",
     icon = "__pycoalprocessinggraphics__/graphics/technology/excavation-2.png",
@@ -12,14 +12,14 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
-            {"chemical-science-pack",   1}
+            {"chemical-science-pack",   1},
         },
-        time = 35
-    }
+        time = 35,
+    },
 }
 
 if mods["pypetroleumhandling"] then
-    TECHNOLOGY {
+    TECHNOLOGY{
         type = "technology",
         name = "excavation-3",
         icon = "__pycoalprocessinggraphics__/graphics/technology/excavation-3.png",
@@ -34,9 +34,9 @@ if mods["pypetroleumhandling"] then
                 {"automation-science-pack", 1},
                 {"logistic-science-pack",   1},
                 {"chemical-science-pack",   1},
-                {"production-science-pack", 1}
+                {"production-science-pack", 1},
             },
-            time = 35
-        }
+            time = 35,
+        },
     }
 end
