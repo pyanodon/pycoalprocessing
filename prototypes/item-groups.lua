@@ -64,12 +64,6 @@ data:extend{
     },
     {
         type = "item-subgroup",
-        name = "py-cans",
-        group = "coal-processing",
-        order = "c-0a",
-    },
-    {
-        type = "item-subgroup",
         name = "py-items-hpf",
         group = "coal-processing",
         order = "c-1",
@@ -154,6 +148,30 @@ data:extend{
     },
     {
         type = "item-subgroup",
+        name = "py-cans",
+        group = "coal-processing",
+        order = "z-cans"
+    },
+    {
+        type = "item-subgroup",
+        name = "py-full-cans",
+        group = "coal-processing",
+        order = "z-cans-a"
+    },
+    {
+        type = "item-subgroup",
+        name = "py-fill-cans",
+        group = "coal-processing",
+        order = "z-cans-b"
+    },
+    {
+        type = "item-subgroup",
+        name = "py-empty-cans",
+        group = "coal-processing",
+        order = "z-cans-c"
+    },
+    {
+        type = "item-subgroup",
         name = "py-unsorted",
         group = "coal-processing",
         order = "zzzz",
@@ -175,3 +193,5 @@ data.raw.item["nuclear-fuel"].subgroup = "space-related"
 data.raw.item["stone"].subgroup = "raw-resource"
 data.raw.item["explosives"].subgroup = "py-items"
 data.raw.fluid["sulfuric-acid"].subgroup = "py-fluids"
+data.raw.item["barrel"].subgroup = "py-cans"
+data.raw.recipe["barrel"].subgroup = "py-cans"
