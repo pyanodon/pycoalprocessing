@@ -17,8 +17,6 @@ RECIPE{
         icon_size = 32,
         tint = {r = 0.5, g = 0.5, b = 0.5},
     }},
-    subgroup = "py-cans",
-    order = "gas-canister-a-[empty-gas-canister]",
 }:add_unlock("methanol-processing-1")
 
 ITEM{
@@ -31,7 +29,7 @@ ITEM{
     }},
     flags = {},
     subgroup = "py-cans",
-    order = "gas-canister-a-[empty-gas-canister]",
+    order = "gas-canister-a-[gas-canister]",
     stack_size = 20,
 }
 
@@ -41,6 +39,7 @@ RECIPE{
     localised_name = {"recipe-name.fill-methanol-gas-canister"},
     categories = {"crafting-with-fluid"}, --bob bob-pump
     enabled = false,
+    hide_from_signal_gui = false,
     energy_required = 0.2,
     ingredients = {
         {type = "fluid", name = "methanol",           amount = 100},
@@ -49,8 +48,20 @@ RECIPE{
     results = {
         {type = "item", name = "methanol-gas-canister", amount = 1},
     },
-    icon = "__pycoalprocessinggraphics__/graphics/icons/canister.png",
-    icon_size = 32,
+    icons = {
+        {
+            icon = "__pycoalprocessinggraphics__/graphics/icons/canister.png",
+            icon_size = 32
+        },
+        {
+            icon = "__pycoalprocessinggraphics__/graphics/icons/methanol.png",
+            icon_size = 32,
+            scale = 0.5,
+            shift = {-8, -8}
+        },
+    },
+    subgroup = "py-cans",
+    order = "gas-canister-c-[fill-gas-canister]",
 }:add_unlock("methanol-processing-1")
 
 -- empty canister
@@ -60,6 +71,7 @@ RECIPE{
     name = "empty-methanol-gas-canister",
     categories = {"crafting-with-fluid"},
     enabled = false,
+    hide_from_signal_gui = false,
     energy_required = 0.2,
     ingredients = {
         {type = "item", name = "methanol-gas-canister", amount = 1},
@@ -68,13 +80,22 @@ RECIPE{
         {type = "item",  name = "empty-gas-canister", amount = 1},
         {type = "fluid", name = "methanol",           amount = 100},
     },
-    icons = {{
-        icon = "__pycoalprocessinggraphics__/graphics/icons/canister.png",
-        icon_size = 32,
-        tint = {r = 0.5, g = 0.5, b = 0.5},
-    }},
+    icons = {
+        {
+            icon = "__pycoalprocessinggraphics__/graphics/icons/canister.png",
+            icon_size = 32,
+            tint = {r = 0.5, g = 0.5, b = 0.5}
+        },
+        {
+            icon = "__pycoalprocessinggraphics__/graphics/icons/methanol.png",
+            icon_size = 32,
+            scale = 0.5,
+            shift = {8, 8},
+            tint = {r = 0.5, g = 0.5, b = 0.5}
+        },
+    },
     subgroup = "py-cans",
-    order = "gas-canister-b-[empty-methanol-gas-canister]",
+    order = "gas-canister-d-[empty-methanol-gas-canister]",
 }:add_unlock("methanol-processing-1")
 
 ITEM{
@@ -84,6 +105,6 @@ ITEM{
     icon_size = 32,
     flags = {},
     subgroup = "py-cans",
-    order = "gas-canister-b-[fill-methanol-gas-canister]",
+    order = "gas-canister-b-[methanol-gas-canister]",
     stack_size = 20,
 }
