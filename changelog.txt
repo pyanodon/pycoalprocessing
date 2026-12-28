@@ -2,6 +2,7 @@
 Version: 3.1.10
 Date: ???
   Changes:
+    - Fixed that changing the settings of a ghost beacon would remove the ghosted modules. Resolves https://github.com/pyanodon/pybugreports/issues/1657
     - Added allow_reducing_frames to applicable machine animations (thanks, Dice-Sensei!)
     - Updated French locale (thanks, kardagan!)
     - Updated programmable inserters to be more resistant to invalid data
