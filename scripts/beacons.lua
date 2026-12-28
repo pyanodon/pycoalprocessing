@@ -155,6 +155,8 @@ local function change_frequency(entity, new_beacon_name, player_index)
     -- Ghost only?
     if entity.type == "entity-ghost" then
         if entity.ghost_name == new_beacon_name then return entity end
+        -- Ghosts can hold module requests in their insert plan. Keep them, otherwise they are lost when the ghost is replaced
+        local ghost_insert_plan = entity.insert_plan
         -- Replace entity
         local new_entity = entity.surface.create_entity{
             name = entity.type,
@@ -164,6 +166,10 @@ local function change_frequency(entity, new_beacon_name, player_index)
             force = entity.force_index,
             create_build_effect_smoke = false,
         }
+        -- Put the ghosted modules back into the replacement ghost
+        if new_entity and new_entity.valid and ghost_insert_plan and #ghost_insert_plan > 0 then
+            new_entity.insert_plan = ghost_insert_plan
+        end
         entity.destroy()
         return new_entity
     else -- No ghost
